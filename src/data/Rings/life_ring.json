@@ -1,0 +1,17 @@
+{
+  "id": "life_ring",
+  "name": "Life Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Life_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1e/Life_Ring.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "20",
+  "attributes": "Regeneração rápida.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "0.80",
+  "droppedBy": "Acolyte of the Cult, Arachnophobica, Arbaziloth, Barbarian Headsplitter, Barbarian Skullhunter, Bloated Man-Maggot, Choking Fear, Deathling Scout, Deathling Spellsinger, Deepling Elite, Deepling Master Librarian, Deepling Scout, Deepling Spellsinger, Deepling Warrior, Deepworm, Ghoul, Headwalker, Lizard Dragon Priest, Lizard Snakecharmer, Madareth, Mahrdis, Massive Water Elemental, Metal Gargoyle, Mutated Tiger, Omnivora, Renegade Quara Hydromancer, Rot Elemental, Serpent Spawn, The Lord of the Lice, The Noxious Spawn, The Snapper, Undead Prospector, Wrathful Archivist, Zombie.\nDurante Invasões:\nDracola, Flamecaller Zazrak, Gaz'Haragoth, Groam, Midnight Panther, Zushuka (Mortal), Yakchal, White Pale, Zomba."
+}

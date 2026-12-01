@@ -1,0 +1,17 @@
+{
+  "id": "gryphon_mask",
+  "name": "Gryphon Mask",
+  "category": "helmet",
+  "sprite": "assets/helmets/Gryphon_Mask.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/5f/Gryphon_Mask.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "20.00",
+  "droppedBy": "Ninguém."
+}

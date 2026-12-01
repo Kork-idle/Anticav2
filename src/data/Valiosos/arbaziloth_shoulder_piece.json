@@ -1,0 +1,11 @@
+{
+  "id": "arbaziloth_shoulder_piece",
+  "name": "Arbaziloth Shoulder Piece",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Arbaziloth_Shoulder_Piece.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/74/Arbaziloth_Shoulder_Piece.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.25",
+  "droppedBy": "Arbaziloth"
+}

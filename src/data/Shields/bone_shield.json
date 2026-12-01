@@ -1,0 +1,15 @@
+{
+  "id": "bone_shield",
+  "name": "Bone Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Bone_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/be/Bone_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "26",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "55.00",
+  "droppedBy": "Bonebeast, Chakoya Toolshaper, Chakoya Tribewarden, Chakoya Windcaller, Crypt Shambler, Dreadbeast, Dworc Fleshhunter, Necropharus, Ribstride, Tomb Servant.\nDurante Invasões:\nOcyakao."
+}

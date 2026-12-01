@@ -1,0 +1,15 @@
+{
+  "id": "vampire_shield",
+  "name": "Vampire Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Vampire_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/59/Vampire_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "45",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "38.00",
+  "droppedBy": "Arthei, Boreth, Lersatio, Nightfiend, The Count, The Weakened Count, Vampire, Vampire Viscount.\nDurante Invasões:\nArachir the Ancient One, Diblis the Fair, Sir Valorcrest, The Pale Count, Zevelon Duskbringer."
+}

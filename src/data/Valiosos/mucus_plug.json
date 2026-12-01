@@ -1,0 +1,11 @@
+{
+  "id": "mucus_plug",
+  "name": "Mucus Plug",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Mucus_Plug.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/34/Mucus_Plug.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "85.00",
+  "droppedBy": "Ninguém."
+}

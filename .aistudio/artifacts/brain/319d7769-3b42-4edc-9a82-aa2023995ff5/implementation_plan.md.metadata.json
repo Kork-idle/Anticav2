@@ -1,0 +1,6 @@
+{
+  "summary":  "Implementation plan covering PNG-faithful Thais city rendering, full removal of AI-invented items/spells/monsters, 3-layer outfit + mounted posture rendering in the Character Customizer, and a local TibiaWiki sprite proxy with clean fallback handling.",
+  "updatedAt":  "2026-12-01T19:19:37.854464037Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}

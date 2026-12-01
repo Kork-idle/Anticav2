@@ -1,0 +1,17 @@
+{
+  "id": "mage_s_cap",
+  "name": "Mage's Cap",
+  "category": "helmet",
+  "sprite": "assets/helmets/Mage's_Cap.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/22/Mage%27s_Cap.gif",
+  "levelReq": "0",
+  "vocation": "Sorcerers and Druids",
+  "armor": "3",
+  "bonus": "Nenhum",
+  "protection": "Fire +4%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "4",
+  "weight": "10.00",
+  "droppedBy": "Mad Mage."
+}

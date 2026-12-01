@@ -1,0 +1,17 @@
+{
+  "id": "soulsoles",
+  "name": "Soulsoles",
+  "category": "boot",
+  "sprite": "assets/boots/Soulsoles.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/ae/Soulsoles.gif",
+  "levelReq": "400",
+  "vocation": "Monks",
+  "armor": "2",
+  "bonus": "Fist Fighting +3, Speed +20",
+  "protection": "Physical +3%, Ice +6%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "4",
+  "weight": "13.00",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "clerical_mace",
+  "name": "Clerical Mace",
+  "category": "club",
+  "sprite": "assets/clubs/Clerical_Mace.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/93/Clerical_Mace.gif",
+  "levelReq": "20",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "28",
+  "elementalDamage": "Nenhum",
+  "defense": "15",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "1",
+  "weight": "58.00",
+  "droppedBy": "Adept of the Cult, Braindeath, Clavius, Dwarf Geomancer, Gozzler, Ice Witch, Necromancer, Necropharus, Priestess, Shadow Pupil, Swan Maiden."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dragon_slayer",
+  "name": "Dragon Slayer",
+  "category": "sword",
+  "sprite": "assets/swords/Dragon_Slayer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a1/Dragon_Slayer.gif",
+  "levelReq": "45",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "44",
+  "elementalDamage": "Nenhum",
+  "defense": "28",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "2",
+  "weight": "82.00",
+  "droppedBy": "Dragon Lord, Eldritch Dragon Lord, Frost Dragon, Inkwing, Ushuriel, Undead Dragon, Albino Dragon.\nDurante Eventos:\nHaunted Dragon."
+}

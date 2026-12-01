@@ -1,0 +1,17 @@
+{
+  "id": "necklace_of_the_deep",
+  "name": "Necklace of the Deep",
+  "category": "amulet",
+  "sprite": "assets/amulets/Necklace_of_the_Deep.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/06/Necklace_of_the_Deep.gif",
+  "levelReq": "120",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "50",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Life Drain +50%",
+  "weight": "5.09",
+  "droppedBy": "Arachnophobica, Deathling Scout, Deathling Spellsinger, Deepling Master Librarian, Deepling Spellsinger, Flimsy Lost Soul, Irgix the Flimsy."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "moonsilver_battle_visor",
+  "name": "Moonsilver Battle Visor",
+  "category": "helmet",
+  "sprite": "assets/helmets/Moonsilver_Battle_Visor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cb/Moonsilver_Battle_Visor.gif",
+  "levelReq": "800",
+  "vocation": "Knights",
+  "armor": "14",
+  "bonus": "Sword Fighting +4, Club Fighting +4, Axe Fighting +4, Magic Level +1",
+  "protection": "Physical +8%, Fire +10%",
+  "augments": "Groundshaker -> +12% critical extra damage",
+  "slots": "2",
+  "tier": "4",
+  "weight": "14.50",
+  "droppedBy": "Maior Domus, Mimar Haffar."
+}

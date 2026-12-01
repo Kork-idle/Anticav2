@@ -1,0 +1,15 @@
+{
+  "id": "haunted_mirror_piece",
+  "name": "Haunted Mirror Piece",
+  "category": "shield",
+  "sprite": "assets/shields/Haunted_Mirror_Piece.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6e/Haunted_Mirror_Piece.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "45",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "28.00",
+  "droppedBy": "Durante Invasões:\nThe Pale Count."
+}

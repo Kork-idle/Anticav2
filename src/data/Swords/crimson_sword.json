@@ -1,0 +1,20 @@
+{
+  "id": "crimson_sword",
+  "name": "Crimson Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Crimson_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cb/Crimson_Sword.gif",
+  "levelReq": "20",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "28",
+  "elementalDamage": "Nenhum",
+  "defense": "20",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "1",
+  "weight": "36.00",
+  "droppedBy": "Parder, Sopping Corpus, Ushuriel."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "emerald_necklace",
+  "name": "Emerald Necklace",
+  "category": "amulet",
+  "sprite": "assets/amulets/Emerald_Necklace.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/88/Emerald_Necklace.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "4.50",
+  "droppedBy": "Ninguém."
+}

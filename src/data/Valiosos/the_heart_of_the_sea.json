@@ -1,0 +1,11 @@
+{
+  "id": "the_heart_of_the_sea",
+  "name": "The Heart of the Sea",
+  "category": "valioso",
+  "sprite": "assets/valiosos/The_Heart_of_the_Sea.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2f/The_Heart_of_the_Sea.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "3.90",
+  "droppedBy": "Ninguém."
+}

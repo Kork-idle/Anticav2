@@ -1,0 +1,17 @@
+{
+  "id": "boots_of_homecoming",
+  "name": "Boots of Homecoming",
+  "category": "boot",
+  "sprite": "assets/boots/Boots_of_Homecoming.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/86/Boots_of_Homecoming.gif",
+  "levelReq": "100",
+  "vocation": "Todas",
+  "armor": "2",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "16.00",
+  "droppedBy": "Ferumbras Mortal Shell."
+}

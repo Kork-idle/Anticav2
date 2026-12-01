@@ -1,0 +1,11 @@
+{
+  "id": "watermelon_tourmaline_lapidada",
+  "name": "Watermelon Tourmaline (Lapidada)",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Watermelon_Tourmaline_(Lapidada).gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b0/Watermelon_Tourmaline_%28Lapidada%29.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.30",
+  "droppedBy": "Morshabaal."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "royal_axe",
+  "name": "Royal Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Royal_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4d/Royal_Axe.gif",
+  "levelReq": "75",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "47",
+  "elementalDamage": "Nenhum",
+  "defense": "25",
+  "defenseMod": "+3",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "92.00",
+  "droppedBy": "Ninguém."
+}

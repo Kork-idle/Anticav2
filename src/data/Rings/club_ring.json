@@ -1,0 +1,17 @@
+{
+  "id": "club_ring",
+  "name": "Club Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Club_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f1/Club_Ring.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "30",
+  "attributes": "Nenhum.",
+  "bonus": "Club Fighting +4",
+  "protection": "Nenhuma.",
+  "weight": "0.90",
+  "droppedBy": "Animated Ogre Brute, Candy Floss Elemental, Cursed Ape, Cyclops, Cyclops Drone, Cyclops Smith, Frost Giant, Frost Giantess, Gargoyle, Gang Member, Hairman The Huge, Insectoid Scout, Kongra, Madareth, Maior Domus, Ogre Brute, Plaguesmith, War Golem."
+}

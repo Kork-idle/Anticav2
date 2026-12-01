@@ -1,0 +1,12 @@
+{
+  "id": "poison_arrow",
+  "name": "Poison Arrow",
+  "category": "ammo",
+  "sprite": "assets/ammo/Poison_Arrow.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/62/Poison_Arrow.gif",
+  "levelReq": "0",
+  "attack": "23",
+  "elementalDamage": "Nenhum",
+  "weight": "0.80",
+  "droppedBy": "Cave Spider, Dawnfly, Dworc Venomsniper, Elf Scout, Exotic Cave Spider, Giant Spider, Hunter, Necromancer, Necromancer Servant, Omruc, Poacher, Troll-Trained Salamander.\nDurante Invasões:\nArthom the Hunter."
+}

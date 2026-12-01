@@ -1,0 +1,11 @@
+{
+  "id": "crystallized_anger",
+  "name": "Crystallized Anger",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Crystallized_Anger.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f8/Crystallized_Anger.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "12.00",
+  "droppedBy": "Breach Brood, Burster, Realityquake, The Last Lore Keeper,The Source Of Corruption, World Devourer."
+}

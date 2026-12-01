@@ -1,0 +1,17 @@
+{
+  "id": "zaoan_monk_robe",
+  "name": "Zaoan Monk Robe",
+  "category": "armor",
+  "sprite": "assets/armors/Zaoan_Monk_Robe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/66/Zaoan_Monk_Robe.gif",
+  "levelReq": "50",
+  "vocation": "Monks",
+  "armor": "7",
+  "bonus": "Fist Fighting +1",
+  "protection": "Nenhuma",
+  "augments": "Mystic Repulse -> Critical Extra Damage +10%",
+  "slots": "0",
+  "tier": "2",
+  "weight": "110.00",
+  "droppedBy": "Ethershreck, Hatebreeder, Soul of Dragonking Zyrtarch, Lizard Templar."
+}

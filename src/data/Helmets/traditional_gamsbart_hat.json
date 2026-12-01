@@ -1,0 +1,17 @@
+{
+  "id": "traditional_gamsbart_hat",
+  "name": "Traditional Gamsbart Hat",
+  "category": "helmet",
+  "sprite": "assets/helmets/Traditional_Gamsbart_Hat.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6a/Traditional_Gamsbart_Hat.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "moohtant_horn",
+  "name": "Moohtant Horn",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Moohtant_Horn.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/0f/Moohtant_Horn.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "3.50",
+  "droppedBy": "Animated Moohtant, Bullwark, Glooth Bomb, Moohtant, Moohtant Wallbreaker."
+}

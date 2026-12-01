@@ -1,0 +1,15 @@
+{
+  "id": "tempest_shield",
+  "name": "Tempest Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Tempest_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/00/Tempest_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "47",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "51.00",
+  "droppedBy": "Mazoran.\nDurante Invasões:\nFerumbras, The Imperor.\nDurante Eventos:\nMinishabaal."
+}

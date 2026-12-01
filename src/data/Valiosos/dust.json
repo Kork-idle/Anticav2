@@ -1,0 +1,11 @@
+{
+  "id": "dust",
+  "name": "Dust",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Dust.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/73/Dust.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0",
+  "droppedBy": "Ninguém."
+}

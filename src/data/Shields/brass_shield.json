@@ -1,0 +1,15 @@
+{
+  "id": "brass_shield",
+  "name": "Brass Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Brass_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c3/Brass_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "21",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "60.00",
+  "droppedBy": "Bandit, Brittle Skeleton, Grand Master Oberon, Skeleton, Stalker, Wild Warrior.\nDurante Invasões:\nTeleskor."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "native_armor",
+  "name": "Native Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Native_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/5f/Native_Armor.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "7",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "4",
+  "weight": "80.00",
+  "droppedBy": "Ninguém"
+}

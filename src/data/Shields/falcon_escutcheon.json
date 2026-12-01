@@ -1,0 +1,15 @@
+{
+  "id": "falcon_escutcheon",
+  "name": "Falcon Escutcheon",
+  "category": "shield",
+  "sprite": "assets/shields/Falcon_Escutcheon.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ef/Falcon_Escutcheon.gif",
+  "levelReq": "300",
+  "vocation": "Knights and Paladins",
+  "slots": "1",
+  "defense": "52",
+  "skillBonus": "Nenhum.",
+  "protection": "Physical +7%, Fire +15%",
+  "weight": "60.00",
+  "droppedBy": "Ninguém."
+}

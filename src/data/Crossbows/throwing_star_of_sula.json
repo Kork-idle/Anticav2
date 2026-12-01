@@ -1,0 +1,20 @@
+{
+  "id": "throwing_star_of_sula",
+  "name": "Throwing Star of Sula",
+  "category": "crossbow",
+  "sprite": "assets/crossbows/Throwing_Star_of_Sula.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c5/Throwing_Star_of_Sula.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "range": "?",
+  "attack": "250",
+  "hitPercent": "0",
+  "bonus": "Nenhum",
+  "elementalDamage": "Nenhum",
+  "protection": "Nenhum",
+  "slots": "0",
+  "tier": "0",
+  "weight": "?",
+  "droppedBy": "Ninguém"
+}

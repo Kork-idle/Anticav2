@@ -1,0 +1,20 @@
+{
+  "id": "hellforged_axe",
+  "name": "Hellforged Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Hellforged_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1e/Hellforged_Axe.gif",
+  "levelReq": "110",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "51",
+  "elementalDamage": "Nenhum",
+  "defense": "28",
+  "defenseMod": "+2",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "1",
+  "tier": "3",
+  "weight": "88.00",
+  "droppedBy": "Ferumbras Mortal Shell.\nDurante Invasões:\nFerumbras."
+}

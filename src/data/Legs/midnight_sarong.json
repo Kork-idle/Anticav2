@@ -1,0 +1,17 @@
+{
+  "id": "midnight_sarong",
+  "name": "Midnight Sarong",
+  "category": "leg",
+  "sprite": "assets/legs/Midnight_Sarong.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/58/Midnight_Sarong.gif",
+  "levelReq": "250",
+  "vocation": "Druids",
+  "armor": "8",
+  "bonus": "Magic Level +2",
+  "protection": "Ice +7%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "4",
+  "weight": "31.00",
+  "droppedBy": "Timira the Many-Headed."
+}

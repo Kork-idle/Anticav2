@@ -1,0 +1,11 @@
+{
+  "id": "lifefluid",
+  "name": "Lifefluid",
+  "category": "potion",
+  "sprite": "assets/potions/Lifefluid.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b3/Lifefluid.gif",
+  "attributes": "Recupera HP.",
+  "stackable": "",
+  "weight": "1.80",
+  "droppedBy": "Ninguém."
+}

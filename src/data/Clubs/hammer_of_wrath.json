@@ -1,0 +1,20 @@
+{
+  "id": "hammer_of_wrath",
+  "name": "Hammer of Wrath",
+  "category": "club",
+  "sprite": "assets/clubs/Hammer_of_Wrath.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/13/Hammer_of_Wrath.gif",
+  "levelReq": "65",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "48",
+  "elementalDamage": "Nenhum",
+  "defense": "12",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "2",
+  "weight": "70.00",
+  "droppedBy": "Ashmunrah, Cliff Strider, Crape Man, Gore Horn, Mazoran, Melting Frozen Horror, Omruc, Plaguesmith, The Shatterer.\nDurante Invasões:\nSight of Surrender."
+}

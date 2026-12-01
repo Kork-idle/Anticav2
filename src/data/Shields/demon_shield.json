@@ -1,0 +1,15 @@
+{
+  "id": "demon_shield",
+  "name": "Demon Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Demon_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4f/Demon_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "46",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "26.00",
+  "droppedBy": "Angry Demon, Annihilon, Arbaziloth, Brinebrute Inferniarch, Demon, Demon Outcast, Essence Of Malice, Ferumbras Mortal Shell, Golgordan, Grimeleech, Latrivan, Katex Blood Tongue, Rage Squid, Rotrender, Shulgrax, Terofar, Utua Stone Sting, Vexclaw, Yirkas Blue Scales, Zavarash.\nDurante Invasões:\nFerumbras, Ghazbaran, Orshabaal.\nDurante Eventos:\nMinishabaal."
+}

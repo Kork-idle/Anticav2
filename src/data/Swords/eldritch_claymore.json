@@ -1,0 +1,20 @@
+{
+  "id": "eldritch_claymore",
+  "name": "Eldritch Claymore",
+  "category": "sword",
+  "sprite": "assets/swords/Eldritch_Claymore.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a2/Eldritch_Claymore.gif",
+  "levelReq": "270",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "6",
+  "elementalDamage": "50 Fire",
+  "defense": "33",
+  "defenseMod": "0",
+  "bonus": "Sword Fighting +3",
+  "modifiers": "Cleave 3%",
+  "slots": "2",
+  "tier": "4",
+  "weight": "85.00",
+  "droppedBy": "The Brainstealer."
+}

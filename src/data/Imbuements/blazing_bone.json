@@ -1,0 +1,11 @@
+{
+  "id": "blazing_bone",
+  "name": "Blazing Bone",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Blazing_Bone.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/01/Blazing_Bone.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.20",
+  "droppedBy": "Hellhound, Lava Golem, Magma Crawler, Vulcongra, Weeper.\nDurante Invasões:\nDragonling."
+}

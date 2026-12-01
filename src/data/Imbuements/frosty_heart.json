@@ -1,0 +1,11 @@
+{
+  "id": "frosty_heart",
+  "name": "Frosty Heart",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Frosty_Heart.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/83/Frosty_Heart.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.86",
+  "droppedBy": "Frost Dragon Hatchling, Hirintror, Icecold Book, Ice Golem, Melting Frozen Horror, Shardhead, Squid Warden."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "spite_s_spirit",
+  "name": "Spite's Spirit",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Spite's_Spirit.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d3/Spite%27s_Spirit.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.10",
+  "droppedBy": "Goshnar's Spite."
+}

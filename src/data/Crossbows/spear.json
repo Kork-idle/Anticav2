@@ -1,0 +1,20 @@
+{
+  "id": "spear",
+  "name": "Spear",
+  "category": "crossbow",
+  "sprite": "assets/crossbows/Spear.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cf/Spear.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "range": "3",
+  "attack": "25",
+  "hitPercent": "0",
+  "bonus": "Nenhum",
+  "elementalDamage": "Nenhum",
+  "protection": "Nenhum",
+  "slots": "0",
+  "tier": "0",
+  "weight": "20.00",
+  "droppedBy": "Big Boss Trolliver, Black Knight, Crazed Summer Rearguard, Faceless Bane, Frost Troll, Island Troll, Lizard Sentinel, Mountain Troll, Orc Shaman, Orc Spearman, Pirate Marauder, Pirate Navigator, Salamander Trainer, Orc Shaman, Scar Tribe Shaman, Swamp Troll, Troll, Troll Champion, Troll Marauder, Valkyrie, Young Troll, Lizard Henchman."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "cranial_basher",
+  "name": "Cranial Basher",
+  "category": "club",
+  "sprite": "assets/clubs/Cranial_Basher.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/57/Cranial_Basher.gif",
+  "levelReq": "60",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "44",
+  "elementalDamage": "Nenhum",
+  "defense": "20",
+  "defenseMod": "-2",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "78.00",
+  "droppedBy": "Ninguém."
+}

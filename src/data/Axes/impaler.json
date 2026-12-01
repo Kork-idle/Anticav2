@@ -1,0 +1,20 @@
+{
+  "id": "impaler",
+  "name": "Impaler",
+  "category": "axe",
+  "sprite": "assets/axes/Impaler.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f8/Impaler.gif",
+  "levelReq": "85",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "49",
+  "elementalDamage": "Nenhum",
+  "defense": "25",
+  "defenseMod": "-2",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "3",
+  "weight": "82.00",
+  "droppedBy": "Ferumbras Mortal Shell, Mr. Punish, The Souldespoiler.\nDurante Invasões:\nFerumbras."
+}

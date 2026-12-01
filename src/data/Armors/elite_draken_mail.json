@@ -1,0 +1,17 @@
+{
+  "id": "elite_draken_mail",
+  "name": "Elite Draken Mail",
+  "category": "armor",
+  "sprite": "assets/armors/Elite_Draken_Mail.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/28/Elite_Draken_Mail.gif",
+  "levelReq": "100",
+  "vocation": "Knights and Paladins",
+  "armor": "15",
+  "bonus": "Speed +10",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "2",
+  "weight": "120.00",
+  "droppedBy": "Draken Elite, Paiz the Pauperizer."
+}

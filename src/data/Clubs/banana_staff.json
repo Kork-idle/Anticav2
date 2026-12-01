@@ -1,0 +1,20 @@
+{
+  "id": "banana_staff",
+  "name": "Banana Staff",
+  "category": "club",
+  "sprite": "assets/clubs/Banana_Staff.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c3/Banana_Staff.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "25",
+  "elementalDamage": "Nenhum",
+  "defense": "15",
+  "defenseMod": "+2",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "50.00",
+  "droppedBy": "Merlkin."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "powerful_slash_scroll",
+  "name": "Powerful Slash Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Powerful_Slash_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/9a/Powerful_Slash_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Powerful de Slash (Skillboost de Espada).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

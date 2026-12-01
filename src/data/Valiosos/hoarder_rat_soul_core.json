@@ -1,0 +1,11 @@
+{
+  "id": "hoarder_rat_soul_core",
+  "name": "Hoarder Rat Soul Core",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Hoarder_Rat_Soul_Core.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/0f/Hoarder_Rat_Soul_Core.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "10.00",
+  "droppedBy": "Hoarder Rat em sua forma Demoníaca."
+}

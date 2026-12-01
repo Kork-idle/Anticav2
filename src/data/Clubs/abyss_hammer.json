@@ -1,0 +1,20 @@
+{
+  "id": "abyss_hammer",
+  "name": "Abyss Hammer",
+  "category": "club",
+  "sprite": "assets/clubs/Abyss_Hammer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/87/Abyss_Hammer.gif",
+  "levelReq": "60",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "47",
+  "elementalDamage": "Nenhum",
+  "defense": "21",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "2",
+  "weight": "55.00",
+  "droppedBy": "Ferumbras Mortal Shell, Grimeleech, Hand of Cursed Fate, King Zelos, Lady Tenebris, Malofur Mangrinder, Maxxenius, Phantasm, Prince Drazzak, Renegade Quara Predator, Tarbaz, The Nightmare Beast, The Unarmored Voidborn, Walking Dread.\nDurante Invasões:\nFerumbras."
+}

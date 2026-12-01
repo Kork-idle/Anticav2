@@ -1,0 +1,11 @@
+{
+  "id": "megalomania_s_skull",
+  "name": "Megalomania's Skull",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Megalomania's_Skull.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f5/Megalomania%27s_Skull.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.00",
+  "droppedBy": "Goshnar's Megalomania."
+}

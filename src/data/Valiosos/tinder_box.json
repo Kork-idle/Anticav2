@@ -1,0 +1,11 @@
+{
+  "id": "tinder_box",
+  "name": "Tinder Box",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Tinder_Box.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c0/Tinder_Box.gif",
+  "attributes": "Pode-se dar \"Use\".",
+  "stackable": "",
+  "weight": "2.00",
+  "droppedBy": "Nenhum."
+}

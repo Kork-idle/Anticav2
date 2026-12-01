@@ -1,0 +1,17 @@
+{
+  "id": "metal_spats",
+  "name": "Metal Spats",
+  "category": "boot",
+  "sprite": "assets/boots/Metal_Spats.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/85/Metal_Spats.gif",
+  "levelReq": "50",
+  "vocation": "Knights and Paladins",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Physical +1%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "2",
+  "weight": "18.00",
+  "droppedBy": "Glooth Battery, Gore Horn, Metal Gargoyle, Ogre Ruffian, Walker."
+}

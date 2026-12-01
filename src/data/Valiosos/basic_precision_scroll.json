@@ -1,0 +1,11 @@
+{
+  "id": "basic_precision_scroll",
+  "name": "Basic Precision Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Basic_Precision_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f0/Basic_Precision_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Basic de Precision (Skillboost de Distância).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Criaturas Echo Wardens."
+}

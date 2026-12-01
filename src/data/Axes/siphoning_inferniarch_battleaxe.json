@@ -1,0 +1,20 @@
+{
+  "id": "siphoning_inferniarch_battleaxe",
+  "name": "Siphoning Inferniarch Battleaxe",
+  "category": "axe",
+  "sprite": "assets/axes/Siphoning_Inferniarch_Battleaxe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/37/Siphoning_Inferniarch_Battleaxe.gif",
+  "levelReq": "300",
+  "vocation": "Knights",
+  "hands": "Uma",
+  "attack": "8",
+  "elementalDamage": "44 Fire",
+  "defense": "31",
+  "defenseMod": "+3",
+  "bonus": "Axe Fighting +3",
+  "modifiers": "Nenhum",
+  "slots": "1",
+  "tier": "4",
+  "weight": "67.00",
+  "droppedBy": "Ninguém."
+}

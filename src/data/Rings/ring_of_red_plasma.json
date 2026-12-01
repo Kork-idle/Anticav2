@@ -1,0 +1,17 @@
+{
+  "id": "ring_of_red_plasma",
+  "name": "Ring of Red Plasma",
+  "category": "ring",
+  "sprite": "assets/rings/Ring_of_Red_Plasma.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cb/Ring_of_Red_Plasma.gif",
+  "levelReq": "100",
+  "vocation": "Knights",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "30",
+  "attributes": "Nenhum.",
+  "bonus": "Sword Fighting +3, Club Fighting +3, Axe Fighting +3",
+  "protection": "Physical +3%",
+  "weight": "0.90",
+  "droppedBy": "Ahau, Alptramun, Cobra Assassin, Cobra Scout, Count Vlarkorth, Dread Intruder, Eradicator, Izcandar the Banished, King Zelos, Maxxenius, Outburst, Raubritter Skirmisher, Realityquake, Rupture, The Last Lore Keeper, The Nightmare Beast, The Scourge of Oblivion, The Source Of Corruption, The Unarmored Voidborn, Usurper Commander, World Devourer."
+}

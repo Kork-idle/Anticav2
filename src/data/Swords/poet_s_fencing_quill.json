@@ -1,0 +1,20 @@
+{
+  "id": "poet_s_fencing_quill",
+  "name": "Poet's Fencing Quill",
+  "category": "sword",
+  "sprite": "assets/swords/Poet's_Fencing_Quill.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b4/Poet%27s_Fencing_Quill.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "10",
+  "elementalDamage": "Nenhum",
+  "defense": "8",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "2.00",
+  "droppedBy": "Mephiles."
+}

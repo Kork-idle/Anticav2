@@ -1,0 +1,20 @@
+{
+  "id": "amber_bludgeon",
+  "name": "Amber Bludgeon",
+  "category": "club",
+  "sprite": "assets/clubs/Amber_Bludgeon.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/72/Amber_Bludgeon.gif",
+  "levelReq": "330",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "0",
+  "elementalDamage": "50 Death",
+  "defense": "34",
+  "defenseMod": "0",
+  "bonus": "Club Fighting +3",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "0",
+  "weight": "73.00",
+  "droppedBy": "The Rootkraken."
+}

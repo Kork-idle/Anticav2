@@ -1,0 +1,11 @@
+{
+  "id": "pomegranate",
+  "name": "Pomegranate",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Pomegranate.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f1/Pomegranate.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.00",
+  "droppedBy": "Alptramun, Izcandar the Banished, Maxxenius, Malofur Mangrinder, Plagueroot."
+}

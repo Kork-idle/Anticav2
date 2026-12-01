@@ -1,0 +1,15 @@
+{
+  "id": "rodent_quiver",
+  "name": "Rodent Quiver",
+  "category": "shield",
+  "sprite": "assets/shields/Rodent_Quiver.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e9/Rodent_Quiver.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "18.50",
+  "droppedBy": "Greed Monger, The Greedking."
+}

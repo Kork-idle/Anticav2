@@ -1,0 +1,11 @@
+{
+  "id": "ultimate_spirit_potion",
+  "name": "Ultimate Spirit Potion",
+  "category": "potion",
+  "sprite": "assets/potions/Ultimate_Spirit_Potion.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f0/Ultimate_Spirit_Potion.gif",
+  "attributes": "Regenera vida e mana quando usado.",
+  "stackable": "",
+  "weight": "3.10",
+  "droppedBy": "Adventurer Group, Alptramun, Arbaziloth, Black Vixen, Bone Overlord, Chagorz, Count Vlarkorth, Court Warlock, Drume, Duke Krule, Eldritch Dragon Lord, Ghulosh, Gorzindel, Ice Horror, Ichgahal, Izcandar the Banished, King Zelos, Malofur Mangrinder, Maxxenius, Mazzinor, Megasylvan Yselda, Morshabaal, Murcion, Phosphorus, Plagueroot, Scarlett Etzel, Tentugly's Head, The Abomination, The Brainstealer, The Dread Maiden, The Gravedigger, The Monster, The Nightmare Beast, The Pale Worm, The Rootkraken, The Scourge of Oblivion, The Unwelcome, Vemiath.\nDurante Eventos:\nThe Percht Queen."
+}

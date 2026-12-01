@@ -1,0 +1,17 @@
+{
+  "id": "wedding_ring",
+  "name": "Wedding Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Wedding_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/99/Wedding_Ring.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "0.40",
+  "droppedBy": "Banshee, Hero, Vile Grandmaster."
+}

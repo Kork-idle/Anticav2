@@ -1,0 +1,20 @@
+{
+  "id": "inferniarch_battleaxe",
+  "name": "Inferniarch Battleaxe",
+  "category": "axe",
+  "sprite": "assets/axes/Inferniarch_Battleaxe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/74/Inferniarch_Battleaxe.gif",
+  "levelReq": "300",
+  "vocation": "Knights",
+  "hands": "Uma",
+  "attack": "8",
+  "elementalDamage": "44 Fire",
+  "defense": "31",
+  "defenseMod": "+3",
+  "bonus": "Axe Fighting +3",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "4",
+  "weight": "67.00",
+  "droppedBy": "Arbaziloth."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "rope_belt",
+  "name": "Rope Belt",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Rope_Belt.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/69/Rope_Belt.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.97",
+  "droppedBy": "Acolyte of the Cult, Adept of the Cult, Crypt Defiler, Dark Monk, Grave Robber, Monk, Novice of the Cult, Nomad, Nomad (Blue).\nDurante Invasões:\nFernfang."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "lederhosen",
+  "name": "Lederhosen",
+  "category": "leg",
+  "sprite": "assets/legs/Lederhosen.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/73/Lederhosen.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "8.00",
+  "droppedBy": "Ninguém"
+}

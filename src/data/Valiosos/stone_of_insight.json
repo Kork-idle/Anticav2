@@ -1,0 +1,11 @@
+{
+  "id": "stone_of_insight",
+  "name": "Stone of Insight",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Stone_of_Insight.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a2/Stone_of_Insight.gif",
+  "attributes": "Fornece uma pequena quantidade de luz roxa.",
+  "stackable": "",
+  "weight": "9.99",
+  "droppedBy": "Ninguém."
+}

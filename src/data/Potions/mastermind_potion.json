@@ -1,0 +1,11 @@
+{
+  "id": "mastermind_potion",
+  "name": "Mastermind Potion",
+  "category": "potion",
+  "sprite": "assets/potions/Mastermind_Potion.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/ad/Mastermind_Potion.gif",
+  "attributes": "Concede Magic Level +3 por 10 minutos.",
+  "stackable": "",
+  "weight": "2.90",
+  "droppedBy": "Alptramun, Amenef The Burning, Ancient Spawn of Morgathla, Annihilon, Askarak Demon, Askarak Lord, Askarak Prince, Chagorz, Count Vlarkorth, Diamond Servant, Diamond Servant Replica, Drume, Duke Krule, Ghulosh, Gorzindel, Goshnar's Malice, Ichgahal, Izcandar the Banished, King Zelos, Lady Tenebris, Lloyd, Lokathmor, Mad Scientist, Madareth, Malofur Mangrinder, Maxxenius, Mazzinor, Murcion, Plagueroot, Ratmiral Blackwhiskers, Razzagorn, Scarlett Etzel, Spitter, Srezz Yellow Eyes, The Baron from Below, The Brainstealer, The Count Of The Core, The Duke Of The Depths, The Monster, The Nightmare Beast, The Pale Worm, The Sandking, The Time Guardian, Yielothax, Timira the Many-Headed, Vemiath.\nDurante Invasões:\nZushuka (Mortal), Yakchal, Zulazza the Corruptor."
+}

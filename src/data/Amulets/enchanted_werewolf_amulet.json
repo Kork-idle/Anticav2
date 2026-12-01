@@ -1,0 +1,17 @@
+{
+  "id": "enchanted_werewolf_amulet",
+  "name": "Enchanted Werewolf Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Enchanted_Werewolf_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7e/Enchanted_Werewolf_Amulet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "3",
+  "charges": "-",
+  "durationMin": "60",
+  "attributes": "Fornece uma pequena quantidade de luz.",
+  "bonus": "Nenhum.",
+  "protection": "Physical +6%",
+  "weight": "5.50",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "eldritch_casket",
+  "name": "Eldritch Casket",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Eldritch_Casket.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f1/Eldritch_Casket.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "13.00",
+  "droppedBy": "Ninguém."
+}

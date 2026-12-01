@@ -1,0 +1,17 @@
+{
+  "id": "gnome_helmet",
+  "name": "Gnome Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Gnome_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/97/Gnome_Helmet.gif",
+  "levelReq": "200",
+  "vocation": "Sorcerers and Druids",
+  "armor": "8",
+  "bonus": "Magic Level +2",
+  "protection": "Physical +3%, Energy +8%, Ice -2%",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "3",
+  "weight": "24.00",
+  "droppedBy": "The Count Of The Core."
+}

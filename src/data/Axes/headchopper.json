@@ -1,0 +1,20 @@
+{
+  "id": "headchopper",
+  "name": "Headchopper",
+  "category": "axe",
+  "sprite": "assets/axes/Headchopper.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/52/Headchopper.gif",
+  "levelReq": "35",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "42",
+  "elementalDamage": "Nenhum",
+  "defense": "20",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "2",
+  "weight": "45.00",
+  "droppedBy": "Ninguém."
+}

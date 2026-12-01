@@ -1,0 +1,11 @@
+{
+  "id": "some_grimeleech_wings",
+  "name": "Some Grimeleech Wings",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Some_Grimeleech_Wings.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8c/Some_Grimeleech_Wings.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "8.50",
+  "droppedBy": "Grimeleech."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "noble_armor",
+  "name": "Noble Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Noble_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/12/Noble_Armor.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "11",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "1",
+  "weight": "120.00",
+  "droppedBy": "Ninguém"
+}

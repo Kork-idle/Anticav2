@@ -1,0 +1,11 @@
+{
+  "id": "health_potion",
+  "name": "Health Potion",
+  "category": "potion",
+  "sprite": "assets/potions/Health_Potion.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e2/Health_Potion.gif",
+  "attributes": "Regenera HP quando usado.",
+  "stackable": "",
+  "weight": "2.70",
+  "droppedBy": "Barbarian Bloodwalker, Barbarian Headsplitter, Barbarian Skullhunter, Bibby Bloodbath, Bonebeast, Cyclops, Cursed Ape, Dawnfly, Dark Apprentice, Dark Magician, Death Priest, Demon Skeleton, Dragon Hatchling, Dwarf Guard, Dworc Voodoomaster, Elf Arcanist, Elf Overseer, Emerald Damselfly, Frost Dragon Hatchling, Frost Giant, Frost Giantess, Ghoulish Hyaena, Golden Servant, Golden Servant Replica, Grave Guard, Haunted Treeling, Herald of Fire, Insectoid Scout, Insectoid Worker, Iron Servant, Kongra, Lizard Sentinel, Lizard Templar, Mad Scientist, Minotaur Guard, Mutated Rat, Orc Leader, Orc Warlord, Pirate Cook, Pirate Gunner, Renegade Orc, Salamander, Sea Captain, Terror Bird, The Snapper, Thornback Tortoise, Troll-Trained Salamander, Undead Gladiator, Valkyrie, Wailing Widow, Infernoid Hound, Infernoid Spiritual, Lizard Executioner, Lizard Commander, Lizard Henchman, Lizard Swordmaster.\nDurante Invasões:\nOodok Witchmaster, Undead Cavebear."
+}

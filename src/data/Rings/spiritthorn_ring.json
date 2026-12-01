@@ -1,0 +1,17 @@
+{
+  "id": "spiritthorn_ring",
+  "name": "Spiritthorn Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Spiritthorn_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b2/Spiritthorn_Ring.gif",
+  "levelReq": "400",
+  "vocation": "Knights",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Physical +2%, Fire +4%, Earth +4%, Energy +4%, Ice +4%",
+  "weight": "0.95",
+  "droppedBy": "Magma Bubble."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "knight_legs",
+  "name": "Knight Legs",
+  "category": "leg",
+  "sprite": "assets/legs/Knight_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b8/Knight_Legs.gif",
+  "levelReq": "0",
+  "vocation": "Knights and Paladins",
+  "armor": "8",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "70.00",
+  "droppedBy": "Black Knight, Cliff Strider, Cult Enforcer, Crystal Spider, Flameborn, Foam Stalker, Giant Spider, Gore Horn, Hellgorak, Hellspawn, Hide, Horadron, Lost Basher, Menacing Carnivor, Mooh'Tah Warrior, Nightmare, Orewalker, Plaguesmith, Sir Leonard, The Bloodweb, The Old Widow, Tormentor, Two-Headed Turtle, Usurper Knight, Usurper Warlock, Vicious Squire.\nDurante Invasões:\nMamma Longlegs."
+}

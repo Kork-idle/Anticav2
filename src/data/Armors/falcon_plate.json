@@ -1,0 +1,17 @@
+{
+  "id": "falcon_plate",
+  "name": "Falcon Plate",
+  "category": "armor",
+  "sprite": "assets/armors/Falcon_Plate.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/dc/Falcon_Plate.gif",
+  "levelReq": "300",
+  "vocation": "Knights",
+  "armor": "18",
+  "bonus": "Shielding +4",
+  "protection": "Physical +12%",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "4",
+  "weight": "188.00",
+  "droppedBy": "Grand Canon Dominus, Grand Master Oberon."
+}

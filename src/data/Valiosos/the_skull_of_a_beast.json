@@ -1,0 +1,11 @@
+{
+  "id": "the_skull_of_a_beast",
+  "name": "The Skull of a Beast",
+  "category": "valioso",
+  "sprite": "assets/valiosos/The_Skull_of_a_Beast.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ec/The_Skull_of_a_Beast.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.30",
+  "droppedBy": "Goshnar's Malice."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "fairy_wings",
+  "name": "Fairy Wings",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Fairy_Wings.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1d/Fairy_Wings.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.00",
+  "droppedBy": "Boogy, Dark Faun, Enfeebled Silencer, Kroazur, Raxias, Twisted Pooka, Weakened Frazzlemaw."
+}

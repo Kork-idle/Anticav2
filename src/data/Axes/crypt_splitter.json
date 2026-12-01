@@ -1,0 +1,20 @@
+{
+  "id": "crypt_splitter",
+  "name": "Crypt Splitter",
+  "category": "axe",
+  "sprite": "assets/axes/Crypt_Splitter.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/87/Crypt_Splitter.gif",
+  "levelReq": "450",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "58",
+  "elementalDamage": "Nenhum",
+  "defense": "33",
+  "defenseMod": "0",
+  "bonus": "Axe Fighting +4",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "4",
+  "weight": "80.00",
+  "droppedBy": "Ninguém."
+}

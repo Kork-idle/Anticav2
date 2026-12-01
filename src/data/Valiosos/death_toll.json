@@ -1,0 +1,11 @@
+{
+  "id": "death_toll",
+  "name": "Death Toll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Death_Toll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/74/Death_Toll.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.04",
+  "droppedBy": "Brain Head, Flimsy Lost Soul, Freakish Lost Soul, Irgix the Flimsy, Mean Lost Soul, Thaian, The Dread Maiden, The Fear Feaster, The Pale Worm, The Unwelcome, Unaz the Mean, Vok the Freakish."
+}

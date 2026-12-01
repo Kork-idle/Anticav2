@@ -1,0 +1,20 @@
+{
+  "id": "ink_sword",
+  "name": "Ink Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Ink_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a9/Ink_Sword.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "14",
+  "elementalDamage": "Nenhum",
+  "defense": "12",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "1",
+  "weight": "35.10",
+  "droppedBy": "Ninguém"
+}

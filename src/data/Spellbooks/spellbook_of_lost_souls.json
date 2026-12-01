@@ -1,0 +1,15 @@
+{
+  "id": "spellbook_of_lost_souls",
+  "name": "Spellbook of Lost Souls",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Spellbook_of_Lost_Souls.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/17/Spellbook_of_Lost_Souls.gif",
+  "levelReq": "60",
+  "vocation": "Sorcerers and Druids",
+  "defense": "32",
+  "bonus": "Magic Level +2",
+  "protection": "Nenhuma.",
+  "slots": "0",
+  "weight": "25.60",
+  "droppedBy": "Eradicator, Ferumbras Mortal Shell, Hellgorak, Horadron, Lady Tenebris, The Souldespoiler.\nDurante Invasões:\nDiblis the Fair, Ferumbras, Ghazbaran, The Pale Count."
+}

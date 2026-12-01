@@ -1,0 +1,11 @@
+{
+  "id": "malofur_s_lunchbox",
+  "name": "Malofur's Lunchbox",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Malofur's_Lunchbox.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/0c/Malofur%27s_Lunchbox.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.70",
+  "droppedBy": "Malofur Mangrinder."
+}

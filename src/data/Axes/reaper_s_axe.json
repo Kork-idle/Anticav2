@@ -1,0 +1,20 @@
+{
+  "id": "reaper_s_axe",
+  "name": "Reaper's Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Reaper's_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6a/Reaper%27s_Axe.gif",
+  "levelReq": "70",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "46",
+  "elementalDamage": "Nenhum",
+  "defense": "25",
+  "defenseMod": "+2",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "3",
+  "weight": "59.00",
+  "droppedBy": "Ragiaz.\nDurante Invasões:\nDracola."
+}

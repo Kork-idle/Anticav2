@@ -1,0 +1,11 @@
+{
+  "id": "cluster_of_solace",
+  "name": "Cluster of Solace",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Cluster_of_Solace.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e1/Cluster_of_Solace.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.80",
+  "droppedBy": "Choking Fear, Demon Outcast, Frazzlemaw, Guzzlemaw, Horadron, Kroazur, Lady Tenebris, Prince Drazzak, Reflection Of Mawhawk, Retching Horror, Silencer, Shiversleep, Terofar, Terrorsleep, The Sandking, Weakened Frazzlemaw, Zavarash.\nDurante Invasões:\nGaz'Haragoth, Mawhawk, Omrafir, Sight of Surrender."
+}

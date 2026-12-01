@@ -1,0 +1,17 @@
+{
+  "id": "crusader_helmet",
+  "name": "Crusader Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Crusader_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6a/Crusader_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "8",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "2",
+  "weight": "52.00",
+  "droppedBy": "Bibby Bloodbath, Brinebrute Inferniarch, Cliff Strider, Demon Outcast, Duke Krule, Orc Warlord, Spitter, Thul, Undead Elite Gladiator, Undead Gladiator.\nDurante Invasões:\nSight of Surrender."
+}

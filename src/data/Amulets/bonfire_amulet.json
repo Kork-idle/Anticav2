@@ -1,0 +1,17 @@
+{
+  "id": "bonfire_amulet",
+  "name": "Bonfire Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Bonfire_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3f/Bonfire_Amulet.gif",
+  "levelReq": "80",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "5",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Physical +60%, Fire +40%",
+  "weight": "7.00",
+  "droppedBy": "Desconhecido."
+}

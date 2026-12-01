@@ -1,0 +1,20 @@
+{
+  "id": "heroic_axe",
+  "name": "Heroic Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Heroic_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/03/Heroic_Axe.gif",
+  "levelReq": "60",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "44",
+  "elementalDamage": "Nenhum",
+  "defense": "24",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "61.00",
+  "droppedBy": "Ninguém."
+}

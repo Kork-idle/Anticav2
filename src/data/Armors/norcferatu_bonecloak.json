@@ -1,0 +1,17 @@
+{
+  "id": "norcferatu_bonecloak",
+  "name": "Norcferatu Bonecloak",
+  "category": "armor",
+  "sprite": "assets/armors/Norcferatu_Bonecloak.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/68/Norcferatu_Bonecloak.gif",
+  "levelReq": "270",
+  "vocation": "Druids",
+  "armor": "16",
+  "bonus": "Earth Magic Level +6, Healing Magic Level +3",
+  "protection": "Ice +8%",
+  "augments": "Ultimate Terra Strike -> +14% critical extra damage, Ultimate Terra Strike -> +5% critical hit chance",
+  "slots": "1",
+  "tier": "4",
+  "weight": "42.00",
+  "droppedBy": "Vladrukh."
+}

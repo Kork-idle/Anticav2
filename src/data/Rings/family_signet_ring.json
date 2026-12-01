@@ -1,0 +1,17 @@
+{
+  "id": "family_signet_ring",
+  "name": "Family Signet Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Family_Signet_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1b/Family_Signet_Ring.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "0.80",
+  "droppedBy": "Ninguém."
+}

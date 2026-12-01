@@ -1,0 +1,17 @@
+{
+  "id": "strange_talisman",
+  "name": "Strange Talisman",
+  "category": "amulet",
+  "sprite": "assets/amulets/Strange_Talisman.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/66/Strange_Talisman.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "200",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Energy +10%",
+  "weight": "2.90",
+  "droppedBy": "Arachnophobica, Baleful Bunny, Burning Gladiator, Elder Mummy, Mummy, Mutated Human."
+}

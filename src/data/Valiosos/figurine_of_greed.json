@@ -1,0 +1,11 @@
+{
+  "id": "figurine_of_greed",
+  "name": "Figurine of Greed",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Figurine_of_Greed.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d7/Figurine_of_Greed.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.44",
+  "droppedBy": "Goshnar's Greed."
+}

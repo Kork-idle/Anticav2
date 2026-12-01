@@ -1,0 +1,15 @@
+{
+  "id": "plate_shield",
+  "name": "Plate Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Plate_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/86/Plate_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "23",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "65.00",
+  "droppedBy": "Assassin, Cyclops, Cyclops Drone, Cyclops Smith, Crazed Dwarf, Elf, Gladiator, Gozzler, Iks Aucar, Juvenile Cyclops, Minotaur, Minotaur Bruiser, Minotaur Cult Follower, Mutated Rat, Orc Cult Fanatic, Orc Leader, Pirate Marauder, Renegade Orc, Rorc, Scar Tribe Warrior, Tarantula, Tortoise, Wailing Widow, War Golem, Werewolf."
+}

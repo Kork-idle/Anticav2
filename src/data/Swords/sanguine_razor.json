@@ -1,0 +1,20 @@
+{
+  "id": "sanguine_razor",
+  "name": "Sanguine Razor",
+  "category": "sword",
+  "sprite": "assets/swords/Sanguine_Razor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fb/Sanguine_Razor.gif",
+  "levelReq": "600",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "8",
+  "elementalDamage": "50 Energy",
+  "defense": "35",
+  "defenseMod": "0",
+  "bonus": "Sword Fighting +4",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "4",
+  "weight": "81.00",
+  "droppedBy": "Bakragore, Chagorz, Ichgahal, Murcion e Vemiath, dentro de uma Bag You Covet."
+}

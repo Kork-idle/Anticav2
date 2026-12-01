@@ -1,0 +1,11 @@
+{
+  "id": "powerful_epiphany_scroll",
+  "name": "Powerful Epiphany Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Powerful_Epiphany_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6b/Powerful_Epiphany_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Powerful de Epiphany (Skillboost de Nível Mágico).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

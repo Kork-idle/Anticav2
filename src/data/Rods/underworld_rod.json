@@ -1,0 +1,18 @@
+{
+  "id": "underworld_rod",
+  "name": "Underworld Rod",
+  "category": "rod",
+  "sprite": "assets/rods/Underworld_Rod.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cc/Underworld_Rod.gif",
+  "levelReq": "42",
+  "vocation": "Druids",
+  "damageType": "Death",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "65",
+  "slots": "2",
+  "tier": "1",
+  "weight": "29.00",
+  "droppedBy": "Ancient Spawn of Morgathla, Arachnophobica, Arbaziloth, Black Sphinx Acolyte, Blood Priest, Carnivostrich, Choking Fear, Dark Carnisylvan, Drume, Faceless Bane, Grim Reaper, Grimeleech, Infernal Phantom, Madareth, Metal Gargoyle, Midnight Asura, Poisonous Carnisylvan, Retching Horror, Sharpclaw, Sopping Corpus, Tarbaz, The Diamond Blossom, The False God, The Souldespoiler, Tremor Worm, True Midnight Asura, Usurper Warlock, Venerable Girtablilu, Werebadger, Worm Priestess, Rotten Golem.\nDurante Invasões:\nFeroxa (Mortal)."
+}

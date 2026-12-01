@@ -1,0 +1,20 @@
+{
+  "id": "summerblade",
+  "name": "Summerblade",
+  "category": "sword",
+  "sprite": "assets/swords/Summerblade.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/78/Summerblade.gif",
+  "levelReq": "200",
+  "vocation": "Knights",
+  "hands": "Uma",
+  "attack": "10",
+  "elementalDamage": "41 Fire",
+  "defense": "20",
+  "defenseMod": "+3",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "3",
+  "weight": "43.00",
+  "droppedBy": "Izcandar the Banished."
+}

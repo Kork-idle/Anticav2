@@ -1,0 +1,17 @@
+{
+  "id": "velvet_mantle",
+  "name": "Velvet Mantle",
+  "category": "armor",
+  "sprite": "assets/armors/Velvet_Mantle.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/58/Velvet_Mantle.gif",
+  "levelReq": "75",
+  "vocation": "Sorcerers",
+  "armor": "12",
+  "bonus": "Nenhum",
+  "protection": "Energy +12%, Earth -12%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "28.50",
+  "droppedBy": "Ferumbras Mortal Shell, The False God.\nDurante Invasões:\nFerumbras."
+}

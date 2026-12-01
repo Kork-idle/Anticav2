@@ -1,0 +1,11 @@
+{
+  "id": "battle_stone",
+  "name": "Battle Stone",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Battle_Stone.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/10/Battle_Stone.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.50",
+  "droppedBy": "Armadile, Behemoth, Ogre Brute."
+}

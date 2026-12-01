@@ -1,0 +1,11 @@
+{
+  "id": "intricate_cloud_fabric_scroll",
+  "name": "Intricate Cloud Fabric Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Intricate_Cloud_Fabric_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b5/Intricate_Cloud_Fabric_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Intricate de Cloud Fabric (Proteção de Energia).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

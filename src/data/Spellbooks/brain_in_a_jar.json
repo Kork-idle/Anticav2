@@ -1,0 +1,15 @@
+{
+  "id": "brain_in_a_jar",
+  "name": "Brain in a Jar",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Brain_in_a_Jar.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a9/Brain_in_a_Jar.gif",
+  "levelReq": "180",
+  "vocation": "Sorcerers and Druids",
+  "defense": "31",
+  "bonus": "Magic Level +3",
+  "protection": "Earth +7%",
+  "slots": "1",
+  "weight": "27.00",
+  "droppedBy": "Maxxenius."
+}

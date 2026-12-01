@@ -1,0 +1,11 @@
+{
+  "id": "wealth_duplex",
+  "name": "Wealth Duplex",
+  "category": "potion",
+  "sprite": "assets/potions/Wealth_Duplex.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/77/Wealth_Duplex.gif",
+  "attributes": "Dobra o loot de todos os monstros normais mortos, por uma hora.",
+  "stackable": "",
+  "weight": "2.10",
+  "droppedBy": "Ninguém"
+}

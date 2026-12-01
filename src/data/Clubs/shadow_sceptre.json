@@ -1,0 +1,20 @@
+{
+  "id": "shadow_sceptre",
+  "name": "Shadow Sceptre",
+  "category": "club",
+  "sprite": "assets/clubs/Shadow_Sceptre.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/35/Shadow_Sceptre.gif",
+  "levelReq": "35",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "39",
+  "elementalDamage": "Nenhum",
+  "defense": "17",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "41.00",
+  "droppedBy": "Anomaly, Burning Book, Choking Fear, Darklight Matter, Elder Wyrm, Enfeebled Silencer, Eyeless Devourer, Ferumbras Mortal Shell, Lady Tenebris, Nightmare Scion, Phantasm, Silencer, Shulgrax, Spectre, The Last Lore Keeper, The Unarmored Voidborn.\nDurante Invasões:\nFerumbras."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "studded_armor",
+  "name": "Studded Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Studded_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/87/Studded_Armor.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "5",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "71.00",
+  "droppedBy": "Brittle Skeleton, Crazed Dwarf, Dwarf, Dwarf Miner, Elf, Minotaur Bruiser, Minotaur Poacher, Orc, Scar Tribe Shaman, Troll Marauder, Woodling."
+}

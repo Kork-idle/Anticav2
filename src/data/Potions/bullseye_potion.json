@@ -1,0 +1,11 @@
+{
+  "id": "bullseye_potion",
+  "name": "Bullseye Potion",
+  "category": "potion",
+  "sprite": "assets/potions/Bullseye_Potion.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/99/Bullseye_Potion.gif",
+  "attributes": "Dá +5 de distance skill e -10 shielding por 10 minutos.",
+  "stackable": "",
+  "weight": "2.90",
+  "droppedBy": "Adventurer Group, Alptramun, Crazed Summer Vanguard, Chagorz, Count Vlarkorth, Drume, Duke Krule, Elder Forest Fury, Ghulosh, Gorzindel, Haunted Treeling, Ichgahal, Izcandar the Banished, Madareth, Mad Mage, Maior Domus, Malofur Mangrinder, Maxxenius, Minotaur Amazon, Naga Archer, Phosphorus, Plagueroot, Raging Mage, Razzagorn, Scarlett Etzel, Shaburak Demon, Shaburak Lord, Shaburak Prince, Tentugly's Head, The Brainstealer, The Dread Maiden, The Enraged Thorn Knight, The Monster, The Nightmare Beast, The Scourge of Oblivion, Timira the Many-Headed.\nDurante Invasões:\nGhazbaran, Zushuka (Mortal), Yakchal."
+}

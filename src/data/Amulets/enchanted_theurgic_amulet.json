@@ -1,0 +1,17 @@
+{
+  "id": "enchanted_theurgic_amulet",
+  "name": "Enchanted Theurgic Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Enchanted_Theurgic_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8d/Enchanted_Theurgic_Amulet.gif",
+  "levelReq": "220",
+  "vocation": "Sorcerers and Druids",
+  "armor": "2",
+  "charges": "-",
+  "durationMin": "120",
+  "attributes": "Nenhum.",
+  "bonus": "Magic Level +3",
+  "protection": "Physical +3%, Earth +14%",
+  "weight": "5.00",
+  "droppedBy": "Bragrumol, Mozradek, Urmahlullu the Weakened, Xogixath."
+}

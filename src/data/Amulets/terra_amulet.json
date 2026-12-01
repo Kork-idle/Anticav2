@@ -1,0 +1,17 @@
+{
+  "id": "terra_amulet",
+  "name": "Terra Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Terra_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ed/Terra_Amulet.gif",
+  "levelReq": "60",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "200",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Earth +20%, Fire -10%",
+  "weight": "5.00",
+  "droppedBy": "Adult Goanna, Baleful Bunny, Bashmu, Boogy, Cursed Book, Deathbine, Deepworm, Drillworm, Exotic Bat, Glooth Brigand, Gorgo, Hideous Fungus, Honey Elemental, Humongous Fungus, Ink Blob, Ink Splash, Lamassu, Massive Earth Elemental, Medusa, Megasylvan Yselda, Ogre Sage, Omnivora, Plagirath, Spiky Carnivor, Two-Headed Turtle, Wrathful Archivist, Young Goanna, Rotten Golem."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "enchanted_swan_amulet_of_balance",
+  "name": "Enchanted Swan Amulet of Balance",
+  "category": "amulet",
+  "sprite": "assets/amulets/Enchanted_Swan_Amulet_of_Balance.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/5d/Enchanted_Swan_Amulet_of_Balance.gif",
+  "levelReq": "270",
+  "vocation": "Monks",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "180",
+  "attributes": "Nenhum.",
+  "bonus": "Fist Fighting +4, Magic Level +2",
+  "protection": "Physical +4%, Ice +12%",
+  "weight": "5.30",
+  "droppedBy": "The Moonsnow Magnolia."
+}

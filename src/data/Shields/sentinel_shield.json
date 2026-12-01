@@ -1,0 +1,15 @@
+{
+  "id": "sentinel_shield",
+  "name": "Sentinel Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Sentinel_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/22/Sentinel_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "29",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "49.00",
+  "droppedBy": "Lizard Sentinel, Lizard Henchman."
+}

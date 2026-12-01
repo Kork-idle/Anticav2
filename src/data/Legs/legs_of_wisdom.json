@@ -1,0 +1,17 @@
+{
+  "id": "legs_of_wisdom",
+  "name": "Legs of Wisdom",
+  "category": "leg",
+  "sprite": "assets/legs/Legs_of_Wisdom.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1f/Legs_of_Wisdom.gif",
+  "levelReq": "80",
+  "vocation": "Monks",
+  "armor": "4",
+  "bonus": "Fist Fighting +1",
+  "protection": "Energy +3%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "26.00",
+  "droppedBy": "Elder Wyrm."
+}

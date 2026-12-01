@@ -1,0 +1,17 @@
+{
+  "id": "frostflower_boots",
+  "name": "Frostflower Boots",
+  "category": "boot",
+  "sprite": "assets/boots/Frostflower_Boots.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b8/Frostflower_Boots.gif",
+  "levelReq": "270",
+  "vocation": "Knights",
+  "armor": "3",
+  "bonus": "Nenhum",
+  "protection": "Physical +5%, Ice +5%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "4",
+  "weight": "11.00",
+  "droppedBy": "Timira the Many-Headed."
+}

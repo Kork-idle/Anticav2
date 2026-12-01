@@ -1,0 +1,20 @@
+{
+  "id": "knight_axe",
+  "name": "Knight Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Knight_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4e/Knight_Axe.gif",
+  "levelReq": "25",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "33",
+  "elementalDamage": "Nenhum",
+  "defense": "21",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "59.00",
+  "droppedBy": "Afflicted Strider, Amenef The Burning, Black Knight, Blemished Spawn, Crusader, Execowtioner, Giant Rat, Girtablilu Warrior, Hellhound, Hulking Carnisylvan, Kerberos, Lost Basher, Lost Berserker, Lost Exile, Lost Husher, Minotaur Invader, Morguthis, Pirat Cutthroat, Poisonous Carnisylvan, Sir Leonard, Sir Leopold, Skeleton Elite Warrior, Thanatursus, The Enraged Thorn Knight, Tremendous Tyrant, Undead Elite Gladiator, Undead Gladiator.\nDurante Eventos:\nFluffy."
+}

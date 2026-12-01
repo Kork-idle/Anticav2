@@ -1,0 +1,11 @@
+{
+  "id": "figurine_of_cruelty",
+  "name": "Figurine of Cruelty",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Figurine_of_Cruelty.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8a/Figurine_of_Cruelty.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.44",
+  "droppedBy": "Goshnar's Cruelty."
+}

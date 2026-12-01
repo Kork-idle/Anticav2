@@ -1,0 +1,20 @@
+{
+  "id": "furry_club",
+  "name": "Furry Club",
+  "category": "club",
+  "sprite": "assets/clubs/Furry_Club.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/76/Furry_Club.gif",
+  "levelReq": "20",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "31",
+  "elementalDamage": "Nenhum",
+  "defense": "19",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "42.00",
+  "droppedBy": "Bloodback, Clomp, Headpecker, Hulking Prehemoth, Mammoth, Shadowpelt, The Bloodtusk, Werebear, Wereboar.\nDurante Invasões:\nOwin (Criatura)."
+}

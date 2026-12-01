@@ -1,0 +1,11 @@
+{
+  "id": "gold_coin",
+  "name": "Gold Coin",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Gold_Coin.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b0/Gold_Coin.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.01",
+  "droppedBy": "Quase todas as criaturas."
+}

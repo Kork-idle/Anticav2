@@ -1,0 +1,20 @@
+{
+  "id": "ravager_s_axe",
+  "name": "Ravager's Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Ravager's_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fe/Ravager%27s_Axe.gif",
+  "levelReq": "70",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "49",
+  "elementalDamage": "Nenhum",
+  "defense": "14",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "3",
+  "weight": "52.50",
+  "droppedBy": "Ancient Spawn of Morgathla, Morguthis.\nDurante Invasões:\nMr. Punish."
+}

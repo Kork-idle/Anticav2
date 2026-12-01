@@ -1,0 +1,18 @@
+{
+  "id": "ferumbras_staff_enchanted_wand",
+  "name": "Ferumbras' Staff (Enchanted Wand)",
+  "category": "wand",
+  "sprite": "assets/wands/Ferumbras'_Staff_(Enchanted_Wand).gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/87/Ferumbras%27_Staff_%28Enchanted_Wand%29.gif",
+  "levelReq": "100",
+  "vocation": "Sorcerers",
+  "damageType": "Energy",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "110",
+  "slots": "0",
+  "tier": "0",
+  "weight": "34.00",
+  "droppedBy": "Ninguém."
+}

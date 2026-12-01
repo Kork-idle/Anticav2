@@ -1,0 +1,20 @@
+{
+  "id": "the_calamity",
+  "name": "The Calamity",
+  "category": "sword",
+  "sprite": "assets/swords/The_Calamity.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bc/The_Calamity.gif",
+  "levelReq": "100",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "51",
+  "elementalDamage": "Nenhum",
+  "defense": "35",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "3",
+  "weight": "68.00",
+  "droppedBy": "The Scourge of Oblivion."
+}

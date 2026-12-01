@@ -1,0 +1,20 @@
+{
+  "id": "broken_macuahuitl",
+  "name": "Broken Macuahuitl",
+  "category": "sword",
+  "sprite": "assets/swords/Broken_Macuahuitl.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/55/Broken_Macuahuitl.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "1",
+  "elementalDamage": "Nenhum",
+  "defense": "1",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "0",
+  "weight": "24.00",
+  "droppedBy": "Ahau."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "glacial_rod",
+  "name": "Glacial Rod",
+  "category": "rod",
+  "sprite": "assets/rods/Glacial_Rod.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8f/Glacial_Rod.gif",
+  "levelReq": "65",
+  "vocation": "Druids",
+  "damageType": "Ice",
+  "bonus": "Magic Level +1",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "85",
+  "slots": "0",
+  "tier": "2",
+  "weight": "37.00",
+  "droppedBy": "Animated Feather, Burster Spectre, Cliff Strider, Flimsy Lost Soul, Icecold Book, Ironblight.\nDurante Eventos:\nGelidrazah the Frozen, Schiach."
+}

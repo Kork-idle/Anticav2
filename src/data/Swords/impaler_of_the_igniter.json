@@ -1,0 +1,20 @@
+{
+  "id": "impaler_of_the_igniter",
+  "name": "Impaler of the Igniter",
+  "category": "sword",
+  "sprite": "assets/swords/Impaler_of_the_Igniter.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3a/Impaler_of_the_Igniter.gif",
+  "levelReq": "150",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "25",
+  "elementalDamage": "26 Fire",
+  "defense": "31",
+  "defenseMod": "+3",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "4",
+  "weight": "59.00",
+  "droppedBy": "Mazoran."
+}

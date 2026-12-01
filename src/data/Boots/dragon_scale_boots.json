@@ -1,0 +1,17 @@
+{
+  "id": "dragon_scale_boots",
+  "name": "Dragon Scale Boots",
+  "category": "boot",
+  "sprite": "assets/boots/Dragon_Scale_Boots.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e1/Dragon_Scale_Boots.gif",
+  "levelReq": "70",
+  "vocation": "Knights and Paladins",
+  "armor": "3",
+  "bonus": "Nenhum",
+  "protection": "Fire +3%, Ice -3%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "4",
+  "weight": "18.50",
+  "droppedBy": "Durante Invasões:\nZulazza the Corruptor."
+}

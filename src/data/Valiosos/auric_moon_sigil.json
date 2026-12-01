@@ -1,0 +1,11 @@
+{
+  "id": "auric_moon_sigil",
+  "name": "Auric Moon Sigil",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Auric_Moon_Sigil.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2d/Auric_Moon_Sigil.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.80",
+  "droppedBy": "Phosphorus (A partir da dificuldade 25)."
+}

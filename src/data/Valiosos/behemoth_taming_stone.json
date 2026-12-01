@@ -1,0 +1,11 @@
+{
+  "id": "behemoth_taming_stone",
+  "name": "Behemoth Taming Stone",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Behemoth_Taming_Stone.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bc/Behemoth_Taming_Stone.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0",
+  "droppedBy": "Ninguém"
+}

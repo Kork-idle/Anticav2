@@ -1,0 +1,11 @@
+{
+  "id": "christmas_token",
+  "name": "Christmas Token",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Christmas_Token.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ef/Christmas_Token.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.05",
+  "droppedBy": "Ninguém."
+}

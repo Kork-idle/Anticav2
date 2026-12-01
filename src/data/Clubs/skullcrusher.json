@@ -1,0 +1,20 @@
+{
+  "id": "skullcrusher",
+  "name": "Skullcrusher",
+  "category": "club",
+  "sprite": "assets/clubs/Skullcrusher.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3d/Skullcrusher.gif",
+  "levelReq": "85",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "51",
+  "elementalDamage": "Nenhum",
+  "defense": "20",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "3",
+  "weight": "120.00",
+  "droppedBy": "Ferumbras Mortal Shell.\nDurante Invasões:\nFerumbras."
+}

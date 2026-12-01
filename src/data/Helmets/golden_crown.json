@@ -1,0 +1,17 @@
+{
+  "id": "golden_crown",
+  "name": "Golden Crown",
+  "category": "helmet",
+  "sprite": "assets/helmets/Golden_Crown.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7f/Golden_Crown.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "20.00",
+  "droppedBy": "Ninguém."
+}

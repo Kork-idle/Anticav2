@@ -1,0 +1,11 @@
+{
+  "id": "lion_s_mane",
+  "name": "Lion's Mane",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Lion's_Mane.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/04/Lion%27s_Mane.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.80",
+  "droppedBy": "Lion, Noble Lion, Roaring Lion, Werelion, Werelioness.\nDurante Invasões:\nZomba."
+}

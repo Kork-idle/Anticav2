@@ -1,0 +1,17 @@
+{
+  "id": "golden_boots",
+  "name": "Golden Boots",
+  "category": "boot",
+  "sprite": "assets/boots/Golden_Boots.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d4/Golden_Boots.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "4",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "3",
+  "weight": "31.00",
+  "droppedBy": "Zugurosh, Prince Drazzak.\nDurante Invasões:\nGhazbaran."
+}

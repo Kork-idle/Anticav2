@@ -1,0 +1,17 @@
+{
+  "id": "death_ring",
+  "name": "Death Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Death_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d1/Death_Ring.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "charges": "-",
+  "durationMin": "7,5",
+  "attributes": "Nenhum.",
+  "bonus": "Shielding -10",
+  "protection": "Death +5%",
+  "weight": "0.80",
+  "droppedBy": "Adlerauge, Arachnophobica, Arbaziloth, Betrayed Wraith, Blight Mariner, Blightwalker, Bretzecutioner, Burning Book, Clavius, Court Warlock, Dark Torturer, Dawnfire Asura, Defiler, Destroyer, Diabolic Imp, Fury, Golgordan, Grave Guard, Gravedigger, Grim Reaper, Hand of Cursed Fate, Latrivan, Lost Soul, Madareth, Michael the Stalwart, Nightmare, Nightmare Scion, Norcferatu Nightweaver, Phantasm, Rotten Man-Maggot, Shulgrax, Sir Leonard, Sir Leopold, Souleater, Spectre, Spidris, Spidris Elite, The Blazing Rose, The Diamond Blossom, Tormentor, True Dawnfire Asura, Undead Dragon, Wrathful Archivist, Zanakeph.\nDurante Invasões:\nDracola, Furyosa, Ghazbaran, Morgaroth, Orshabaal.\nDurante Eventos:\nHaunted Dragon, Zorvorax."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chain_armor",
+  "name": "Chain Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Chain_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/29/Chain_Armor.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "6",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "1",
+  "weight": "100.00",
+  "droppedBy": "Barbarian Bloodwalker, Barbarian Brutetamer, Blood Crab, Deepsea Blood Crab, Dwarf Soldier, Juvenile Cyclops, Lizard Sentinel, Minotaur, Minotaur Bruiser, Minotaur Guard, Minotaur Poacher, Orc Berserker, Orc Shaman, Orc Warrior, Pirate Marauder, Quara Mantassin Scout, Scar Tribe Warrior, Valkyrie."
+}

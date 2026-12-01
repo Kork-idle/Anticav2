@@ -1,0 +1,11 @@
+{
+  "id": "herald_s_insignia",
+  "name": "Herald's Insignia",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Herald's_Insignia.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ea/Herald%27s_Insignia.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "12.50",
+  "droppedBy": "Dragon Hoard."
+}

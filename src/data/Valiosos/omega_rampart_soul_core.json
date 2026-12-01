@@ -1,0 +1,11 @@
+{
+  "id": "omega_rampart_soul_core",
+  "name": "Omega Rampart Soul Core",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Omega_Rampart_Soul_Core.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d8/Omega_Rampart_Soul_Core.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "10.00",
+  "droppedBy": "Omega Rampart em sua forma Demoníaca."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "harmony_amulet",
+  "name": "Harmony Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Harmony_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1c/Harmony_Amulet.gif",
+  "levelReq": "0",
+  "vocation": "Monks",
+  "armor": "2",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Fist Fighting +1",
+  "protection": "Nenhuma.",
+  "weight": "5.10",
+  "droppedBy": "The Corruptor"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "wand_of_destruction",
+  "name": "Wand of Destruction",
+  "category": "wand",
+  "sprite": "assets/wands/Wand_of_Destruction.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/78/Wand_of_Destruction.gif",
+  "levelReq": "200",
+  "vocation": "Sorcerers",
+  "damageType": "Energy",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "88",
+  "slots": "2",
+  "tier": "2",
+  "weight": "35.00",
+  "droppedBy": "Ninguém."
+}

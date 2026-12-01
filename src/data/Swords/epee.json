@@ -1,0 +1,20 @@
+{
+  "id": "epee",
+  "name": "Epee",
+  "category": "sword",
+  "sprite": "assets/swords/Epee.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d1/Epee.gif",
+  "levelReq": "30",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "37",
+  "elementalDamage": "Nenhum",
+  "defense": "23",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "14.50",
+  "droppedBy": "Amenef The Burning, Brachiodemon, Esmeralda, Girtablilu Warrior, Goggle Cake, Hulking Carnisylvan, Insectoid Worker, Ironblight, Swarmer, Tarbaz, The Lord of the Lice, War Golem, Werewolf, Yielothax.\nDurante Invasões:\nFeroxa (Mortal), The Pale Count."
+}

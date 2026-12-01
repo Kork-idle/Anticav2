@@ -1,0 +1,18 @@
+{
+  "id": "hailstorm_rod",
+  "name": "Hailstorm Rod",
+  "category": "rod",
+  "sprite": "assets/rods/Hailstorm_Rod.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1f/Hailstorm_Rod.gif",
+  "levelReq": "33",
+  "vocation": "Druids",
+  "damageType": "Ice",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "65",
+  "slots": "0",
+  "tier": "1",
+  "weight": "27.00",
+  "droppedBy": "Adept of the Cult, Animated Feather, Blemished Spawn, Blightwalker, Bluebeak, Burster Spectre, Crazed Winter Rearguard, Crystal Wolf, Dark Carnisylvan, Faceless Bane, Flimsy Lost Soul, Ice Witch, Infernal Phantom, Irgix the Flimsy, Madareth, Marid, Melting Frozen Horror, Priestess, The Sandking, Tremendous Tyrant, Varnished Diremaw, Werehyaena Shaman.\nDurante Eventos:\nAnimated Snowman, Ice Dragon."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "studded_legs",
+  "name": "Studded Legs",
+  "category": "leg",
+  "sprite": "assets/legs/Studded_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6c/Studded_Legs.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "2",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "26.00",
+  "droppedBy": "Gang Member, Juvenile Cyclops, Orc Spearman, Scar Tribe Shaman, Scar Tribe Warrior."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "glooth_bag",
+  "name": "Glooth Bag",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Glooth_Bag.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f1/Glooth_Bag.gif",
+  "attributes": "Pode-se dar \"Use\" nela.",
+  "stackable": "",
+  "weight": "30.00",
+  "droppedBy": "Deep Terror, Empowered Glooth Horror, Glooth Bandit, Glooth Brigand, Professor Maxxen, Tremor Worm."
+}

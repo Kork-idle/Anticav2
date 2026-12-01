@@ -1,0 +1,11 @@
+{
+  "id": "basic_lich_shroud_scroll",
+  "name": "Basic Lich Shroud Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Basic_Lich_Shroud_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/9e/Basic_Lich_Shroud_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Basic de Lich Shroud (Proteção de Morte).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Criaturas Echo Wardens."
+}

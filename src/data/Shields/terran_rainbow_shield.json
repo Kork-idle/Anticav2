@@ -1,0 +1,15 @@
+{
+  "id": "terran_rainbow_shield",
+  "name": "Terran Rainbow Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Terran_Rainbow_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/45/Terran_Rainbow_Shield.gif",
+  "levelReq": "100",
+  "vocation": "Knights",
+  "slots": "0",
+  "defense": "49",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "69.00",
+  "droppedBy": "Ninguém."
+}

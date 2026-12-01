@@ -1,0 +1,17 @@
+{
+  "id": "post_officer_s_hat",
+  "name": "Post Officer's Hat",
+  "category": "helmet",
+  "sprite": "assets/helmets/Post_Officer's_Hat.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d0/Post_Officer%27s_Hat.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "7.00",
+  "droppedBy": "Ninguém"
+}

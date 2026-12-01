@@ -1,0 +1,11 @@
+{
+  "id": "crystal_coin",
+  "name": "Crystal Coin",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Crystal_Coin.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/55/Crystal_Coin.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.10",
+  "droppedBy": "Adventurer Group, Alptramun, Amenef The Burning, Ancient Spawn of Morgathla, Arbaziloth, Bloated Man-Maggot, Bone Overlord, Count Vlarkorth, Court Warlock, Creepy Crawler, Crypt Construct, Crypt Fiend, Crypt Mage, Cyclursus, Darklight Construct, Darklight Emitter, Darklight Source, Drume, Duke Krule, Eldritch Dragon Lord, Emerald Tortoise, Ghulosh, Gore Horn, Gorerilla, Gorzindel, Haunted Hunter, Headpecker, Hulking Prehemoth, Ice Horror, Infernal Phantom, Izcandar the Banished, King Zelos, Lokathmor, Malofur Mangrinder, Mantosaurus, Maxxenius, Mazzinor, Mercurial Menace, Murcion, Nighthunter, Noxious Ripptor, Oozing Corpus, Overseer Osverger, Plagueroot, Ratmiral Blackwhiskers, Raubritter Chastener, Roaming Dread, Rotten Golem, Rotten Man-Maggot, Scarlett Etzel, Shrieking Cry-Stal, Sulphider, The Baron from Below, The Brainstealer, The Count Of The Core, The Dread Maiden, The Duke Of The Depths, The Gravedigger, The Nightmare Beast, The Pale Worm, The Rootkraken, The Scourge of Oblivion, The Unwelcome, Timira the Many-Headed, True Dawnfire Asura, True Midnight Asura, Turbulent Elemental, Undertaker, Walking Dread, Wandering Pillar.\nDurante Invasões:\nGaz'Haragoth, Morshabaal.\nDurante Eventos:\nThe Percht Queen."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "powerful_lich_shroud_scroll",
+  "name": "Powerful Lich Shroud Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Powerful_Lich_Shroud_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bb/Powerful_Lich_Shroud_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Powerful de Lich Shroud (Proteção de Morte).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

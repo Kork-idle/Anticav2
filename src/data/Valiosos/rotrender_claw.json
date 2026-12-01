@@ -1,0 +1,11 @@
+{
+  "id": "rotrender_claw",
+  "name": "Rotrender Claw",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Rotrender_Claw.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1c/Rotrender_Claw.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.25",
+  "droppedBy": "Rotrender"
+}

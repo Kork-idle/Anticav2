@@ -1,0 +1,17 @@
+{
+  "id": "corrupted_moonsilver_sabatons",
+  "name": "Corrupted Moonsilver Sabatons",
+  "category": "boot",
+  "sprite": "assets/boots/Corrupted_Moonsilver_Sabatons.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a0/Corrupted_Moonsilver_Sabatons.gif",
+  "levelReq": "700",
+  "vocation": "Knights",
+  "armor": "5",
+  "bonus": "Speed + 20, Axe Fighting +2, Club Fighting +2, Sword Fighting +2",
+  "protection": "Physical +7%, Energy +5%, Holy +4%",
+  "augments": "Groundshaker -> +12% critical extra damage",
+  "slots": "1",
+  "tier": "4",
+  "weight": "18.20",
+  "droppedBy": "Banner's Nemesis."
+}

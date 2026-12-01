@@ -1,0 +1,17 @@
+{
+  "id": "scale_armor",
+  "name": "Scale Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Scale_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/84/Scale_Armor.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "9",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "105.00",
+  "droppedBy": "Barbarian Headsplitter, Barbarian Skullhunter, Dwarf Guard, Ghoul, Lizard Sentinel, Minotaur Archer, Mutated Human, Orc Rider, Pirate Cutthroat, Quara Predator Scout, Undead Prospector, Lizard Commander.\nDurante Invasões:\nGrorlam."
+}

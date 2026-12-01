@@ -1,0 +1,16 @@
+{
+  "id": "poison_field_rune",
+  "name": "Poison Field Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Poison_Field_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/59/Poison_Field_Rune.gif",
+  "spellWords": "adevo grav pox",
+  "vocation": "Druids, Sorcerers.",
+  "premiumOnly": "",
+  "levelToMake": "14",
+  "levelToUse": "14",
+  "magicLevelToUse": "0",
+  "manaToMake": "200",
+  "soulPoints": "1",
+  "effect": "Cria um Poison Gas."
+}

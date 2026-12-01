@@ -1,0 +1,17 @@
+{
+  "id": "koshei_s_ancient_amulet",
+  "name": "Koshei's Ancient Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Koshei's_Ancient_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/5a/Koshei%27s_Ancient_Amulet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Death +8%, Holy -50%",
+  "weight": "5.50",
+  "droppedBy": "Ninguém."
+}

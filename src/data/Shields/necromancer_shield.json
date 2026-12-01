@@ -1,0 +1,15 @@
+{
+  "id": "necromancer_shield",
+  "name": "Necromancer Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Necromancer_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/33/Necromancer_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "49",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "32.00",
+  "droppedBy": "Ninguém."
+}

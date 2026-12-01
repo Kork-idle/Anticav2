@@ -1,0 +1,17 @@
+{
+  "id": "stoic_iks_culet",
+  "name": "Stoic Iks Culet",
+  "category": "leg",
+  "sprite": "assets/legs/Stoic_Iks_Culet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7d/Stoic_Iks_Culet.gif",
+  "levelReq": "250",
+  "vocation": "Knights",
+  "armor": "9",
+  "bonus": "Sword Fighting +2, Axe Fighting +2, Club Fighting +2",
+  "protection": "Physical +4%, Energy + 2%",
+  "augments": "Intense Wound Cleansing -> +50% base healing",
+  "slots": "0",
+  "tier": "4",
+  "weight": "51.00",
+  "droppedBy": "Mitmah Vanguard."
+}

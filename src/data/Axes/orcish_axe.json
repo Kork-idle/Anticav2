@@ -1,0 +1,20 @@
+{
+  "id": "orcish_axe",
+  "name": "Orcish Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Orcish_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/68/Orcish_Axe.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "23",
+  "elementalDamage": "Nenhum",
+  "defense": "12",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "45.00",
+  "droppedBy": "Bibby Bloodbath, Orc Cult Inquisitor, Orc Cult Minion, Orc Cultist, Orc Marauder, Orc Rider, Orc Warlord, Orclops Bloodbreaker, Orclops Doomhauler, Orclops Ravager, Rorc.\nDurante Invasões:\nCublarc the Plunderer, Warlord Ruzad."
+}

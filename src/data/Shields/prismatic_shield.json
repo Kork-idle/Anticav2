@@ -1,0 +1,15 @@
+{
+  "id": "prismatic_shield",
+  "name": "Prismatic Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Prismatic_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b7/Prismatic_Shield.gif",
+  "levelReq": "150",
+  "vocation": "Knights",
+  "slots": "0",
+  "defense": "49",
+  "skillBonus": "Shielding +2",
+  "protection": "Physical +4%",
+  "weight": "72.00",
+  "droppedBy": "Ninguém."
+}

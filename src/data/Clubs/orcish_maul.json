@@ -1,0 +1,20 @@
+{
+  "id": "orcish_maul",
+  "name": "Orcish Maul",
+  "category": "club",
+  "sprite": "assets/clubs/Orcish_Maul.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/dc/Orcish_Maul.gif",
+  "levelReq": "35",
+  "vocation": "Todas",
+  "hands": "Duas",
+  "attack": "42",
+  "elementalDamage": "Nenhum",
+  "defense": "18",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "2",
+  "weight": "54.00",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "diamond_arrow",
+  "name": "Diamond Arrow",
+  "category": "ammo",
+  "sprite": "assets/ammo/Diamond_Arrow.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/46/Diamond_Arrow.gif",
+  "levelReq": "150",
+  "attack": "37",
+  "elementalDamage": "Nenhum",
+  "weight": "0.80",
+  "droppedBy": "Ninguém."
+}

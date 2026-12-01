@@ -1,0 +1,17 @@
+{
+  "id": "dreadfire_headpiece",
+  "name": "Dreadfire Headpiece",
+  "category": "helmet",
+  "sprite": "assets/helmets/Dreadfire_Headpiece.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3d/Dreadfire_Headpiece.gif",
+  "levelReq": "300",
+  "vocation": "Sorcerers",
+  "armor": "8",
+  "bonus": "Magic Level +2",
+  "protection": "Physical +2%, Death +6%",
+  "augments": "Energy Wave -> +4% mana leech",
+  "slots": "2",
+  "tier": "4",
+  "weight": "16.00",
+  "droppedBy": "Arbaziloth."
+}

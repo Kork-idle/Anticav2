@@ -1,0 +1,17 @@
+{
+  "id": "burial_shroud",
+  "name": "Burial Shroud",
+  "category": "armor",
+  "sprite": "assets/armors/Burial_Shroud.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/11/Burial_Shroud.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Death +5%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "5.00",
+  "droppedBy": "Ninguém"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "bandana",
+  "name": "Bandana",
+  "category": "helmet",
+  "sprite": "assets/helmets/Bandana.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a2/Bandana.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "8.50",
+  "droppedBy": "Pirate Marauder, Pirate Navigator."
+}

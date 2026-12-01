@@ -1,0 +1,20 @@
+{
+  "id": "soulshredder",
+  "name": "Soulshredder",
+  "category": "sword",
+  "sprite": "assets/swords/Soulshredder.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/23/Soulshredder.gif",
+  "levelReq": "400",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "10",
+  "elementalDamage": "47 Ice",
+  "defense": "35",
+  "defenseMod": "0",
+  "bonus": "Sword Fighting +4",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "4",
+  "weight": "81.00",
+  "droppedBy": "Ninguém."
+}

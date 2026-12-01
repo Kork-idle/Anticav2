@@ -1,0 +1,17 @@
+{
+  "id": "enchanted_werewolf_helmet_club",
+  "name": "Enchanted Werewolf Helmet (Club)",
+  "category": "helmet",
+  "sprite": "assets/helmets/Enchanted_Werewolf_Helmet_(Club).gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c3/Enchanted_Werewolf_Helmet_%28Club%29.gif",
+  "levelReq": "100",
+  "vocation": "Knights",
+  "armor": "9",
+  "bonus": "Club Fighting +1",
+  "protection": "Physical +4%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "25.00",
+  "droppedBy": "Ninguém."
+}

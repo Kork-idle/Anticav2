@@ -1,0 +1,20 @@
+{
+  "id": "sanguine_hatchet",
+  "name": "Sanguine Hatchet",
+  "category": "axe",
+  "sprite": "assets/axes/Sanguine_Hatchet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3b/Sanguine_Hatchet.gif",
+  "levelReq": "600",
+  "vocation": "Knights",
+  "hands": "Uma",
+  "attack": "8",
+  "elementalDamage": "46 Fire",
+  "defense": "32",
+  "defenseMod": "+3",
+  "bonus": "Axe Fighting +4",
+  "modifiers": "Life Leech +3%, Mana Leech +1%",
+  "slots": "2",
+  "tier": "4",
+  "weight": "72.00",
+  "droppedBy": "Bakragore, Chagorz, Ichgahal, Murcion e Vemiath, dentro de uma Bag You Covet."
+}

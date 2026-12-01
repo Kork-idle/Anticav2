@@ -1,0 +1,11 @@
+{
+  "id": "unicorn_figurine",
+  "name": "Unicorn Figurine",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Unicorn_Figurine.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/9f/Unicorn_Figurine.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "6.50",
+  "droppedBy": "The Nightmare Beast, Morshabaal."
+}

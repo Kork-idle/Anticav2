@@ -1,0 +1,18 @@
+{
+  "id": "wand_of_darkness",
+  "name": "Wand of Darkness",
+  "category": "wand",
+  "sprite": "assets/wands/Wand_of_Darkness.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4a/Wand_of_Darkness.gif",
+  "levelReq": "41",
+  "vocation": "Sorcerers",
+  "damageType": "Death",
+  "bonus": "Magic Level +2",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "85",
+  "slots": "0",
+  "tier": "0",
+  "weight": "32.00",
+  "droppedBy": "Ninguém."
+}

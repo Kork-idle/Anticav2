@@ -1,0 +1,11 @@
+{
+  "id": "tiger_eye",
+  "name": "Tiger Eye",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Tiger_Eye.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e8/Tiger_Eye.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.20",
+  "droppedBy": "Barkless Fanatic, Goldhanded Cultist Bride, Goldhanded Cultist, Iks Ahpututu, Iks Pututu, Iks Yapunac, Menacing Carnivor, Shadowpelt."
+}

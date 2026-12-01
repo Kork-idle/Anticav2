@@ -1,0 +1,20 @@
+{
+  "id": "light_mace",
+  "name": "Light Mace",
+  "category": "club",
+  "sprite": "assets/clubs/Light_Mace.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/05/Light_Mace.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "14",
+  "elementalDamage": "Nenhum",
+  "defense": "9",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "4",
+  "weight": "41.00",
+  "droppedBy": "Ninguém"
+}

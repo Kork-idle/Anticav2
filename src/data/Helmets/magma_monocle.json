@@ -1,0 +1,17 @@
+{
+  "id": "magma_monocle",
+  "name": "Magma Monocle",
+  "category": "helmet",
+  "sprite": "assets/helmets/Magma_Monocle.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c5/Magma_Monocle.gif",
+  "levelReq": "0",
+  "vocation": "Sorcerers and Druids",
+  "armor": "5",
+  "bonus": "Nenhum",
+  "protection": "Fire +4%, Ice -5%.",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "10.00",
+  "droppedBy": "Burning Book, Cinder Wyrmling, Diabolic Imp, Efreet, Essence Of Malice, Fahim the Wise, Feral Sphinx, Hellhound, Insane Siren, Manticore, Marid, Merikh the Slaughterer, Overseer Osverger, Raubritter Chastener, Scarlett Etzel, Sphinx, Urmahlullu the Weakened, Usurper Warlock, Werepanther.\nDurante Eventos:\nPercht."
+}

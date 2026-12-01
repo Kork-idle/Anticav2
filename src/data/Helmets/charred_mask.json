@@ -1,0 +1,17 @@
+{
+  "id": "charred_mask",
+  "name": "Charred Mask",
+  "category": "helmet",
+  "sprite": "assets/helmets/Charred_Mask.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/0e/Charred_Mask.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Fire +2%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "8.50",
+  "droppedBy": "Herald of Fire."
+}

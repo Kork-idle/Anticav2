@@ -1,0 +1,17 @@
+{
+  "id": "death_oyoroi",
+  "name": "Death Oyoroi",
+  "category": "armor",
+  "sprite": "assets/armors/Death_Oyoroi.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6a/Death_Oyoroi.gif",
+  "levelReq": "230",
+  "vocation": "Monks",
+  "armor": "9",
+  "bonus": "Fist Fighting +4, Magic Level +1",
+  "protection": "Death +5%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "3",
+  "weight": "105.00",
+  "droppedBy": "Sir Nictros, King Zelos."
+}

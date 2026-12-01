@@ -1,0 +1,11 @@
+{
+  "id": "physical_resilience",
+  "name": "Physical Resilience",
+  "category": "potion",
+  "sprite": "assets/potions/Physical_Resilience.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/56/Physical_Resilience.gif",
+  "attributes": "Aumenta a proteção Física em 8% por uma hora.",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém"
+}

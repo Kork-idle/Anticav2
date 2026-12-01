@@ -1,0 +1,20 @@
+{
+  "id": "one_hit_wonder",
+  "name": "One Hit Wonder",
+  "category": "club",
+  "sprite": "assets/clubs/One_Hit_Wonder.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e0/One_Hit_Wonder.gif",
+  "levelReq": "70",
+  "vocation": "Todas",
+  "hands": "Duas",
+  "attack": "49",
+  "elementalDamage": "Nenhum",
+  "defense": "22",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "4",
+  "weight": "96.00",
+  "droppedBy": "Bullwark."
+}

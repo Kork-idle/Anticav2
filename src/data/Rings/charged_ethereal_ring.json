@@ -1,0 +1,17 @@
+{
+  "id": "charged_ethereal_ring",
+  "name": "Charged Ethereal Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Charged_Ethereal_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/22/Charged_Ethereal_Ring.gif",
+  "levelReq": "400",
+  "vocation": "Monks",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "180",
+  "attributes": "Nenhum.",
+  "bonus": "Fist Fighting +3, Magic Level +2, Life Leech +2%",
+  "protection": "Physical +4%, Fire +4% Earth +4%, Energy +4%, Ice +4%",
+  "weight": "0.85",
+  "droppedBy": "Ninguém."
+}

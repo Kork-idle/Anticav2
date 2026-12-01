@@ -1,0 +1,17 @@
+{
+  "id": "fireheart_cuirass",
+  "name": "Fireheart Cuirass",
+  "category": "armor",
+  "sprite": "assets/armors/Fireheart_Cuirass.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/5b/Fireheart_Cuirass.gif",
+  "levelReq": "200",
+  "vocation": "Knights",
+  "armor": "18",
+  "bonus": "Sword Fighting +4",
+  "protection": "Fire +8%, Ice -8%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "145.00",
+  "droppedBy": "Ninguém"
+}

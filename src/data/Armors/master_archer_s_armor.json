@@ -1,0 +1,17 @@
+{
+  "id": "master_archer_s_armor",
+  "name": "Master Archer's Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Master_Archer's_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4e/Master_Archer%27s_Armor.gif",
+  "levelReq": "100",
+  "vocation": "Paladins",
+  "armor": "15",
+  "bonus": "Distance Fighting +3",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "3",
+  "weight": "69.00",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "the_justice_seeker",
+  "name": "The Justice Seeker",
+  "category": "sword",
+  "sprite": "assets/swords/The_Justice_Seeker.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1a/The_Justice_Seeker.gif",
+  "levelReq": "75",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "47",
+  "elementalDamage": "Nenhum",
+  "defense": "24",
+  "defenseMod": "+3",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "50.00",
+  "droppedBy": "Ninguém."
+}

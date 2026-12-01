@@ -1,0 +1,17 @@
+{
+  "id": "rusty_winged_helmet",
+  "name": "Rusty Winged Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Rusty_Winged_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6d/Rusty_Winged_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "2",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "12.00",
+  "droppedBy": "Ninguém"
+}

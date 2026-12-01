@@ -1,0 +1,17 @@
+{
+  "id": "feather_headdress",
+  "name": "Feather Headdress",
+  "category": "helmet",
+  "sprite": "assets/helmets/Feather_Headdress.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a2/Feather_Headdress.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "2",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "21.00",
+  "droppedBy": "Terror Bird."
+}

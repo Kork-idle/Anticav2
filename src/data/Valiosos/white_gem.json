@@ -1,0 +1,11 @@
+{
+  "id": "white_gem",
+  "name": "White Gem",
+  "category": "valioso",
+  "sprite": "assets/valiosos/White_Gem.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e2/White_Gem.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.30",
+  "droppedBy": "Adlerauge, Bulltaur Brute, Bulltaur Forgepriest, Clavius, Converter, Darklight Source, Goshnar's Malice, Gralvalon, Irgix the Flimsy, Michael the Stalwart, Murcion, Sir Leonard, Sir Leopold, Sugar Daddy, Tamru the Black, The Brainstealer, The Dread Maiden, The Fear Feaster, The Unwelcome, The Pale Worm, Two-Headed Turtle, Vok the Freakish."
+}

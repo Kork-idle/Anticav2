@@ -1,0 +1,17 @@
+{
+  "id": "stag_shinguards",
+  "name": "Stag Shinguards",
+  "category": "boot",
+  "sprite": "assets/boots/Stag_Shinguards.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b9/Stag_Shinguards.gif",
+  "levelReq": "350",
+  "vocation": "Paladins",
+  "armor": "2",
+  "bonus": "Speed + 10, Distance Fighting +1",
+  "protection": "Physical +2%, Energy +5%",
+  "augments": "Divine Grenade -> +8% critical extra damage",
+  "slots": "1",
+  "tier": "4",
+  "weight": "17.00",
+  "droppedBy": "Court Warlock."
+}

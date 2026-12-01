@@ -1,0 +1,11 @@
+{
+  "id": "powerful_strike_scroll",
+  "name": "Powerful Strike Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Powerful_Strike_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2a/Powerful_Strike_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Powerful de Strike (Dano Crítico).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

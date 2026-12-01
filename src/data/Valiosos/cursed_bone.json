@@ -1,0 +1,11 @@
+{
+  "id": "cursed_bone",
+  "name": "Cursed Bone",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Cursed_Bone.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1e/Cursed_Bone.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "6.50",
+  "droppedBy": "Brain Head, Flimsy Lost Soul, The Dread Maiden, The Fear Feaster, The Pale Worm, The Unwelcome, Vok the Freakish."
+}

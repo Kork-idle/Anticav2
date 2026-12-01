@@ -1,0 +1,17 @@
+{
+  "id": "jester_hat",
+  "name": "Jester Hat",
+  "category": "helmet",
+  "sprite": "assets/helmets/Jester_Hat.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/70/Jester_Hat.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "10.00",
+  "droppedBy": "Ninguém"
+}

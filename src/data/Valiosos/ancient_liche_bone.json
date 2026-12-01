@@ -1,0 +1,11 @@
+{
+  "id": "ancient_liche_bone",
+  "name": "Ancient Liche Bone",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Ancient_Liche_Bone.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/31/Ancient_Liche_Bone.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.80",
+  "droppedBy": "Count Vlarkorth, King Zelos, Earl Osam"
+}

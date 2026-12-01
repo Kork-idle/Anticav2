@@ -1,0 +1,20 @@
+{
+  "id": "short_sword",
+  "name": "Short Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Short_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/61/Short_Sword.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "11",
+  "elementalDamage": "Nenhum",
+  "defense": "11",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "35.00",
+  "droppedBy": "Animated Cyclops, Chakoya Tribewarden, Cyclops, Cyclops Drone, Frost Giant, Frost Giantess, Goblin, Goblin Assassin, Goblin Leader, Goblin Scavenger, Lizard Templar, Muglex Clan Assassin, Muglex Clan Footman, Muglex Clan Scavenger, Pirate Skeleton, Salamander Trainer, Smuggler, Troll-Trained Salamander.\nDurante Invasões:\nSmuggler Baron Silvertoe."
+}

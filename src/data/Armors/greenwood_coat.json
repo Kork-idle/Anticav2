@@ -1,0 +1,17 @@
+{
+  "id": "greenwood_coat",
+  "name": "Greenwood Coat",
+  "category": "armor",
+  "sprite": "assets/armors/Greenwood_Coat.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8a/Greenwood_Coat.gif",
+  "levelReq": "75",
+  "vocation": "Druids",
+  "armor": "12",
+  "bonus": "Nenhum",
+  "protection": "Earth +12%, Fire -12%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "28.50",
+  "droppedBy": "Ferumbras Mortal Shell.\nDurante Invasões:\nFerumbras, Chizzoron the Distorter."
+}

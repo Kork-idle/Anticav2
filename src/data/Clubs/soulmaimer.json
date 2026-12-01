@@ -1,0 +1,20 @@
+{
+  "id": "soulmaimer",
+  "name": "Soulmaimer",
+  "category": "club",
+  "sprite": "assets/clubs/Soulmaimer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/9f/Soulmaimer.gif",
+  "levelReq": "400",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "10",
+  "elementalDamage": "47 Energy",
+  "defense": "35",
+  "defenseMod": "0",
+  "bonus": "Club Fighting +4",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "4",
+  "weight": "89.00",
+  "droppedBy": "Ninguém."
+}

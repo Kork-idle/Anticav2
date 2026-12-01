@@ -1,0 +1,11 @@
+{
+  "id": "mind_stone",
+  "name": "Mind Stone",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Mind_Stone.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/68/Mind_Stone.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Arachnophobica, Burster Spectre, Demon Skeleton, Destroyer, Dipthrah, Golgordan, Hand of Cursed Fate, Latrivan, Lich, Mad Mage, Raging Mage, Reflection Of A Mage, Renegade Quara Constrictor, Renegade Quara Hydromancer, Renegade Quara Mantassin, Renegade Quara Predator, Ushuriel, Warlock.\nDurante Invasões:\nFerumbras, Ghazbaran, Morgaroth, Orshabaal.\nDurante Eventos:\nHaunted Dragon."
+}

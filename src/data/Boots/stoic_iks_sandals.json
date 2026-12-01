@@ -1,0 +1,17 @@
+{
+  "id": "stoic_iks_sandals",
+  "name": "Stoic Iks Sandals",
+  "category": "boot",
+  "sprite": "assets/boots/Stoic_Iks_Sandals.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4b/Stoic_Iks_Sandals.gif",
+  "levelReq": "250",
+  "vocation": "Sorcerers",
+  "armor": "2",
+  "bonus": "Magic Level +1",
+  "protection": "Ice +6%",
+  "augments": "Great Energy Beam -> +5% Critical Extra Damage, Great Death Beam -> +5% Critical Extra Damage",
+  "slots": "1",
+  "tier": "4",
+  "weight": "9.00",
+  "droppedBy": "Mitmah Vanguard."
+}

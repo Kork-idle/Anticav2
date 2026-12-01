@@ -1,0 +1,15 @@
+{
+  "id": "broken_wooden_shield",
+  "name": "Broken Wooden Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Broken_Wooden_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2f/Broken_Wooden_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "15",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "40.00",
+  "droppedBy": "Ninguém"
+}

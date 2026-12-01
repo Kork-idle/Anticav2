@@ -1,0 +1,17 @@
+{
+  "id": "pair_of_soft_boots",
+  "name": "Pair of Soft Boots",
+  "category": "boot",
+  "sprite": "assets/boots/Pair_of_Soft_Boots.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2d/Pair_of_Soft_Boots.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "8.00",
+  "droppedBy": "Ninguém."
+}

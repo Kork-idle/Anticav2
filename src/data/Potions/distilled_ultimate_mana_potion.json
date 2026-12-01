@@ -1,0 +1,11 @@
+{
+  "id": "distilled_ultimate_mana_potion",
+  "name": "Distilled Ultimate Mana Potion",
+  "category": "potion",
+  "sprite": "assets/potions/Distilled_Ultimate_Mana_Potion.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/10/Distilled_Ultimate_Mana_Potion.gif",
+  "attributes": "Regenera mana quando usado.",
+  "stackable": "",
+  "weight": "3.10",
+  "droppedBy": "Ninguém"
+}

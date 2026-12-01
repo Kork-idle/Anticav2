@@ -1,0 +1,17 @@
+{
+  "id": "porcelain_mask",
+  "name": "Porcelain Mask",
+  "category": "helmet",
+  "sprite": "assets/helmets/Porcelain_Mask.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2c/Porcelain_Mask.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Mana Drain +10%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "4.50",
+  "droppedBy": "Ninguém"
+}

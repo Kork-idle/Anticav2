@@ -1,0 +1,11 @@
+{
+  "id": "green_dragon_scale",
+  "name": "Green Dragon Scale",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Green_Dragon_Scale.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/ac/Green_Dragon_Scale.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.80",
+  "droppedBy": "Dragon.\nDurante Invasões:\nGrand Mother Foulscale.\nDurante Eventos:\nTazhadur."
+}

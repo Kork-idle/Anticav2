@@ -1,0 +1,11 @@
+{
+  "id": "frazzle_skin",
+  "name": "Frazzle Skin",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Frazzle_Skin.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d6/Frazzle_Skin.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.90",
+  "droppedBy": "Animated Guzzlemaw, Frazzlemaw, Guzzlemaw, Nibblemaw, Weakened Frazzlemaw."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "silencer_claws",
+  "name": "Silencer Claws",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Silencer_Claws.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d6/Silencer_Claws.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "4.20",
+  "droppedBy": "Enfeebled Silencer, Silencer."
+}

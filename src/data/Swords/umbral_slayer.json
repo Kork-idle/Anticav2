@@ -1,0 +1,20 @@
+{
+  "id": "umbral_slayer",
+  "name": "Umbral Slayer",
+  "category": "sword",
+  "sprite": "assets/swords/Umbral_Slayer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1d/Umbral_Slayer.gif",
+  "levelReq": "120",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "52",
+  "elementalDamage": "Nenhum",
+  "defense": "31",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "1",
+  "tier": "3",
+  "weight": "95.00",
+  "droppedBy": "The Source Of Corruption.\nDurante Invasões:\nGaz'Haragoth."
+}

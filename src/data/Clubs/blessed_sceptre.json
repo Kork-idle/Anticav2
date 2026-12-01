@@ -1,0 +1,20 @@
+{
+  "id": "blessed_sceptre",
+  "name": "Blessed Sceptre",
+  "category": "club",
+  "sprite": "assets/clubs/Blessed_Sceptre.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a9/Blessed_Sceptre.gif",
+  "levelReq": "75",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "47",
+  "elementalDamage": "Nenhum",
+  "defense": "21",
+  "defenseMod": "+3",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "39.00",
+  "droppedBy": "Ninguém."
+}

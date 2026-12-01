@@ -1,0 +1,16 @@
+{
+  "id": "animate_dead_rune",
+  "name": "Animate Dead Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Animate_Dead_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/53/Animate_Dead_Rune.gif",
+  "spellWords": "adana mort",
+  "vocation": "Druids, Sorcerers.",
+  "premiumOnly": "",
+  "levelToMake": "27",
+  "levelToUse": "27",
+  "magicLevelToUse": "4",
+  "manaToMake": "600",
+  "soulPoints": "5",
+  "effect": "Ao utilizá-la em um corpo morto, você terá 1 skeleton sob seu controle"
+}

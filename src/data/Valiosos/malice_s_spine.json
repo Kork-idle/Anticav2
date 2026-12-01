@@ -1,0 +1,11 @@
+{
+  "id": "malice_s_spine",
+  "name": "Malice's Spine",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Malice's_Spine.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/51/Malice%27s_Spine.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.30",
+  "droppedBy": "Goshnar's Malice."
+}

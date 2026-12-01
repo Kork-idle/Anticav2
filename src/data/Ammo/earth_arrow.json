@@ -1,0 +1,12 @@
+{
+  "id": "earth_arrow",
+  "name": "Earth Arrow",
+  "category": "ammo",
+  "sprite": "assets/ammo/Earth_Arrow.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/02/Earth_Arrow.gif",
+  "levelReq": "20",
+  "attack": "14 Physical",
+  "elementalDamage": "14 Earth",
+  "weight": "0.70",
+  "droppedBy": "Adult Goanna, Cobra Scout, Clay Guardian, Earth Elemental, Hawk Hopper."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "tarsal_arrow",
+  "name": "Tarsal Arrow",
+  "category": "ammo",
+  "sprite": "assets/ammo/Tarsal_Arrow.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d7/Tarsal_Arrow.gif",
+  "levelReq": "30",
+  "attack": "33",
+  "elementalDamage": "Nenhum",
+  "weight": "0.70",
+  "droppedBy": "Kollos."
+}

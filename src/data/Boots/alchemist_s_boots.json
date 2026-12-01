@@ -1,0 +1,17 @@
+{
+  "id": "alchemist_s_boots",
+  "name": "Alchemist's Boots",
+  "category": "boot",
+  "sprite": "assets/boots/Alchemist's_Boots.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/9d/Alchemist%27s_Boots.gif",
+  "levelReq": "250",
+  "vocation": "Sorcerers",
+  "armor": "2",
+  "bonus": "Magic Level +1",
+  "protection": "Physical +2%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "4",
+  "weight": "16.00",
+  "droppedBy": "The Monster."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "figurine_of_hatred",
+  "name": "Figurine of Hatred",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Figurine_of_Hatred.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f1/Figurine_of_Hatred.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.44",
+  "droppedBy": "Goshnar's Hatred."
+}

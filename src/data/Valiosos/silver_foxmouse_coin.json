@@ -1,0 +1,11 @@
+{
+  "id": "silver_foxmouse_coin",
+  "name": "Silver Foxmouse Coin",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Silver_Foxmouse_Coin.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/df/Silver_Foxmouse_Coin.gif",
+  "attributes": "Pode-se dar \"Use\".",
+  "stackable": "",
+  "weight": "2.80",
+  "droppedBy": "Desconhecido."
+}

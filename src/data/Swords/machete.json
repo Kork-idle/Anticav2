@@ -1,0 +1,20 @@
+{
+  "id": "machete",
+  "name": "Machete",
+  "category": "sword",
+  "sprite": "assets/swords/Machete.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d3/Machete.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "12",
+  "elementalDamage": "Nenhum",
+  "defense": "9",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "16.50",
+  "droppedBy": "Afflicted Strider, Cobra Assassin, Mean Lost Soul, Menacing Carnivor, Orc Spearman, Unaz the Mean."
+}

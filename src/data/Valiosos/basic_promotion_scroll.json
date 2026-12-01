@@ -1,0 +1,11 @@
+{
+  "id": "basic_promotion_scroll",
+  "name": "Basic Promotion Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Basic_Promotion_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7d/Basic_Promotion_Scroll.gif",
+  "attributes": "Pode-se dar \"Use\".",
+  "stackable": "",
+  "weight": "1.20",
+  "droppedBy": "Bakragore."
+}

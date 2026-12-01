@@ -1,0 +1,17 @@
+{
+  "id": "stoic_iks_cuirass",
+  "name": "Stoic Iks Cuirass",
+  "category": "armor",
+  "sprite": "assets/armors/Stoic_Iks_Cuirass.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4f/Stoic_Iks_Cuirass.gif",
+  "levelReq": "250",
+  "vocation": "Druids",
+  "armor": "15",
+  "bonus": "Magic Level +4",
+  "protection": "Death +5%",
+  "augments": "Wrath of Nature -> +8% base damage",
+  "slots": "1",
+  "tier": "4",
+  "weight": "44.00",
+  "droppedBy": "Mitmah Vanguard."
+}

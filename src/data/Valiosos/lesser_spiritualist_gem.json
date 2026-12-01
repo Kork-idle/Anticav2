@@ -1,0 +1,11 @@
+{
+  "id": "lesser_spiritualist_gem",
+  "name": "Lesser Spiritualist Gem",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Lesser_Spiritualist_Gem.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a0/Lesser_Spiritualist_Gem.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.20",
+  "droppedBy": "Criaturas Demoníacas e Bosses."
+}

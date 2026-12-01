@@ -1,0 +1,20 @@
+{
+  "id": "soulbiter",
+  "name": "Soulbiter",
+  "category": "axe",
+  "sprite": "assets/axes/Soulbiter.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/42/Soulbiter.gif",
+  "levelReq": "400",
+  "vocation": "Knights",
+  "hands": "Uma",
+  "attack": "7",
+  "elementalDamage": "45 Death",
+  "defense": "32",
+  "defenseMod": "+3",
+  "bonus": "Axe Fighting +4",
+  "modifiers": "Life Leech amount +2%, Mana Leech amount +1%",
+  "slots": "2",
+  "tier": "4",
+  "weight": "40.00",
+  "droppedBy": "Ninguém."
+}

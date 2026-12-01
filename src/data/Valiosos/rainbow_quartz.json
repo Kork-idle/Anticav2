@@ -1,0 +1,11 @@
+{
+  "id": "rainbow_quartz",
+  "name": "Rainbow Quartz",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Rainbow_Quartz.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b1/Rainbow_Quartz.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.00",
+  "droppedBy": "Arctic Faun, Bashmu, Boogy, Dark Faun, Faun, Goggle Cake, Hawk Hopper, Makara, Manticore, Norcferatu Nightweaver, Pixie, Pooka, Rhindeer, Spiky Carnivor, Sugar Mommy, Tropical Desolator, Werelion, Young Goanna.\nDurante Eventos:\nSchiach."
+}

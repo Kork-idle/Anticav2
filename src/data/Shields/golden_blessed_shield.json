@@ -1,0 +1,15 @@
+{
+  "id": "golden_blessed_shield",
+  "name": "Golden Blessed Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Golden_Blessed_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c2/Golden_Blessed_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "68.00",
+  "droppedBy": "Ninguém."
+}

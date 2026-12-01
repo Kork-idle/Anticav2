@@ -1,0 +1,17 @@
+{
+  "id": "crystalline_armor",
+  "name": "Crystalline Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Crystalline_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/ff/Crystalline_Armor.gif",
+  "levelReq": "60",
+  "vocation": "Knights and Paladins",
+  "armor": "13",
+  "bonus": "Nenhum",
+  "protection": "Ice +3%, Energy -3%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "84.50",
+  "droppedBy": "Animated Feather, Armadile, Blight Mariner, Crystal Wolf, Darklight Source, Diamond Servant, Diamond Servant Replica, Eradicator, Haunted Hunter, Icecold Book, Ice Overlord, Mazzinor, Melting Frozen Horror, Michael the Stalwart, Orewalker, Prince Drazzak, Realityquake, Ravenous Hunger, Roaming Dread, Sea Serpent, Squid Warden, The Count Of The Core, Tunnel Tyrant, Turbulent Elemental.\nDurante Invasões:\nGhazbaran."
+}

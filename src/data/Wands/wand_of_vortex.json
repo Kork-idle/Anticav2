@@ -1,0 +1,18 @@
+{
+  "id": "wand_of_vortex",
+  "name": "Wand of Vortex",
+  "category": "wand",
+  "sprite": "assets/wands/Wand_of_Vortex.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/90/Wand_of_Vortex.gif",
+  "levelReq": "6",
+  "vocation": "Sorcerer",
+  "damageType": "Energy",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "13",
+  "slots": "0",
+  "tier": "1",
+  "weight": "19.00",
+  "droppedBy": "Novice of the Cult."
+}

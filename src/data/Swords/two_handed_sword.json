@@ -1,0 +1,20 @@
+{
+  "id": "two_handed_sword",
+  "name": "Two Handed Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Two_Handed_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/92/Two_Handed_Sword.gif",
+  "levelReq": "20",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "30",
+  "elementalDamage": "Nenhum",
+  "defense": "25",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "70.00",
+  "droppedBy": "Behemoth, Bibby Bloodbath, Black Knight, Blight Mariner, Bonelord, Crazed Summer Vanguard, Crypt Shambler, Elder Bonelord, Filth Toad, Frazzlemaw, Giant Spider, Guzzlemaw, Hero, Lumbering Carnivor, Madareth, Orc Warlord, Plaguesmith, Quara Mantassin, Quara Mantassin Scout, Quara Predator Scout, Renegade Knight, Renegade Quara Mantassin, Ripper Spectre, Stonecracker, Undead Elite Gladiator, Undead Gladiator, War Golem.\nDurante Invasões:\nFerumbras, Orshabaal, The Evil Eye."
+}

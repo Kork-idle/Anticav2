@@ -1,0 +1,20 @@
+{
+  "id": "grand_sanguine_battleaxe",
+  "name": "Grand Sanguine Battleaxe",
+  "category": "axe",
+  "sprite": "assets/axes/Grand_Sanguine_Battleaxe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/af/Grand_Sanguine_Battleaxe.gif",
+  "levelReq": "600",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "8",
+  "elementalDamage": "50 Death",
+  "defense": "35",
+  "defenseMod": "0",
+  "bonus": "Axe Fighting +4",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "4",
+  "weight": "83.00",
+  "droppedBy": "Bakragore dentro de uma Bag You Covet."
+}

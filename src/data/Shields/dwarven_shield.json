@@ -1,0 +1,15 @@
+{
+  "id": "dwarven_shield",
+  "name": "Dwarven Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Dwarven_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/58/Dwarven_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "34",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "55.00",
+  "droppedBy": "Ancient Lion Knight, Dwarf Soldier."
+}

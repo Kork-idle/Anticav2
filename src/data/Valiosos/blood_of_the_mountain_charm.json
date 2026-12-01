@@ -1,0 +1,11 @@
+{
+  "id": "blood_of_the_mountain_charm",
+  "name": "Blood of the Mountain Charm",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Blood_of_the_Mountain_Charm.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/05/Blood_of_the_Mountain_Charm.gif",
+  "attributes": "Pode-se dar \"Use\".",
+  "stackable": "",
+  "weight": "10.00",
+  "droppedBy": "Essence Of Malice, Ravenous Hunger, The False God."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "skull_coin",
+  "name": "Skull Coin",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Skull_Coin.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/88/Skull_Coin.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.25",
+  "droppedBy": "Irgix the Flimsy, Unaz the Mean, Vok the Freakish."
+}

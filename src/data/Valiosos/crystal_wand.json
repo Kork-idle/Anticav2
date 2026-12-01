@@ -1,0 +1,11 @@
+{
+  "id": "crystal_wand",
+  "name": "Crystal Wand",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Crystal_Wand.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a5/Crystal_Wand.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "28.00",
+  "droppedBy": "Rahemos."
+}

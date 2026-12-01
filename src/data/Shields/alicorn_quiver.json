@@ -1,0 +1,15 @@
+{
+  "id": "alicorn_quiver",
+  "name": "Alicorn Quiver",
+  "category": "shield",
+  "sprite": "assets/shields/Alicorn_Quiver.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/71/Alicorn_Quiver.gif",
+  "levelReq": "400",
+  "vocation": "Paladins",
+  "slots": "0",
+  "defense": "",
+  "skillBonus": "Magic Level +1",
+  "protection": "Nenhuma.",
+  "weight": "20.00",
+  "droppedBy": "Magma Bubble."
+}

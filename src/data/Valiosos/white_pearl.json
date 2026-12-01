@@ -1,0 +1,11 @@
+{
+  "id": "white_pearl",
+  "name": "White Pearl",
+  "category": "valioso",
+  "sprite": "assets/valiosos/White_Pearl.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/48/White_Pearl.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.20",
+  "droppedBy": "Abyssal Calamary, Adlerauge, Adult Goanna, Banshee, Blight Mariner, Blood Crab, Clavius, Cliff Strider, Death Priest, Emerald Tortoise, Ferumbras Mortal Shell, Fleshslicer, Foam Stalker, Golgordan, Headwalker, Hellgorak, Latrivan, Lich, Lost Soul, Michael the Stalwart, Midnight Asura, Ogre Brute, Quara Hydromancer Scout, Quara Hydromancer, Rustheap Golem, Seacrest Serpent, Sulphider, Swan Maiden, Thornback Tortoise, True Midnight Asura, Usurper Archer, Vashresamun, Werelioness.\nDurante Invasões:\nFerumbras, Ghazbaran, Morgaroth, Ocyakao, Oodok Witchmaster."
+}

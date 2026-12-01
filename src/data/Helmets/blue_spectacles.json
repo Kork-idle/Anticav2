@@ -1,0 +1,17 @@
+{
+  "id": "blue_spectacles",
+  "name": "Blue Spectacles",
+  "category": "helmet",
+  "sprite": "assets/helmets/Blue_Spectacles.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/44/Blue_Spectacles.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

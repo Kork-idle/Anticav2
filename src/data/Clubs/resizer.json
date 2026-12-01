@@ -1,0 +1,20 @@
+{
+  "id": "resizer",
+  "name": "Resizer",
+  "category": "club",
+  "sprite": "assets/clubs/Resizer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6d/Resizer.gif",
+  "levelReq": "230",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "11",
+  "elementalDamage": "45 Ice",
+  "defense": "33",
+  "defenseMod": "0",
+  "bonus": "Club Fighting +1",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "3",
+  "weight": "89.00",
+  "droppedBy": "Malofur Mangrinder."
+}

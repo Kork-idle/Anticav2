@@ -1,0 +1,11 @@
+{
+  "id": "intricate_venom_scroll",
+  "name": "Intricate Venom Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Intricate_Venom_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/71/Intricate_Venom_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Intricate de Venom (Dano de Terra).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

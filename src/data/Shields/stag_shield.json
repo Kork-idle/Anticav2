@@ -1,0 +1,15 @@
+{
+  "id": "stag_shield",
+  "name": "Stag Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Stag_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/87/Stag_Shield.gif",
+  "levelReq": "350",
+  "vocation": "Knights",
+  "slots": "1",
+  "defense": "52",
+  "skillBonus": "Nenhum.",
+  "protection": "Physical +5%, Ice +10%",
+  "weight": "62.00",
+  "droppedBy": "Court Warlock."
+}

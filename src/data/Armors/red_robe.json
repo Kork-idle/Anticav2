@@ -1,0 +1,17 @@
+{
+  "id": "red_robe",
+  "name": "Red Robe",
+  "category": "armor",
+  "sprite": "assets/armors/Red_Robe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/88/Red_Robe.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "26.00",
+  "droppedBy": "Adept of the Cult, Banshee, Pirate Ghost.\nDurante Invasões:\nCaptain Jones."
+}

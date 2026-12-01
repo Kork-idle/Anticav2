@@ -1,0 +1,11 @@
+{
+  "id": "heavily_rusted_helmet",
+  "name": "Heavily Rusted Helmet",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Heavily_Rusted_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a6/Heavily_Rusted_Helmet.gif",
+  "attributes": "Pode-se desenferrujar.",
+  "stackable": "",
+  "weight": "52.00",
+  "droppedBy": "Ninguém"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "sword_ring",
+  "name": "Sword Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Sword_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/29/Sword_Ring.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "30",
+  "attributes": "Nenhum.",
+  "bonus": "Sword Fighting +4",
+  "protection": "Nenhuma.",
+  "weight": "0.90",
+  "droppedBy": "Arachnophobica, Blight Mariner, Damaged Worker Golem, Madareth, Michael the Stalwart, Mooh'Tah Warrior, Orc Cult Fanatic, Orc Leader, Renegade Orc, Vulcongra, Werehyaena Shaman.\nDurante Invasões:\nSir Valorcrest."
+}

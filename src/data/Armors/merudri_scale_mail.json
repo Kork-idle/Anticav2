@@ -1,0 +1,17 @@
+{
+  "id": "merudri_scale_mail",
+  "name": "Merudri Scale Mail",
+  "category": "armor",
+  "sprite": "assets/armors/Merudri_Scale_Mail.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/75/Merudri_Scale_Mail.gif",
+  "levelReq": "100",
+  "vocation": "Monks",
+  "armor": "7",
+  "bonus": "Fist Fighting +2",
+  "protection": "Fire +4%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "3",
+  "weight": "29.00",
+  "droppedBy": "Ninguém."
+}

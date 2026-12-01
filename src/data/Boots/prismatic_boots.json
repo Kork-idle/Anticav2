@@ -1,0 +1,17 @@
+{
+  "id": "prismatic_boots",
+  "name": "Prismatic Boots",
+  "category": "boot",
+  "sprite": "assets/boots/Prismatic_Boots.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7f/Prismatic_Boots.gif",
+  "levelReq": "150",
+  "vocation": "Paladins",
+  "armor": "3",
+  "bonus": "Speed +15",
+  "protection": "Death +3%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "2",
+  "weight": "18.00",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "deepling_squelcher",
+  "name": "Deepling Squelcher",
+  "category": "club",
+  "sprite": "assets/clubs/Deepling_Squelcher.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/ca/Deepling_Squelcher.gif",
+  "levelReq": "48",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "42",
+  "elementalDamage": "Nenhum",
+  "defense": "28",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "89.00",
+  "droppedBy": "Deepling Guard, Deepling Tyrant."
+}

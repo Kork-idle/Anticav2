@@ -1,0 +1,20 @@
+{
+  "id": "blacksteel_sword",
+  "name": "Blacksteel Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Blacksteel_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/63/Blacksteel_Sword.gif",
+  "levelReq": "35",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "42",
+  "elementalDamage": "Nenhum",
+  "defense": "22",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "2",
+  "weight": "59.00",
+  "droppedBy": "Ninguém."
+}

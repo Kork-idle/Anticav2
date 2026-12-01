@@ -1,0 +1,11 @@
+{
+  "id": "basic_bash_scroll",
+  "name": "Basic Bash Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Basic_Bash_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6f/Basic_Bash_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Basic de Bash (Skillboost de Clava).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Criaturas Echo Wardens."
+}

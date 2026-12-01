@@ -1,0 +1,11 @@
+{
+  "id": "powerful_chop_scroll",
+  "name": "Powerful Chop Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Powerful_Chop_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7b/Powerful_Chop_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Powerful de Chop (Skillboost de Machado).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

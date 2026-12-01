@@ -1,0 +1,11 @@
+{
+  "id": "exalted_core",
+  "name": "Exalted Core",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Exalted_Core.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/0d/Exalted_Core.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.60",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "bar_of_gold",
+  "name": "Bar of Gold",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Bar_of_Gold.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/ab/Bar_of_Gold.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "21.00",
+  "droppedBy": "Ahau, King Zelos, Megasylvan Yselda, Thawing Dragon Lord.\nDurante Invasões:\nMorshabaal."
+}

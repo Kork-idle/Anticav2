@@ -1,0 +1,17 @@
+{
+  "id": "norcferatu_thornwraps",
+  "name": "Norcferatu Thornwraps",
+  "category": "leg",
+  "sprite": "assets/legs/Norcferatu_Thornwraps.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/56/Norcferatu_Thornwraps.gif",
+  "levelReq": "270",
+  "vocation": "Paladins",
+  "armor": "9",
+  "bonus": "Distance Fighting +2",
+  "protection": "Physical +4%, Death +4%",
+  "augments": "Ethereal Spear -> +40% base damage , Ethereal Spear -> +8% critical extra damage",
+  "slots": "0",
+  "tier": "4",
+  "weight": "11.50",
+  "droppedBy": "Vladrukh."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "greater_fragment",
+  "name": "Greater Fragment",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Greater_Fragment.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bc/Greater_Fragment.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.10",
+  "droppedBy": "Criaturas Demoníacas e Bosses."
+}

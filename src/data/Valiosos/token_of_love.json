@@ -1,0 +1,11 @@
+{
+  "id": "token_of_love",
+  "name": "Token of Love",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Token_of_Love.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/50/Token_of_Love.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.30",
+  "droppedBy": "Earl Osam"
+}

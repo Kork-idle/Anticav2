@@ -1,0 +1,17 @@
+{
+  "id": "legs_of_enlightenment",
+  "name": "Legs of Enlightenment",
+  "category": "leg",
+  "sprite": "assets/legs/Legs_of_Enlightenment.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/24/Legs_of_Enlightenment.gif",
+  "levelReq": "40",
+  "vocation": "Monks",
+  "armor": "4",
+  "bonus": "Fist Fighting +1",
+  "protection": "Earth +3%",
+  "augments": "Double Jab -> +12% base damage",
+  "slots": "0",
+  "tier": "1",
+  "weight": "21.00",
+  "droppedBy": "Ninguém."
+}

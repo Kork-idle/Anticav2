@@ -1,0 +1,11 @@
+{
+  "id": "greed_s_arm",
+  "name": "Greed's Arm",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Greed's_Arm.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a8/Greed%27s_Arm.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.25",
+  "droppedBy": "Goshnar's Greed."
+}

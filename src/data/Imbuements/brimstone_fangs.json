@@ -1,0 +1,11 @@
+{
+  "id": "brimstone_fangs",
+  "name": "Brimstone Fangs",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Brimstone_Fangs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7a/Brimstone_Fangs.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.12",
+  "droppedBy": "Brimstone Bug, Sulphur Scuttler."
+}

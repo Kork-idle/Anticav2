@@ -1,0 +1,11 @@
+{
+  "id": "sandscourge_figurine",
+  "name": "Sandscourge Figurine",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Sandscourge_Figurine.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/14/Sandscourge_Figurine.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "6.50",
+  "droppedBy": "Ninguém."
+}

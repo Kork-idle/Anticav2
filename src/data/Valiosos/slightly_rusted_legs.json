@@ -1,0 +1,11 @@
+{
+  "id": "slightly_rusted_legs",
+  "name": "Slightly Rusted Legs",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Slightly_Rusted_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/51/Slightly_Rusted_Legs.gif",
+  "attributes": "Pode-se desenferrujar.",
+  "stackable": "",
+  "weight": "70.00",
+  "droppedBy": "Amenef The Burning, Fury, Hellgorak, Horestis, Madareth, Rustheap Golem, Zugurosh."
+}

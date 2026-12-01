@@ -1,0 +1,17 @@
+{
+  "id": "charged_arcanomancer_sigil",
+  "name": "Charged Arcanomancer Sigil",
+  "category": "ring",
+  "sprite": "assets/rings/Charged_Arcanomancer_Sigil.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/77/Charged_Arcanomancer_Sigil.gif",
+  "levelReq": "400",
+  "vocation": "Sorcerers",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "180",
+  "attributes": "Nenhum.",
+  "bonus": "Magic Level +2, Fire Magic Level +1, Energy Magic Level +1",
+  "protection": "Fire +4%, Earth +4%, Energy +4%, Ice +4%",
+  "weight": "0.90",
+  "droppedBy": "Ninguém."
+}

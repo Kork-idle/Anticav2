@@ -1,0 +1,17 @@
+{
+  "id": "pair_of_soulwalkers",
+  "name": "Pair of Soulwalkers",
+  "category": "boot",
+  "sprite": "assets/boots/Pair_of_Soulwalkers.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/33/Pair_of_Soulwalkers.gif",
+  "levelReq": "400",
+  "vocation": "Knights",
+  "armor": "4",
+  "bonus": "Sword Fighting +1, Club Fighting +1, Axe Fighting +1, Speed +15",
+  "protection": "Physical +7%, Fire +5%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "4",
+  "weight": "13.00",
+  "droppedBy": "Ninguém."
+}

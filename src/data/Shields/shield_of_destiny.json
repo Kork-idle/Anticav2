@@ -1,0 +1,15 @@
+{
+  "id": "shield_of_destiny",
+  "name": "Shield of Destiny",
+  "category": "shield",
+  "sprite": "assets/shields/Shield_of_Destiny.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/5e/Shield_of_Destiny.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "68.00",
+  "droppedBy": "Ninguém."
+}

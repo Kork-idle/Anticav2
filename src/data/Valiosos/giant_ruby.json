@@ -1,0 +1,11 @@
+{
+  "id": "giant_ruby",
+  "name": "Giant Ruby",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Giant_Ruby.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a9/Giant_Ruby.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.50",
+  "droppedBy": "Adventurer Group, Alptramun, Arbaziloth, Bakragore, Count Vlarkorth, Eldritch Dragon Lord, Malvaroth, Maxxenius, Scarlett Etzel, The Gravedigger, The Nightmare Beast, The Scourge of Oblivion, Urmahlullu the Weakened, Rotrender."
+}

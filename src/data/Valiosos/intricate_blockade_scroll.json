@@ -1,0 +1,11 @@
+{
+  "id": "intricate_blockade_scroll",
+  "name": "Intricate Blockade Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Intricate_Blockade_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/67/Intricate_Blockade_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Intricate de Blockade (Skillboost de Escudo).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

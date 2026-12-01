@@ -1,0 +1,20 @@
+{
+  "id": "relic_sword",
+  "name": "Relic Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Relic_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d5/Relic_Sword.gif",
+  "levelReq": "50",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "42",
+  "elementalDamage": "Nenhum",
+  "defense": "24",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "48.00",
+  "droppedBy": "Eyeless Devourer, Madareth, Naga Warrior, Priestess Of The Wild Sun, Quara Predator, Renegade Quara Predator, Shadowpelt, Sopping Corpus, Spectre, Streaked Devourer, Thul, Undead Elite Gladiator, Undertaker, Walking Dread, Werebear, Werewolf.\nDurante Invasões:\nFeroxa (Mortal)."
+}

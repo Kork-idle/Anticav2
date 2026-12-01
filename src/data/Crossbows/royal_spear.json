@@ -1,0 +1,20 @@
+{
+  "id": "royal_spear",
+  "name": "Royal Spear",
+  "category": "crossbow",
+  "sprite": "assets/crossbows/Royal_Spear.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/9b/Royal_Spear.gif",
+  "levelReq": "25",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "range": "3",
+  "attack": "35",
+  "hitPercent": "0",
+  "bonus": "Nenhum",
+  "elementalDamage": "Nenhum",
+  "protection": "Nenhum",
+  "slots": "0",
+  "tier": "0",
+  "weight": "25.00",
+  "droppedBy": "Albino Dragon, Blue Djinn, Crazed Summer Rearguard, Dragon Lord, Efreet, Fahim the Wise, Green Djinn, Iks Chuka, Marid, Merikh the Slaughterer, Minotaur Hunter, Orc Leader, Quara Predator, Renegade Quara Predator, Shaburak Demon, Albino Dragon."
+}

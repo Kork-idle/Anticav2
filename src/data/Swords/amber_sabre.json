@@ -1,0 +1,20 @@
+{
+  "id": "amber_sabre",
+  "name": "Amber Sabre",
+  "category": "sword",
+  "sprite": "assets/swords/Amber_Sabre.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/ce/Amber_Sabre.gif",
+  "levelReq": "330",
+  "vocation": "Knights",
+  "hands": "Uma",
+  "attack": "0",
+  "elementalDamage": "46 Energy",
+  "defense": "32",
+  "defenseMod": "+3",
+  "bonus": "Sword Fighting +3",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "4",
+  "weight": "50.00",
+  "droppedBy": "The Rootkraken."
+}

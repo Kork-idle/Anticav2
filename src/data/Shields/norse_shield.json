@@ -1,0 +1,15 @@
+{
+  "id": "norse_shield",
+  "name": "Norse Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Norse_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f0/Norse_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "37",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "41.00",
+  "droppedBy": "Frost Giant, Frost Giantess."
+}

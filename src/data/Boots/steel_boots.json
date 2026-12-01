@@ -1,0 +1,17 @@
+{
+  "id": "steel_boots",
+  "name": "Steel Boots",
+  "category": "boot",
+  "sprite": "assets/boots/Steel_Boots.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d7/Steel_Boots.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "3",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "2",
+  "weight": "29.00",
+  "droppedBy": "Behemoth, Bretzecutioner, Cliff Strider, Control Tower, Dark Torturer, Destroyer, Eradicator, Fury, Gorzindel, Grimeleech, Hellgorak, Hive Overseer, Horadron, Kollos, Morguthis, Plaguesmith, Prince Drazzak, Retching Horror, Shaburak Lord, Shaburak Prince, Stonecracker, Terofar, Walker, War Golem, Zugurosh.\nDurante Invasões:\nFuryosa, Grorlam, Sight of Surrender, The Handmaiden."
+}

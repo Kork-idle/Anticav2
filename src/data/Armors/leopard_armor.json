@@ -1,0 +1,17 @@
+{
+  "id": "leopard_armor",
+  "name": "Leopard Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Leopard_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/98/Leopard_Armor.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "9",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "2",
+  "weight": "95.00",
+  "droppedBy": "Assassin."
+}

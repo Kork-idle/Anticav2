@@ -1,0 +1,15 @@
+{
+  "id": "lion_shield",
+  "name": "Lion Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Lion_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bc/Lion_Shield.gif",
+  "levelReq": "250",
+  "vocation": "Knights",
+  "slots": "1",
+  "defense": "51",
+  "skillBonus": "Nenhum.",
+  "protection": "Physical +7%, Earth +10%",
+  "weight": "65.00",
+  "droppedBy": "Ancient Lion Knight, Drume."
+}

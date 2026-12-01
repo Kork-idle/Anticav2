@@ -1,0 +1,17 @@
+{
+  "id": "star_amulet",
+  "name": "Star Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Star_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f4/Star_Amulet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "6.10",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stag_plate",
+  "name": "Stag Plate",
+  "category": "armor",
+  "sprite": "assets/armors/Stag_Plate.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/9b/Stag_Plate.gif",
+  "levelReq": "350",
+  "vocation": "Paladins",
+  "armor": "17",
+  "bonus": "Distance Fighting +3, Shielding +3",
+  "protection": "Physical +3%, Ice +8%",
+  "augments": "Divine Grenade -> +1% critical hit chance",
+  "slots": "2",
+  "tier": "4",
+  "weight": "130.00",
+  "droppedBy": "Court Warlock."
+}

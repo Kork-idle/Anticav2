@@ -1,0 +1,20 @@
+{
+  "id": "spike_sword",
+  "name": "Spike Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Spike_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/42/Spike_Sword.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "24",
+  "elementalDamage": "Nenhum",
+  "defense": "21",
+  "defenseMod": "+2",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "1",
+  "weight": "50.00",
+  "droppedBy": "Foam Stalker, Headpecker, Pirate Ghost, Ripper Spectre, Ushuriel, Vampire.\nDurante Eventos:\nFluffy."
+}

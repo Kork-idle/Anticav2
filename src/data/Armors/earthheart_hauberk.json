@@ -1,0 +1,17 @@
+{
+  "id": "earthheart_hauberk",
+  "name": "Earthheart Hauberk",
+  "category": "armor",
+  "sprite": "assets/armors/Earthheart_Hauberk.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bc/Earthheart_Hauberk.gif",
+  "levelReq": "200",
+  "vocation": "Knights",
+  "armor": "18",
+  "bonus": "Axe Fighting +4",
+  "protection": "Earth +8%, Fire -8%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "145.00",
+  "droppedBy": "Ninguém"
+}

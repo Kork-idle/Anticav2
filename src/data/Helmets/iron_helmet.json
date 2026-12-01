@@ -1,0 +1,17 @@
+{
+  "id": "iron_helmet",
+  "name": "Iron Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Iron_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/95/Iron_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "5",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "30.00",
+  "droppedBy": "Bandit, Crypt Defiler, Crypt Shambler, Demon Skeleton, Gladiator, Grave Robber, Menacing Carnivor, Nomad, Wild Warrior."
+}

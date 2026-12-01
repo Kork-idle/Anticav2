@@ -1,0 +1,15 @@
+{
+  "id": "spellscroll_of_prophecies",
+  "name": "Spellscroll of Prophecies",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Spellscroll_of_Prophecies.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/61/Spellscroll_of_Prophecies.gif",
+  "levelReq": "70",
+  "vocation": "Sorcerers and Druids",
+  "defense": "20",
+  "bonus": "Magic Level +3",
+  "protection": "Nenhuma.",
+  "slots": "0",
+  "weight": "26.50",
+  "droppedBy": "Ferumbras Mortal Shell, Hellgorak, Horadron, Prince Drazzak, The Time Guardian.\nDurante Invasões:\nFerumbras, Gravelord Oshuran, Ghazbaran."
+}

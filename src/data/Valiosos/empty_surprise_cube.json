@@ -1,0 +1,11 @@
+{
+  "id": "empty_surprise_cube",
+  "name": "Empty Surprise Cube",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Empty_Surprise_Cube.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/ad/Empty_Surprise_Cube.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0",
+  "droppedBy": "Ninguém."
+}

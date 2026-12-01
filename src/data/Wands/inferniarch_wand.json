@@ -1,0 +1,18 @@
+{
+  "id": "inferniarch_wand",
+  "name": "Inferniarch Wand",
+  "category": "wand",
+  "sprite": "assets/wands/Inferniarch_Wand.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/95/Inferniarch_Wand.gif",
+  "levelReq": "300",
+  "vocation": "Sorcerers",
+  "damageType": "Death",
+  "bonus": "Magic Level +3, Fire Magic Level +1",
+  "protection": "Earth +5%",
+  "modifiers": "Nenhum",
+  "averageDamage": "95-115",
+  "slots": "2",
+  "tier": "4",
+  "weight": "24.00",
+  "droppedBy": "Arbaziloth."
+}

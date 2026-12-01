@@ -1,0 +1,11 @@
+{
+  "id": "major_crystalline_token",
+  "name": "Major Crystalline Token",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Major_Crystalline_Token.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/01/Major_Crystalline_Token.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "3.50",
+  "droppedBy": "Ninguém."
+}

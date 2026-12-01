@@ -1,0 +1,17 @@
+{
+  "id": "broken_visor",
+  "name": "Broken Visor",
+  "category": "helmet",
+  "sprite": "assets/helmets/Broken_Visor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/9e/Broken_Visor.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "14.00",
+  "droppedBy": "Sight of Surrender."
+}

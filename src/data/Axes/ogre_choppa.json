@@ -1,0 +1,20 @@
+{
+  "id": "ogre_choppa",
+  "name": "Ogre Choppa",
+  "category": "axe",
+  "sprite": "assets/axes/Ogre_Choppa.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c4/Ogre_Choppa.gif",
+  "levelReq": "25",
+  "vocation": "Todas",
+  "hands": "Duas",
+  "attack": "39",
+  "elementalDamage": "Nenhum",
+  "defense": "23",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "75.00",
+  "droppedBy": "Ogre Rowdy, Ogre Savage."
+}

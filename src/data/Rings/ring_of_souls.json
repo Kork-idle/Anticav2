@@ -1,0 +1,17 @@
+{
+  "id": "ring_of_souls",
+  "name": "Ring of Souls",
+  "category": "ring",
+  "sprite": "assets/rings/Ring_of_Souls.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2e/Ring_of_Souls.gif",
+  "levelReq": "200",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "0.80",
+  "droppedBy": "Brain Head, The Pale Worm."
+}

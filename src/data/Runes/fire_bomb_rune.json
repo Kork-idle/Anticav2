@@ -1,0 +1,16 @@
+{
+  "id": "fire_bomb_rune",
+  "name": "Fire Bomb Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Fire_Bomb_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c0/Fire_Bomb_Rune.gif",
+  "spellWords": "adevo mas flam",
+  "vocation": "Druids, Sorcerers.",
+  "premiumOnly": "",
+  "levelToMake": "27",
+  "levelToUse": "27",
+  "magicLevelToUse": "5",
+  "manaToMake": "600",
+  "soulPoints": "4",
+  "effect": "Cria uma barreira 3x3 de Fire Fields."
+}

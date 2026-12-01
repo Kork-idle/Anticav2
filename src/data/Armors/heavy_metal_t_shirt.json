@@ -1,0 +1,17 @@
+{
+  "id": "heavy_metal_t_shirt",
+  "name": "Heavy Metal T-Shirt",
+  "category": "armor",
+  "sprite": "assets/armors/Heavy_Metal_T-Shirt.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b7/Heavy_Metal_T-Shirt.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "6",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "2",
+  "weight": "8.00",
+  "droppedBy": "Boogey."
+}

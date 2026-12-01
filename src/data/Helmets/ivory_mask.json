@@ -1,0 +1,17 @@
+{
+  "id": "ivory_mask",
+  "name": "Ivory Mask",
+  "category": "helmet",
+  "sprite": "assets/helmets/Ivory_Mask.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e6/Ivory_Mask.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "18.00",
+  "droppedBy": "Ninguém."
+}

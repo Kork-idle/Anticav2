@@ -1,0 +1,11 @@
+{
+  "id": "spiritualist_gem",
+  "name": "Spiritualist Gem",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Spiritualist_Gem.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/77/Spiritualist_Gem.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.50",
+  "droppedBy": "Criaturas Demoníacas e Bosses."
+}

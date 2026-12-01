@@ -1,0 +1,17 @@
+{
+  "id": "charged_spiritthorn_ring",
+  "name": "Charged Spiritthorn Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Charged_Spiritthorn_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/75/Charged_Spiritthorn_Ring.gif",
+  "levelReq": "400",
+  "vocation": "Knights",
+  "armor": "2",
+  "charges": "-",
+  "durationMin": "180",
+  "attributes": "Nenhum.",
+  "bonus": "Sword Fighting +3, Club Fighting +3, Axe Fighting +3",
+  "protection": "Physical +8%, Fire +4%, Earth +4%, Energy +4%, Ice +4%",
+  "weight": "0.95",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "spellbook_of_warding",
+  "name": "Spellbook of Warding",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Spellbook_of_Warding.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/df/Spellbook_of_Warding.gif",
+  "levelReq": "40",
+  "vocation": "Sorcerers and Druids",
+  "defense": "36",
+  "bonus": "Magic Level +1",
+  "protection": "Nenhuma.",
+  "slots": "1",
+  "weight": "21.00",
+  "droppedBy": "Amenef The Burning, Anomaly, Blood Priest, Dark Carnisylvan, Energuardian Of Tales, Eradicator, Gorzindel, Guardian Of Tales, Hellgorak, High Voltage Elemental, Horadron, Lloyd, Lady Tenebris, Mad Mage, Massive Energy Elemental, Necromancer, Plagirath, Tremendous Tyrant, Usurper Commander, Varnished Diremaw.\nDurante Invasões:\nGhazbaran."
+}

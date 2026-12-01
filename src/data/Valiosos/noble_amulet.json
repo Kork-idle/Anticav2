@@ -1,0 +1,11 @@
+{
+  "id": "noble_amulet",
+  "name": "Noble Amulet",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Noble_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b3/Noble_Amulet.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.65",
+  "droppedBy": "Duke Krule"
+}

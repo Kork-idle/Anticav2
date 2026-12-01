@@ -1,0 +1,11 @@
+{
+  "id": "powerful_punch_scroll",
+  "name": "Powerful Punch Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Powerful_Punch_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/5a/Powerful_Punch_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Powerful de Punch (Skillboost de Punhos).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

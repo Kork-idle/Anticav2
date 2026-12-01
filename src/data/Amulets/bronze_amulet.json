@@ -1,0 +1,17 @@
+{
+  "id": "bronze_amulet",
+  "name": "Bronze Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Bronze_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ee/Bronze_Amulet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "200",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Mana Drain +20%",
+  "weight": "5.00",
+  "droppedBy": "Dworc Venomsniper, Dworc Voodoomaster, Minotaur, Minotaur Bruiser, Minotaur Cult Follower, Sir Leonard, Sir Leopold, Vampire."
+}

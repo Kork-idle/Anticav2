@@ -1,0 +1,11 @@
+{
+  "id": "intricate_reap_scroll",
+  "name": "Intricate Reap Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Intricate_Reap_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ee/Intricate_Reap_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Intricate de Reap (Dano de Morte).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "lunar_ascension_orb",
+  "name": "Lunar Ascension Orb",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Lunar_Ascension_Orb.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/13/Lunar_Ascension_Orb.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "10.0",
+  "droppedBy": "Devoted Radiant Acolyte, Devoted Radiant Inquisitor, Devoted Radiant Paragon, Devoted Radiant Templar, Devoted Radiant Warden, Devoted Radiant Zealot."
+}

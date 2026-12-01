@@ -1,0 +1,11 @@
+{
+  "id": "rorc_feather",
+  "name": "Rorc Feather",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Rorc_Feather.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b8/Rorc_Feather.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Rorc."
+}

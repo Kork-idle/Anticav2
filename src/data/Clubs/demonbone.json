@@ -1,0 +1,20 @@
+{
+  "id": "demonbone",
+  "name": "Demonbone",
+  "category": "club",
+  "sprite": "assets/clubs/Demonbone.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/47/Demonbone.gif",
+  "levelReq": "80",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "48",
+  "elementalDamage": "Nenhum",
+  "defense": "38",
+  "defenseMod": "-2",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "3",
+  "weight": "180.00",
+  "droppedBy": "Annihilon, Zavarash.\nDurante Invasões:\nGhazbaran, Morgaroth."
+}

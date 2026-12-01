@@ -1,0 +1,16 @@
+{
+  "id": "thunderstorm_rune",
+  "name": "Thunderstorm Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Thunderstorm_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a4/Thunderstorm_Rune.gif",
+  "spellWords": "adori mas vis",
+  "vocation": "Sorcerers",
+  "premiumOnly": "",
+  "levelToMake": "28",
+  "levelToUse": "28",
+  "magicLevelToUse": "4",
+  "manaToMake": "430",
+  "soulPoints": "3",
+  "effect": "Dano de energia em uma área de até 37 Sqms."
+}

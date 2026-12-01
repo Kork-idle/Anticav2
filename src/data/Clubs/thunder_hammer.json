@@ -1,0 +1,20 @@
+{
+  "id": "thunder_hammer",
+  "name": "Thunder Hammer",
+  "category": "club",
+  "sprite": "assets/clubs/Thunder_Hammer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e1/Thunder_Hammer.gif",
+  "levelReq": "85",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "49",
+  "elementalDamage": "Nenhum",
+  "defense": "35",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "4",
+  "weight": "125.00",
+  "droppedBy": "Ninguém.\nDurante Invasões:\nGhazbaran, Morgaroth, Morshabaal, Orshabaal."
+}

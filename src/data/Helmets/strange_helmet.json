@@ -1,0 +1,17 @@
+{
+  "id": "strange_helmet",
+  "name": "Strange Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Strange_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2e/Strange_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "6",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "46.00",
+  "droppedBy": "Adlerauge, Albino Dragon, Arbaziloth, Blight Mariner, Dragon Lord, Frost Dragon, Icecold Book, Ice Golem, Lavaworm, Lich, Michael the Stalwart, Quara Mantassin, Renegade Quara Mantassin, Serpent Spawn, Ushuriel, Vampire.\nDurante Invasões:\nHirintror."
+}

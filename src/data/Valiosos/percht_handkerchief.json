@@ -1,0 +1,11 @@
+{
+  "id": "percht_handkerchief",
+  "name": "Percht Handkerchief",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Percht_Handkerchief.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/47/Percht_Handkerchief.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "5.00",
+  "droppedBy": "Durante Eventos:\nThe Percht Queen."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "superior_mana_potion",
+  "name": "Superior Mana Potion",
+  "category": "potion",
+  "sprite": "assets/potions/Superior_Mana_Potion.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/ad/Superior_Mana_Potion.gif",
+  "attributes": "Regenera mana quando usado.",
+  "stackable": "",
+  "weight": "3.10",
+  "droppedBy": "Ninguém"
+}

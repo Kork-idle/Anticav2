@@ -1,0 +1,11 @@
+{
+  "id": "muck_remover",
+  "name": "Muck Remover",
+  "category": "potion",
+  "sprite": "assets/potions/Muck_Remover.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fa/Muck_Remover.gif",
+  "attributes": "Remove muco.",
+  "stackable": "",
+  "weight": "0.90",
+  "droppedBy": "Ninguém."
+}

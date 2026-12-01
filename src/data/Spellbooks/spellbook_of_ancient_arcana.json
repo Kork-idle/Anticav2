@@ -1,0 +1,15 @@
+{
+  "id": "spellbook_of_ancient_arcana",
+  "name": "Spellbook of Ancient Arcana",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Spellbook_of_Ancient_Arcana.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3c/Spellbook_of_Ancient_Arcana.gif",
+  "levelReq": "150",
+  "vocation": "Sorcerers and Druids",
+  "defense": "31",
+  "bonus": "Magic Level +4",
+  "protection": "Death +5%",
+  "slots": "0",
+  "weight": "25.00",
+  "droppedBy": "Ninguém."
+}

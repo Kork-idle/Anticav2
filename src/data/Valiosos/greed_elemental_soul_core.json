@@ -1,0 +1,11 @@
+{
+  "id": "greed_elemental_soul_core",
+  "name": "Greed Elemental Soul Core",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Greed_Elemental_Soul_Core.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/70/Greed_Elemental_Soul_Core.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "10.00",
+  "droppedBy": "Greed Elemental em sua forma Demoníaca."
+}

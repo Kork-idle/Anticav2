@@ -1,0 +1,20 @@
+{
+  "id": "deepling_staff",
+  "name": "Deepling Staff",
+  "category": "club",
+  "sprite": "assets/clubs/Deepling_Staff.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/73/Deepling_Staff.gif",
+  "levelReq": "38",
+  "vocation": "Todas",
+  "hands": "Duas",
+  "attack": "43",
+  "elementalDamage": "Nenhum",
+  "defense": "23",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "88.00",
+  "droppedBy": "Deepling Master Librarian, Deepling Spellsinger."
+}

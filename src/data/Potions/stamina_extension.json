@@ -1,0 +1,11 @@
+{
+  "id": "stamina_extension",
+  "name": "Stamina Extension",
+  "category": "potion",
+  "sprite": "assets/potions/Stamina_Extension.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/ad/Stamina_Extension.gif",
+  "attributes": "Enche uma hora de stamina, mas não ultrapassa o limite máximo.",
+  "stackable": "",
+  "weight": "2.10",
+  "droppedBy": "Ninguém"
+}

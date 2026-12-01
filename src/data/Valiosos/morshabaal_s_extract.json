@@ -1,0 +1,11 @@
+{
+  "id": "morshabaal_s_extract",
+  "name": "Morshabaal's Extract",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Morshabaal's_Extract.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b8/Morshabaal%27s_Extract.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "31.50",
+  "droppedBy": "Morshabaal."
+}

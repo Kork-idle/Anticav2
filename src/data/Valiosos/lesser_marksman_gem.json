@@ -1,0 +1,11 @@
+{
+  "id": "lesser_marksman_gem",
+  "name": "Lesser Marksman Gem",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Lesser_Marksman_Gem.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a7/Lesser_Marksman_Gem.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.20",
+  "droppedBy": "Criaturas Demoníacas e Bosses."
+}

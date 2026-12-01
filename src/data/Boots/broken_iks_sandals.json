@@ -1,0 +1,17 @@
+{
+  "id": "broken_iks_sandals",
+  "name": "Broken Iks Sandals",
+  "category": "boot",
+  "sprite": "assets/boots/Broken_Iks_Sandals.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f4/Broken_Iks_Sandals.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "3.80",
+  "droppedBy": "Ahau, Iks Ahpututu, Iks Aucar, Iks Pututu."
+}

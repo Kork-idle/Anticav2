@@ -1,0 +1,11 @@
+{
+  "id": "sirup",
+  "name": "Sirup",
+  "category": "potion",
+  "sprite": "assets/potions/Sirup.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4e/Cross.png",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.80",
+  "droppedBy": "Ninguém."
+}

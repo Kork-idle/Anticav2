@@ -1,0 +1,11 @@
+{
+  "id": "golden_mask",
+  "name": "Golden Mask",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Golden_Mask.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/15/Golden_Mask.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "6.50",
+  "droppedBy": "Amenef The Burning, Bragrumol, Burning Gladiator, Neferi The Spy, Priestess Of The Wild Sun, Xogixath."
+}

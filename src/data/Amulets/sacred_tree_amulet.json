@@ -1,0 +1,17 @@
+{
+  "id": "sacred_tree_amulet",
+  "name": "Sacred Tree Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Sacred_Tree_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/16/Sacred_Tree_Amulet.gif",
+  "levelReq": "80",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "5",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Physical +60%, Earth +40%",
+  "weight": "7.00",
+  "droppedBy": "Adult Goanna, Arachnophobica, Baleful Bunny, Bashmu, Blemished Spawn, Cobra Scout, Cursed Book, Deepworm, Eyeless Devourer, Gorgo, Ink Blob, Lamassu, Liodile, Lion Hydra, Medusa, Noxious Ripptor, Nymph, Ogre Sage, Poisonous Carnisylvan, Ravenous Hunger, Rotten Golem, The Enraged Thorn Knight, The Many, Turbulent Elemental, Young Goanna.\nDurante Invasões:\nThe Welter."
+}

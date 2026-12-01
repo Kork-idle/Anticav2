@@ -1,0 +1,11 @@
+{
+  "id": "brimstone_shell",
+  "name": "Brimstone Shell",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Brimstone_Shell.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d9/Brimstone_Shell.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.12",
+  "droppedBy": "Brimstone Bug, Sulphur Scuttler."
+}

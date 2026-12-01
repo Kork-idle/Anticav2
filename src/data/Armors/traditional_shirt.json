@@ -1,0 +1,17 @@
+{
+  "id": "traditional_shirt",
+  "name": "Traditional Shirt",
+  "category": "armor",
+  "sprite": "assets/armors/Traditional_Shirt.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8f/Traditional_Shirt.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "4.00",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "winged_boots",
+  "name": "Winged Boots",
+  "category": "boot",
+  "sprite": "assets/boots/Winged_Boots.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/ac/Winged_Boots.gif",
+  "levelReq": "220",
+  "vocation": "Paladins",
+  "armor": "2",
+  "bonus": "Distance Fighting +1, Speed +15",
+  "protection": "Earth +7%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "3",
+  "weight": "12.00",
+  "droppedBy": "Bragrumol, Urmahlullu the Weakened"
+}

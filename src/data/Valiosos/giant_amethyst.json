@@ -1,0 +1,11 @@
+{
+  "id": "giant_amethyst",
+  "name": "Giant Amethyst",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Giant_Amethyst.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8a/Giant_Amethyst.gif",
+  "attributes": "Fornece uma pequena quantidade de luz azul.",
+  "stackable": "",
+  "weight": "1.70",
+  "droppedBy": "Adventurer Group, Arbaziloth, Court Warlock, Eldritch Dragon Lord, Rotrender, Tentugly's Head, The Dread Maiden, The Abomination, The Pale Worm, The Unwelcome, Timira the Many-Headed, The Monster."
+}

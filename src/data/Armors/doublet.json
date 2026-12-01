@@ -1,0 +1,17 @@
+{
+  "id": "doublet",
+  "name": "Doublet",
+  "category": "armor",
+  "sprite": "assets/armors/Doublet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/ff/Doublet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "2",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "25.00",
+  "droppedBy": "Afflicted Strider, Amenef The Burning, Dawnfly, Gore Horn, Gorerilla, Hulking Prehemoth, Jungle Moa, Spiky Carnivor, Werehyaena Shaman, Werelion."
+}

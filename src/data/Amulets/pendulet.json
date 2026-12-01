@@ -1,0 +1,17 @@
+{
+  "id": "pendulet",
+  "name": "Pendulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Pendulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ef/Pendulet.gif",
+  "levelReq": "180",
+  "vocation": "Paladins",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "6.50",
+  "droppedBy": "Ninguém."
+}

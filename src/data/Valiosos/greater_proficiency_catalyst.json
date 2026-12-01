@@ -1,0 +1,11 @@
+{
+  "id": "greater_proficiency_catalyst",
+  "name": "Greater Proficiency Catalyst",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Greater_Proficiency_Catalyst.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/12/Greater_Proficiency_Catalyst.gif",
+  "attributes": "Fornece 100.000 pontos de experiência em uma arma no Sistema de Proficiência de Armas.",
+  "stackable": "",
+  "weight": "7.50",
+  "droppedBy": "Criaturas Echo Warden, Vladrukh."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "scrubbing_brush",
+  "name": "Scrubbing Brush",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Scrubbing_Brush.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/64/Scrubbing_Brush.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "3.50",
+  "droppedBy": "Ratmiral Blackwhiskers."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dwarven_axe",
+  "name": "Dwarven Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Dwarven_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/5e/Dwarven_Axe.gif",
+  "levelReq": "20",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "31",
+  "elementalDamage": "Nenhum",
+  "defense": "19",
+  "defenseMod": "+2",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "82.00",
+  "droppedBy": "Ninguém."
+}

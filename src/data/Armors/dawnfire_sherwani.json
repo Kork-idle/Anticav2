@@ -1,0 +1,17 @@
+{
+  "id": "dawnfire_sherwani",
+  "name": "Dawnfire Sherwani",
+  "category": "armor",
+  "sprite": "assets/armors/Dawnfire_Sherwani.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/5d/Dawnfire_Sherwani.gif",
+  "levelReq": "270",
+  "vocation": "Sorcerers",
+  "armor": "16",
+  "bonus": "Magic Level +4",
+  "protection": "Fire +10%, Earth -2%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "4",
+  "weight": "28.00",
+  "droppedBy": "Timira the Many-Headed"
+}

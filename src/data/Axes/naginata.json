@@ -1,0 +1,20 @@
+{
+  "id": "naginata",
+  "name": "Naginata",
+  "category": "axe",
+  "sprite": "assets/axes/Naginata.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fc/Naginata.gif",
+  "levelReq": "25",
+  "vocation": "Todas",
+  "hands": "Duas",
+  "attack": "39",
+  "elementalDamage": "Nenhum",
+  "defense": "25",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "78.00",
+  "droppedBy": "Ninguém."
+}

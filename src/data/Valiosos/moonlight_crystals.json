@@ -1,0 +1,11 @@
+{
+  "id": "moonlight_crystals",
+  "name": "Moonlight Crystals",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Moonlight_Crystals.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a2/Moonlight_Crystals.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "4.00",
+  "droppedBy": "Durante Invasões:\nAyana the Crimson Curse, Feroxa (Mortal), Owin (Criatura), Tamru the Black.\nDurante Eventos:\nBlack Vixen, Bloodback, Darkfang, Feral Werecrocodile, Katex Blood Tongue, Shadowpelt, Sharpclaw, Werebadger, Werebear, Wereboar, Werelion, Werepanther, Werewolf."
+}

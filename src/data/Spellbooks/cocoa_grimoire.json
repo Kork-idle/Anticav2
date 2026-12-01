@@ -1,0 +1,15 @@
+{
+  "id": "cocoa_grimoire",
+  "name": "Cocoa Grimoire",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Cocoa_Grimoire.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/87/Cocoa_Grimoire.gif",
+  "levelReq": "200",
+  "vocation": "Sorcerers",
+  "defense": "31",
+  "bonus": "Magic Level +3, Fire Magic Level +1, Magic Shield Capacity +150 e +3%",
+  "protection": "Physical +2%, Energy +5%",
+  "slots": "1",
+  "weight": "15.00",
+  "droppedBy": "Sugar Daddy"
+}

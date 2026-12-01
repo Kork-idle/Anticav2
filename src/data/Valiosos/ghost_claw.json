@@ -1,0 +1,11 @@
+{
+  "id": "ghost_claw",
+  "name": "Ghost Claw",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Ghost_Claw.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/ff/Ghost_Claw.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "7.30",
+  "droppedBy": "Brain Head, The Dread Maiden, The Fear Feaster, The Unwelcome."
+}

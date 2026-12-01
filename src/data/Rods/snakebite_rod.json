@@ -1,0 +1,18 @@
+{
+  "id": "snakebite_rod",
+  "name": "Snakebite Rod",
+  "category": "rod",
+  "sprite": "assets/rods/Snakebite_Rod.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/be/Snakebite_Rod.gif",
+  "levelReq": "6",
+  "vocation": "Druids",
+  "damageType": "Earth",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "13",
+  "slots": "0",
+  "tier": "1",
+  "weight": "19.00",
+  "droppedBy": "Baleful Bunny, Black Sphinx Acolyte, Cobra Vizier, Faceless Bane, Golgordan, Latrivan, Lizard Snakecharmer, Minotaur Cult Zealot, Serpent Spawn, Worm Priestess, Young Goanna."
+}

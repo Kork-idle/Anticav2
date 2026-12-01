@@ -1,0 +1,11 @@
+{
+  "id": "izcandar_s_snow_globe",
+  "name": "Izcandar's Snow Globe",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Izcandar's_Snow_Globe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4f/Izcandar%27s_Snow_Globe.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.70",
+  "droppedBy": "Izcandar the Banished."
+}

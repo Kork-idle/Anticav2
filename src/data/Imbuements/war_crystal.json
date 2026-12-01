@@ -1,0 +1,11 @@
+{
+  "id": "war_crystal",
+  "name": "War Crystal",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/War_Crystal.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/41/War_Crystal.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.45",
+  "droppedBy": "Control Tower, Ironblight, War Golem."
+}

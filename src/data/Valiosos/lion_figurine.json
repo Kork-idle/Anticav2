@@ -1,0 +1,11 @@
+{
+  "id": "lion_figurine",
+  "name": "Lion Figurine",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Lion_Figurine.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/21/Lion_Figurine.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "6.50",
+  "droppedBy": "Werelion, Werelioness."
+}

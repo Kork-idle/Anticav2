@@ -1,0 +1,11 @@
+{
+  "id": "snake_skin",
+  "name": "Snake Skin",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Snake_Skin.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3e/Snake_Skin.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.00",
+  "droppedBy": "Serpent Spawn, Srezz Yellow Eyes, The Noxious Spawn."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "spellbook_of_dark_mysteries",
+  "name": "Spellbook of Dark Mysteries",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Spellbook_of_Dark_Mysteries.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/96/Spellbook_of_Dark_Mysteries.gif",
+  "levelReq": "80",
+  "vocation": "Sorcerers and Druids",
+  "defense": "26",
+  "bonus": "Magic Level +3",
+  "protection": "Nenhuma.",
+  "slots": "0",
+  "weight": "28.50",
+  "droppedBy": "Ferumbras Mortal Shell, Hellgorak, Horadron, Prince Drazzak.\nDurante Invasões:\nFerumbras, Ghazbaran."
+}

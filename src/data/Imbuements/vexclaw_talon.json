@@ -1,0 +1,11 @@
+{
+  "id": "vexclaw_talon",
+  "name": "Vexclaw Talon",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Vexclaw_Talon.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f7/Vexclaw_Talon.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "9.00",
+  "droppedBy": "Vexclaw."
+}

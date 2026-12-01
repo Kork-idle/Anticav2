@@ -1,0 +1,17 @@
+{
+  "id": "depth_lorica",
+  "name": "Depth Lorica",
+  "category": "armor",
+  "sprite": "assets/armors/Depth_Lorica.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/29/Depth_Lorica.gif",
+  "levelReq": "150",
+  "vocation": "Paladins",
+  "armor": "16",
+  "bonus": "Distance Fighting +3",
+  "protection": "Death +5%",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "2",
+  "weight": "145.00",
+  "droppedBy": "Jaul."
+}

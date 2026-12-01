@@ -1,0 +1,17 @@
+{
+  "id": "lion_spangenhelm",
+  "name": "Lion Spangenhelm",
+  "category": "helmet",
+  "sprite": "assets/helmets/Lion_Spangenhelm.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/86/Lion_Spangenhelm.gif",
+  "levelReq": "230",
+  "vocation": "Paladins",
+  "armor": "7",
+  "bonus": "Distance Fighting +2",
+  "protection": "Physical +3%, Earth +5%",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "4",
+  "weight": "30.00",
+  "droppedBy": "Ancient Lion Knight, Drume."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "charged_alicorn_ring",
+  "name": "Charged Alicorn Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Charged_Alicorn_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/63/Charged_Alicorn_Ring.gif",
+  "levelReq": "400",
+  "vocation": "Paladins",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "180",
+  "attributes": "Nenhum.",
+  "bonus": "Distance Fighting +3, Magic Level +1, Holy Magic Level +1",
+  "protection": "Fire +4%, Earth +4%, Energy +4%, Ice +4%, Holy +4%, Death +4%",
+  "weight": "0.85",
+  "droppedBy": "Ninguém."
+}

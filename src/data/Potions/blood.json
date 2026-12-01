@@ -1,0 +1,11 @@
+{
+  "id": "blood",
+  "name": "Blood",
+  "category": "potion",
+  "sprite": "assets/potions/Blood.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/92/Blood.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.80",
+  "droppedBy": "Ninguém."
+}

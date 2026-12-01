@@ -1,0 +1,17 @@
+{
+  "id": "worn_soft_boots",
+  "name": "Worn Soft Boots",
+  "category": "boot",
+  "sprite": "assets/boots/Worn_Soft_Boots.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/42/Worn_Soft_Boots.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "8.00",
+  "droppedBy": "Ninguém"
+}

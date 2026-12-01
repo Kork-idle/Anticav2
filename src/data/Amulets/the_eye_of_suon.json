@@ -1,0 +1,17 @@
+{
+  "id": "the_eye_of_suon",
+  "name": "The Eye of Suon",
+  "category": "amulet",
+  "sprite": "assets/amulets/The_Eye_of_Suon.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/50/The_Eye_of_Suon.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "6.00",
+  "droppedBy": "Ninguém."
+}

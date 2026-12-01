@@ -1,0 +1,17 @@
+{
+  "id": "summer_dress",
+  "name": "Summer Dress",
+  "category": "armor",
+  "sprite": "assets/armors/Summer_Dress.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/83/Summer_Dress.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Death +5%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "10.00",
+  "droppedBy": "Swan Maiden."
+}

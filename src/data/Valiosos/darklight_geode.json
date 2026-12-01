@@ -1,0 +1,11 @@
+{
+  "id": "darklight_geode",
+  "name": "Darklight Geode",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Darklight_Geode.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/9b/Darklight_Geode.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "4.50",
+  "droppedBy": "Chagorz, Vemiath"
+}

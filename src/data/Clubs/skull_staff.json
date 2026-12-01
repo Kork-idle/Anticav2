@@ -1,0 +1,20 @@
+{
+  "id": "skull_staff",
+  "name": "Skull Staff",
+  "category": "club",
+  "sprite": "assets/clubs/Skull_Staff.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/54/Skull_Staff.gif",
+  "levelReq": "30",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "36",
+  "elementalDamage": "Nenhum",
+  "defense": "12",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "17.00",
+  "droppedBy": "Alptramun, Arbaziloth, Blightwalker, Blood Hand, Blood Priest, Bone Overlord, Brachiodemon, Count Vlarkorth, Court Warlock, Crypt Mage, Dipthrah, Infernalist, Izcandar the Banished, Enlightened of the Cult, Glooth Bandit, Golgordan, Gravedigger, Hand of Cursed Fate, Juvenile Bashmu, Lady Tenebris, Latrivan, Lich, Lost Exile, Lost Husher, Lost Soul, Malofur Mangrinder, Maxxenius, Mean Lost Soul, Necromancer, Necropharus, Plagueroot, Ragiaz, The Last Lore Keeper, The Sandking, The Source Of Corruption, The Time Guardian, Unaz the Mean, Warlock, World Devourer.\nDurante Invasões:\nGhazbaran, Zarabustor, Zushuka (Mortal), Yakchal.\nDurante Eventos:\nThe Percht Queen."
+}

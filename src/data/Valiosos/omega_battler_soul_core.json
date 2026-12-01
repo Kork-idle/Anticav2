@@ -1,0 +1,11 @@
+{
+  "id": "omega_battler_soul_core",
+  "name": "Omega Battler Soul Core",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Omega_Battler_Soul_Core.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4b/Omega_Battler_Soul_Core.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "10.00",
+  "droppedBy": "Omega Battler em sua forma Demoníaca."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "green_demon_helmet",
+  "name": "Green Demon Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Green_Demon_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1e/Green_Demon_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "10",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "2",
+  "weight": "29.50",
+  "droppedBy": "Ninguém.\nDurante Invasões:\nMorshabaal."
+}

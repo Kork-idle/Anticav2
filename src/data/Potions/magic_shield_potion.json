@@ -1,0 +1,11 @@
+{
+  "id": "magic_shield_potion",
+  "name": "Magic Shield Potion",
+  "category": "potion",
+  "sprite": "assets/potions/Magic_Shield_Potion.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3b/Magic_Shield_Potion.gif",
+  "attributes": "Ativa ou renova o Magic Shield de seu usuário ao ser consumido.",
+  "stackable": "",
+  "weight": "3.20",
+  "droppedBy": "Ninguém"
+}

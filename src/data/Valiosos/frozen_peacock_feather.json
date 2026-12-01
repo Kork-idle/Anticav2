@@ -1,0 +1,11 @@
+{
+  "id": "frozen_peacock_feather",
+  "name": "Frozen Peacock Feather",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Frozen_Peacock_Feather.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/ce/Frozen_Peacock_Feather.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.65",
+  "droppedBy": "The Moonsnow Magnolia."
+}

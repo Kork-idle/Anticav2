@@ -1,0 +1,11 @@
+{
+  "id": "hellspawn_tail",
+  "name": "Hellspawn Tail",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Hellspawn_Tail.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a3/Hellspawn_Tail.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.25",
+  "droppedBy": "Hellspawn, Flameborn."
+}

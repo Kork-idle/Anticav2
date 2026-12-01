@@ -1,0 +1,11 @@
+{
+  "id": "basic_featherweight_scroll",
+  "name": "Basic Featherweight Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Basic_Featherweight_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7f/Basic_Featherweight_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Basic de Featherweight (Aumento de Capacidade).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Criaturas Echo Wardens."
+}

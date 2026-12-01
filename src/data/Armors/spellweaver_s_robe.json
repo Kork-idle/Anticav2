@@ -1,0 +1,17 @@
+{
+  "id": "spellweaver_s_robe",
+  "name": "Spellweaver's Robe",
+  "category": "armor",
+  "sprite": "assets/armors/Spellweaver's_Robe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3d/Spellweaver%27s_Robe.gif",
+  "levelReq": "60",
+  "vocation": "Sorcerers and Druids",
+  "armor": "11",
+  "bonus": "Nenhum",
+  "protection": "Energy +10%, Earth -10%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "23.50",
+  "droppedBy": "Arbaziloth, Bulltaur Alchemist, Burning Gladiator, Draken Spellweaver, Ethershreck, Ghastly Dragon, Hatebreeder, Juvenile Bashmu, Lady Tenebris, Lloyd, Lokathmor, The Duke Of The Depths, Undead Dragon, Utua Stone Sting, Wrathful Archivist, Yirkas Blue Scales.\nDurante Eventos:\nHaunted Dragon."
+}

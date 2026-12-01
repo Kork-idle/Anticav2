@@ -1,0 +1,11 @@
+{
+  "id": "white_silk_flower",
+  "name": "White Silk Flower",
+  "category": "valioso",
+  "sprite": "assets/valiosos/White_Silk_Flower.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e1/White_Silk_Flower.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "3.00",
+  "droppedBy": "Werelion, Werelioness."
+}

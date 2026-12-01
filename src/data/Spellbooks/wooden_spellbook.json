@@ -1,0 +1,15 @@
+{
+  "id": "wooden_spellbook",
+  "name": "Wooden Spellbook",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Wooden_Spellbook.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/07/Wooden_Spellbook.gif",
+  "levelReq": "80",
+  "vocation": "Sorcerers and Druids",
+  "defense": "26",
+  "bonus": "Magic Level +2",
+  "protection": "Earth +5%",
+  "slots": "1",
+  "weight": "12.00",
+  "droppedBy": "Arctic Faun, Boogy, Clavius, Court Warlock, Dark Faun, Noxious Ripptor, Pixie, Raubritter Chastener, Raxias, Ravenous Hunger, Young Goanna."
+}

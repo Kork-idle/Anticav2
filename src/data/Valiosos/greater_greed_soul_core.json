@@ -1,0 +1,11 @@
+{
+  "id": "greater_greed_soul_core",
+  "name": "Greater Greed Soul Core",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Greater_Greed_Soul_Core.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/17/Greater_Greed_Soul_Core.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "10.00",
+  "droppedBy": "Greater Greed em sua forma Demoníaca."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "throwing_cake",
+  "name": "Throwing Cake",
+  "category": "crossbow",
+  "sprite": "assets/crossbows/Throwing_Cake.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/54/Throwing_Cake.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "range": "?",
+  "attack": "0",
+  "hitPercent": "0",
+  "bonus": "Nenhum",
+  "elementalDamage": "Nenhum",
+  "protection": "Nenhum",
+  "slots": "0",
+  "tier": "0",
+  "weight": "0.80",
+  "droppedBy": "Desconhecido."
+}

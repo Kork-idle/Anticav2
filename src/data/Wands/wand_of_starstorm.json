@@ -1,0 +1,18 @@
+{
+  "id": "wand_of_starstorm",
+  "name": "Wand of Starstorm",
+  "category": "wand",
+  "sprite": "assets/wands/Wand_of_Starstorm.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8e/Wand_of_Starstorm.gif",
+  "levelReq": "37",
+  "vocation": "Sorcerer",
+  "damageType": "Energy",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "65",
+  "slots": "2",
+  "tier": "1",
+  "weight": "25.50",
+  "droppedBy": "Amenef The Burning, Blemished Spawn, Clavius, Converter, Dark Carnisylvan, Elder Wyrm, Energuardian Of Tales, Flimsy Lost Soul, Headpecker, Infernal Phantom, Irgix the Flimsy, Lloyd, Madareth, Massive Energy Elemental, Mazzinor, Menacing Carnivor, Overcharged Energy Elemental, Poisonous Carnisylvan, Raubritter Chastener, Retching Horror, Shulgrax, Sphinx, Tremendous Tyrant, Usurper Warlock, Varnished Diremaw, Werehyaena Shaman, Wyrm."
+}

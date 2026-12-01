@@ -1,0 +1,15 @@
+{
+  "id": "arboreal_tome",
+  "name": "Arboreal Tome",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Arboreal_Tome.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cc/Arboreal_Tome.gif",
+  "levelReq": "400",
+  "vocation": "Druids",
+  "defense": "36",
+  "bonus": "Magic Level +5, Ice Magic Level +1, Healing Magic Level +1",
+  "protection": "Physical +4%, Energy +6%",
+  "slots": "1",
+  "weight": "23.00",
+  "droppedBy": "Magma Bubble."
+}

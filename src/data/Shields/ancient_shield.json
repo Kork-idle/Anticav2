@@ -1,0 +1,15 @@
+{
+  "id": "ancient_shield",
+  "name": "Ancient Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Ancient_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/ab/Ancient_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "36",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "61.00",
+  "droppedBy": "Crusader, Enslaved Dwarf, Enraged Soul, Ghost, Lich, Nightmare, Sir Leonard, Sir Leopold, Tarnished Spirit."
+}

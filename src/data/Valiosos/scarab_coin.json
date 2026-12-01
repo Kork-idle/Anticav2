@@ -1,0 +1,11 @@
+{
+  "id": "scarab_coin",
+  "name": "Scarab Coin",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Scarab_Coin.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e4/Scarab_Coin.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.20",
+  "droppedBy": "Ancient Scarab, Ancient Spawn of Morgathla, Death Priest, Elder Mummy, Fleshcrawler, Grave Guard, Honour Guard, Horestis, Putrid Mummy, Sacred Spider, Scarab, The Ravager, Tomb Servant.\nDurante Eventos:\nGrynch Clan Goblin."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "shroud_of_despair",
+  "name": "Shroud of Despair",
+  "category": "helmet",
+  "sprite": "assets/helmets/Shroud_of_Despair.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3c/Shroud_of_Despair.gif",
+  "levelReq": "150",
+  "vocation": "Todas",
+  "armor": "7",
+  "bonus": "Nenhum",
+  "protection": "Death +3%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "4",
+  "weight": "34.00",
+  "droppedBy": "Tarbaz."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "swamplair_armor",
+  "name": "Swamplair Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Swamplair_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c7/Swamplair_Armor.gif",
+  "levelReq": "60",
+  "vocation": "Knights and Paladins",
+  "armor": "13",
+  "bonus": "Nenhum",
+  "protection": "Earth +3%, Fire -3%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "84.50",
+  "droppedBy": "Cursed Book, Earth Overlord, Feral Werecrocodile, Ink Blob, Paiz the Pauperizer, Serpent Spawn, The Enraged Thorn Knight, The Noxious Spawn.\nDurante Invasões:\nChizzoron the Distorter."
+}

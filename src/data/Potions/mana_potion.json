@@ -1,0 +1,11 @@
+{
+  "id": "mana_potion",
+  "name": "Mana Potion",
+  "category": "potion",
+  "sprite": "assets/potions/Mana_Potion.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/43/Mana_Potion.gif",
+  "attributes": "Regenera mana quando usado.",
+  "stackable": "",
+  "weight": "2.70",
+  "droppedBy": "Armadile, Barbarian Brutetamer, Bibby Bloodbath, Blue Djinn, Bonelord, Crystal Spider, Dawnfly, Dark Apprentice, Dark Magician, Dark Monk, Death Priest, Demon Skeleton, Dragon Lord Hatchling, Elf Overseer, Emerald Damselfly, Energy Elemental, Frost Giantess, Golden Servant, Golden Servant Replica, Grave Guard, Green Djinn, Herald of Fire, Hideous Fungus, High Voltage Elemental, Humongous Fungus, Knowledge Elemental, Lava Golem, Lizard Snakecharmer, Mad Scientist, Merlkin, Minotaur Mage, Orewalker, Pirate Navigator, Pirate Quartermaster, Priestess, Sea Captain, Stone Devourer, Wailing Widow, Werebadger, Werefox, Wrathful Archivist, Zombie, Infernoid Blob, Infernoid Soul, Infernoid Spiritual, Lizard Commander, Lizard Magician.\nDurante Invasões:\nOodok Witchmaster."
+}

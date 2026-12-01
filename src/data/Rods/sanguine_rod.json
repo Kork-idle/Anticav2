@@ -1,0 +1,18 @@
+{
+  "id": "sanguine_rod",
+  "name": "Sanguine Rod",
+  "category": "rod",
+  "sprite": "assets/rods/Sanguine_Rod.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/ac/Sanguine_Rod.gif",
+  "levelReq": "600",
+  "vocation": "Druids",
+  "damageType": "Earth",
+  "bonus": "Magic Level +4, Ice Magic Level +1, Earth Magic Level +1",
+  "protection": "Death +7%",
+  "modifiers": "Critical extra damage +5%, Life Leech +6%, Mana Leech +1%",
+  "averageDamage": "112",
+  "slots": "2",
+  "tier": "4",
+  "weight": "25.00",
+  "droppedBy": "Bakragore, Chagorz, Ichgahal, Murcion e Vemiath, dentro de uma Bag You Covet."
+}

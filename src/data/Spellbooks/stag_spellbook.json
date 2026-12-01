@@ -1,0 +1,15 @@
+{
+  "id": "stag_spellbook",
+  "name": "Stag Spellbook",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Stag_Spellbook.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/52/Stag_Spellbook.gif",
+  "levelReq": "350",
+  "vocation": "Sorcerers",
+  "defense": "34",
+  "bonus": "Magic Level +5",
+  "protection": "Physical +2%, Energy +6%",
+  "slots": "1",
+  "weight": "20.00",
+  "droppedBy": "Court Warlock."
+}

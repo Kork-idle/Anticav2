@@ -1,0 +1,20 @@
+{
+  "id": "mythril_axe",
+  "name": "Mythril Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Mythril_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/12/Mythril_Axe.gif",
+  "levelReq": "80",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "48",
+  "elementalDamage": "Nenhum",
+  "defense": "28",
+  "defenseMod": "+2",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "4",
+  "weight": "55.00",
+  "droppedBy": "Ninguém.\nDurante Invasões:\nGhazbaran."
+}

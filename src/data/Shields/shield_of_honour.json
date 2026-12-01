@@ -1,0 +1,15 @@
+{
+  "id": "shield_of_honour",
+  "name": "Shield of Honour",
+  "category": "shield",
+  "sprite": "assets/shields/Shield_of_Honour.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/be/Shield_of_Honour.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "43",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "54.00",
+  "droppedBy": "Ninguém"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "mean_paladin_spear",
+  "name": "Mean Paladin Spear",
+  "category": "crossbow",
+  "sprite": "assets/crossbows/Mean_Paladin_Spear.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f8/Mean_Paladin_Spear.gif",
+  "levelReq": "0",
+  "vocation": "players without vocation",
+  "hands": "Uma",
+  "range": "3",
+  "attack": "15",
+  "hitPercent": "0",
+  "bonus": "Nenhum",
+  "elementalDamage": "Nenhum",
+  "protection": "Nenhum",
+  "slots": "0",
+  "tier": "0",
+  "weight": "10.00",
+  "droppedBy": "Ninguém."
+}

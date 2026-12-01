@@ -1,0 +1,11 @@
+{
+  "id": "powerful_vampirism_scroll",
+  "name": "Powerful Vampirism Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Powerful_Vampirism_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cf/Powerful_Vampirism_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Powerful de Vampirism (Roubo de Vida).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

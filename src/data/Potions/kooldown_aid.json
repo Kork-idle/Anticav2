@@ -1,0 +1,11 @@
+{
+  "id": "kooldown_aid",
+  "name": "Kooldown-Aid",
+  "category": "potion",
+  "sprite": "assets/potions/Kooldown-Aid.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8c/Kooldown-Aid.gif",
+  "attributes": "Reseta temporariamente o cooldown de todas as magias, uma única vez. (não reduz o cooldown da Gift of Life)",
+  "stackable": "",
+  "weight": "2.10",
+  "droppedBy": "Ninguém"
+}

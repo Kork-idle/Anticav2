@@ -1,0 +1,11 @@
+{
+  "id": "figurine_of_megalomania",
+  "name": "Figurine of Megalomania",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Figurine_of_Megalomania.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1b/Figurine_of_Megalomania.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.50",
+  "droppedBy": "Goshnar's Megalomania."
+}

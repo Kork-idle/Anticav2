@@ -1,0 +1,20 @@
+{
+  "id": "stonecutter_axe",
+  "name": "Stonecutter Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Stonecutter_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c4/Stonecutter_Axe.gif",
+  "levelReq": "90",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "50",
+  "elementalDamage": "Nenhum",
+  "defense": "30",
+  "defenseMod": "+3",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "1",
+  "tier": "2",
+  "weight": "99.00",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "rotrender_scalp",
+  "name": "Rotrender Scalp",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Rotrender_Scalp.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cd/Rotrender_Scalp.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.25",
+  "droppedBy": "Rotrender"
+}

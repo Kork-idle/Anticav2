@@ -1,0 +1,15 @@
+{
+  "id": "alchemist_s_notepad",
+  "name": "Alchemist's Notepad",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Alchemist's_Notepad.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2d/Alchemist%27s_Notepad.gif",
+  "levelReq": "250",
+  "vocation": "Sorcerers",
+  "defense": "32",
+  "bonus": "Magic Level +2, Fire Magic Level +3, Energy Magic Level +3",
+  "protection": "Death +5%",
+  "slots": "1",
+  "weight": "13.00",
+  "droppedBy": "The Monster."
+}

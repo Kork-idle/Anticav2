@@ -1,0 +1,20 @@
+{
+  "id": "spiky_club",
+  "name": "Spiky Club",
+  "category": "club",
+  "sprite": "assets/clubs/Spiky_Club.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c2/Spiky_Club.gif",
+  "levelReq": "20",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "31",
+  "elementalDamage": "Nenhum",
+  "defense": "14",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "39.00",
+  "droppedBy": "Corym Skirmisher, Corym Vanguard, Naga Warrior."
+}

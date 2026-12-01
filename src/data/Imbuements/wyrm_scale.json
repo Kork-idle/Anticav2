@@ -1,0 +1,11 @@
+{
+  "id": "wyrm_scale",
+  "name": "Wyrm Scale",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Wyrm_Scale.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/de/Wyrm_Scale.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.80",
+  "droppedBy": "Elder Wyrm, Wyrm.\nDurante Invasões:\nTyrn."
+}

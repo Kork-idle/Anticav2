@@ -1,0 +1,20 @@
+{
+  "id": "northern_star",
+  "name": "Northern Star",
+  "category": "club",
+  "sprite": "assets/clubs/Northern_Star.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bd/Northern_Star.gif",
+  "levelReq": "50",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "42",
+  "elementalDamage": "Nenhum",
+  "defense": "15",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "42.00",
+  "droppedBy": "Ninguém.\nDurante Eventos:\nGelidrazah the Frozen."
+}

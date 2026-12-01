@@ -1,0 +1,20 @@
+{
+  "id": "arcane_staff",
+  "name": "Arcane Staff",
+  "category": "club",
+  "sprite": "assets/clubs/Arcane_Staff.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/da/Arcane_Staff.gif",
+  "levelReq": "75",
+  "vocation": "Todas",
+  "hands": "Duas",
+  "attack": "50",
+  "elementalDamage": "Nenhum",
+  "defense": "30",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "40.00",
+  "droppedBy": "Izcandar the Banished, Lady Tenebris, Malofur Mangrinder, Plagueroot, The Nightmare Beast, The Sandking, The Scourge of Oblivion.\nDurante Eventos:\nThe Percht Queen."
+}

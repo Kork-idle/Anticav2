@@ -1,0 +1,11 @@
+{
+  "id": "silver_hand_mirror",
+  "name": "Silver Hand Mirror",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Silver_Hand_Mirror.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/99/Silver_Hand_Mirror.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "6.50",
+  "droppedBy": "Brain Head, Freakish Lost Soul, Irgix the Flimsy, The Fear Feaster, The Pale Worm, The Unwelcome."
+}

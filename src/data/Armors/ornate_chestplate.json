@@ -1,0 +1,17 @@
+{
+  "id": "ornate_chestplate",
+  "name": "Ornate Chestplate",
+  "category": "armor",
+  "sprite": "assets/armors/Ornate_Chestplate.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/de/Ornate_Chestplate.gif",
+  "levelReq": "200",
+  "vocation": "Knights",
+  "armor": "16",
+  "bonus": "Shielding +3",
+  "protection": "Physical +8%",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "2",
+  "weight": "156.00",
+  "droppedBy": "Jaul."
+}

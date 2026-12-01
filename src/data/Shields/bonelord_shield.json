@@ -1,0 +1,15 @@
+{
+  "id": "bonelord_shield",
+  "name": "Bonelord Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Bonelord_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6a/Bonelord_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "37",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "47.00",
+  "droppedBy": "Bone Overlord, Bonelord, Braindeath, Elder Bonelord, The Gravedigger.\nDurante Invasões:\nThe Evil Eye."
+}

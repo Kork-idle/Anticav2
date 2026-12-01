@@ -1,0 +1,11 @@
+{
+  "id": "omega_moonbreaker_soul_core",
+  "name": "Omega Moonbreaker Soul Core",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Omega_Moonbreaker_Soul_Core.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e8/Omega_Moonbreaker_Soul_Core.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "10.00",
+  "droppedBy": "Omega Moonbreaker em sua forma Demoníaca."
+}

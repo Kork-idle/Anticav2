@@ -1,0 +1,20 @@
+{
+  "id": "dragon_lance",
+  "name": "Dragon Lance",
+  "category": "axe",
+  "sprite": "assets/axes/Dragon_Lance.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2c/Dragon_Lance.gif",
+  "levelReq": "60",
+  "vocation": "Todas",
+  "hands": "Duas",
+  "attack": "47",
+  "elementalDamage": "Nenhum",
+  "defense": "16",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "2",
+  "weight": "67.00",
+  "droppedBy": "Black Knight."
+}

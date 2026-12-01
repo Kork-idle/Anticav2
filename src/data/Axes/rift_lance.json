@@ -1,0 +1,20 @@
+{
+  "id": "rift_lance",
+  "name": "Rift Lance",
+  "category": "axe",
+  "sprite": "assets/axes/Rift_Lance.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/03/Rift_Lance.gif",
+  "levelReq": "70",
+  "vocation": "Todas",
+  "hands": "Duas",
+  "attack": "48",
+  "elementalDamage": "Nenhum",
+  "defense": "28",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "2",
+  "weight": "66.00",
+  "droppedBy": "Ferumbras Mortal Shell, Grimeleech, Hellflayer, Lloyd,Vexclaw, Ragiaz, Shulgrax, Tarbaz, The Souldespoiler, Zamulosh."
+}

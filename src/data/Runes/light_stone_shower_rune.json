@@ -1,0 +1,16 @@
+{
+  "id": "light_stone_shower_rune",
+  "name": "Light Stone Shower Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Light_Stone_Shower_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/89/Light_Stone_Shower_Rune.gif",
+  "spellWords": "adori infir mas tera",
+  "vocation": "Paladins, Sorcerers, Druids, Monks.",
+  "premiumOnly": "",
+  "levelToMake": "1",
+  "levelToUse": "1",
+  "magicLevelToUse": "0",
+  "manaToMake": "0",
+  "soulPoints": "0",
+  "effect": "Dano terra em uma área de 3x3 Sqms."
+}

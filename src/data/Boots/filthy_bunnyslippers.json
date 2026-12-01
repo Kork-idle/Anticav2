@@ -1,0 +1,17 @@
+{
+  "id": "filthy_bunnyslippers",
+  "name": "Filthy Bunnyslippers",
+  "category": "boot",
+  "sprite": "assets/boots/Filthy_Bunnyslippers.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/ac/Filthy_Bunnyslippers.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "6.00",
+  "droppedBy": "Ninguém"
+}

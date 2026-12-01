@@ -1,0 +1,15 @@
+{
+  "id": "salamander_shield",
+  "name": "Salamander Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Salamander_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/47/Salamander_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "34",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "59.00",
+  "droppedBy": "High Templar Cobrass, Lizard Templar, Lizard Executioner."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "dark_armor",
+  "name": "Dark Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Dark_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/85/Dark_Armor.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "10",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "120.00",
+  "droppedBy": "Adlerauge, Ancient Lion Knight, Behemoth, Bibby Bloodbath, Black Knight, Blight Mariner, Bretzecutioner, Clavius, Destroyer, Gargoyle, Ghastly Dragon, Michael the Stalwart, Overseer Osverger, Pirate Corsair, Spiky Carnivor, Werelion.\nDurante Invasões:\nArthom the Hunter, Dracola.\nDurante Eventos:\nHaunted Dragon."
+}

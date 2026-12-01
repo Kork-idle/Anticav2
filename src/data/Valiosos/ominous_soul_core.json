@@ -1,0 +1,11 @@
+{
+  "id": "ominous_soul_core",
+  "name": "Ominous Soul Core",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Ominous_Soul_Core.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/67/Ominous_Soul_Core.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0",
+  "droppedBy": "Ninguém"
+}

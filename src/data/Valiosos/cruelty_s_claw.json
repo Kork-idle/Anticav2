@@ -1,0 +1,11 @@
+{
+  "id": "cruelty_s_claw",
+  "name": "Cruelty's Claw",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Cruelty's_Claw.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/9e/Cruelty%27s_Claw.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.40",
+  "droppedBy": "Goshnar's Cruelty."
+}

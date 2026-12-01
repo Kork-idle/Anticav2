@@ -1,0 +1,15 @@
+{
+  "id": "scarab_shield",
+  "name": "Scarab Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Scarab_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d1/Scarab_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "33",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "47.00",
+  "droppedBy": "Ancient Scarab, Ancient Spawn of Morgathla, Fleshcrawler, The Ravager."
+}

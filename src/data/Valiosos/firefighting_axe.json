@@ -1,0 +1,11 @@
+{
+  "id": "firefighting_axe",
+  "name": "Firefighting Axe",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Firefighting_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/9d/Firefighting_Axe.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "16.00",
+  "droppedBy": "Magma Bubble."
+}

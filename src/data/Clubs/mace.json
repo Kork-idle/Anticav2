@@ -1,0 +1,20 @@
+{
+  "id": "mace",
+  "name": "Mace",
+  "category": "club",
+  "sprite": "assets/clubs/Mace.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/26/Mace.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "16",
+  "elementalDamage": "Nenhum",
+  "defense": "11",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "38.00",
+  "droppedBy": "Bandit, Brittle Skeleton, Chakoya Toolshaper, Crypt Defiler, Crypt Warrior, Filth Toad, Gang Member, Gladiator, Gnome Pack Crawler, Grave Robber, Honour Guard, Jailer, Juvenile Cyclops, Meadow Strider, Minotaur, Minotaur Bruiser, Nomad, Rotworm, Salamander, Skeleton, Skeleton Elite Warrior, Skeleton Warrior, Toad, Undead Mine Worker, Wild Warrior, Zombie, Lizard Executioner.\nDurante Invasões:\nOcyakao, Rottie the Rotworm, Smuggler Baron Silvertoe, Teleskor."
+}

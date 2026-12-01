@@ -1,0 +1,11 @@
+{
+  "id": "basic_reap_scroll",
+  "name": "Basic Reap Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Basic_Reap_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/ae/Basic_Reap_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Basic de Reap (Dano de Morte).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Criaturas Echo Wardens."
+}

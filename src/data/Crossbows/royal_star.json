@@ -1,0 +1,20 @@
+{
+  "id": "royal_star",
+  "name": "Royal Star",
+  "category": "crossbow",
+  "sprite": "assets/crossbows/Royal_Star.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e8/Royal_Star.gif",
+  "levelReq": "120",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "range": "5",
+  "attack": "64",
+  "hitPercent": "0",
+  "bonus": "Nenhum",
+  "elementalDamage": "2 Fire",
+  "protection": "Nenhum",
+  "slots": "0",
+  "tier": "0",
+  "weight": "2.20",
+  "droppedBy": "Alptramun, Crazed Summer Rearguard, Drume, Hawk Hopper, Izcandar the Banished, Malofur Mangrinder, Manticore, Maxxenius, Plagueroot, The Nightmare Beast, The Scourge of Oblivion, True Dawnfire Asura, True Frost Flower Asura, True Midnight Asura, Scarlett Etzel, Urmahlullu the Weakened.\nDurante Eventos:\nThe Percht Queen."
+}

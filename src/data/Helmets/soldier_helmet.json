@@ -1,0 +1,17 @@
+{
+  "id": "soldier_helmet",
+  "name": "Soldier Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Soldier_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8e/Soldier_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "5",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "32.00",
+  "droppedBy": "Dwarf Soldier."
+}

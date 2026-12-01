@@ -1,0 +1,17 @@
+{
+  "id": "studded_helmet",
+  "name": "Studded Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Studded_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cb/Studded_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "2",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "24.50",
+  "droppedBy": "Elf, Orc, Orc Spearman, Troll-Trained Salamander."
+}

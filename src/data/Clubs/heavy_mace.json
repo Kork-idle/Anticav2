@@ -1,0 +1,20 @@
+{
+  "id": "heavy_mace",
+  "name": "Heavy Mace",
+  "category": "club",
+  "sprite": "assets/clubs/Heavy_Mace.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/90/Heavy_Mace.gif",
+  "levelReq": "70",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "49",
+  "elementalDamage": "Nenhum",
+  "defense": "15",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "2",
+  "weight": "110.00",
+  "droppedBy": "Annihilon, Falcon Knight, Hellflayer, Juggernaut, Preceptor Lazare, Rhindeer, The Source Of Corruption, Ushuriel, Zavarash.\nDurante Invasões:\nMassacre."
+}

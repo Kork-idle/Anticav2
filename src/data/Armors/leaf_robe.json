@@ -1,0 +1,17 @@
+{
+  "id": "leaf_robe",
+  "name": "Leaf Robe",
+  "category": "armor",
+  "sprite": "assets/armors/Leaf_Robe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/14/Leaf_Robe.gif",
+  "levelReq": "200",
+  "vocation": "Monks",
+  "armor": "9",
+  "bonus": "Fist Fighting +4",
+  "protection": "Earth +8%, Fire -8%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "75.00",
+  "droppedBy": "Ninguém"
+}

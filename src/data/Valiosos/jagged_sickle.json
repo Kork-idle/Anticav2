@@ -1,0 +1,11 @@
+{
+  "id": "jagged_sickle",
+  "name": "Jagged Sickle",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Jagged_Sickle.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3d/Jagged_Sickle.gif",
+  "attributes": "Fornece uma pequena quantidade de luz vermelha.",
+  "stackable": "",
+  "weight": "0.80",
+  "droppedBy": "The Dread Maiden."
+}

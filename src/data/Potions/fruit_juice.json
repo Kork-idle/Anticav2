@@ -1,0 +1,11 @@
+{
+  "id": "fruit_juice",
+  "name": "Fruit Juice",
+  "category": "potion",
+  "sprite": "assets/potions/Fruit_Juice.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/99/Fruit_Juice.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.80",
+  "droppedBy": "Ninguém."
+}

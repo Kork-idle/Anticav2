@@ -1,0 +1,17 @@
+{
+  "id": "blue_robe",
+  "name": "Blue Robe",
+  "category": "armor",
+  "sprite": "assets/armors/Blue_Robe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8f/Blue_Robe.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "11",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "2",
+  "weight": "22.00",
+  "droppedBy": "Banshee, Enlightened of the Cult, Feversleep, Girtablilu Warrior, Hellgorak, Horadron, Lich, Lokathmor, Lumbering Carnivor, Midnight Asura, Quara Mantassin, Renegade Quara Mantassin, Spiky Carnivor, Tamru the Black, Terrorsleep, The Moonsnow Magnolia, True Midnight Asura, Vashresamun, Warlock.\nDurante Invasões:\nCountess Sorrow, Grandfather Tridian, Gravelord Oshuran, The Handmaiden, Zarabustor."
+}

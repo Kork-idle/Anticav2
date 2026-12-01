@@ -1,0 +1,18 @@
+{
+  "id": "rod_of_destruction",
+  "name": "Rod of Destruction",
+  "category": "rod",
+  "sprite": "assets/rods/Rod_of_Destruction.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4e/Rod_of_Destruction.gif",
+  "levelReq": "200",
+  "vocation": "Druids",
+  "damageType": "Ice",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "88",
+  "slots": "2",
+  "tier": "2",
+  "weight": "35.00",
+  "droppedBy": "Ninguém."
+}

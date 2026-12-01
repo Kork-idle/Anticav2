@@ -1,0 +1,11 @@
+{
+  "id": "silver_moon_coin",
+  "name": "Silver Moon Coin",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Silver_Moon_Coin.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/eb/Silver_Moon_Coin.gif",
+  "attributes": "Pode-se dar \"Use\".",
+  "stackable": "",
+  "weight": "2.80",
+  "droppedBy": "Tamru the Black, Weretiger, White Weretiger."
+}

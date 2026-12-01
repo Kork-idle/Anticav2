@@ -1,0 +1,17 @@
+{
+  "id": "skull_helmet",
+  "name": "Skull Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Skull_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/11/Skull_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "9",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "2",
+  "weight": "42.00",
+  "droppedBy": "Betrayed Wraith, Bretzecutioner, Cyclursus, Destroyer, Hellflayer, Katex Blood Tongue, Lost Soul, Mad Mage, Monk's Apparition, Prince Drazzak, Quara Predator, Ragiaz, Ribstride, Raging Mage, Renegade Quara Predator, Skeleton Elite Warrior, Sopping Carcass, Srezz Yellow Eyes, Ushuriel, Terofar, The Unarmored Voidborn, Utua Stone Sting, Vladrukh, Yirkas Blue Scales, Zanakeph.\nDurante Invasões:\nDracola, Omrafir.\nDurante Eventos:\nBones, Zorvorax."
+}

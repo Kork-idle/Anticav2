@@ -1,0 +1,20 @@
+{
+  "id": "amber_cudgel",
+  "name": "Amber Cudgel",
+  "category": "club",
+  "sprite": "assets/clubs/Amber_Cudgel.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/69/Amber_Cudgel.gif",
+  "levelReq": "330",
+  "vocation": "Knights",
+  "hands": "Uma",
+  "attack": "0",
+  "elementalDamage": "46 Fire",
+  "defense": "32",
+  "defenseMod": "+3",
+  "bonus": "Club Fighting +3",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "0",
+  "weight": "58.00",
+  "droppedBy": "The Rootkraken."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "zaoan_shoes",
+  "name": "Zaoan Shoes",
+  "category": "boot",
+  "sprite": "assets/boots/Zaoan_Shoes.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/ad/Zaoan_Shoes.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Speed +5",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "2",
+  "weight": "7.00",
+  "droppedBy": "Darklight Construct, Draken Spellweaver, Draken Warmaster, Ethershreck, Fazzrah, Ghastly Dragon, Hatebreeder, Lizard Chosen, Lizard Dragon Priest, Lizard Gate Guardian, Lizard High Guard, Lizard Legionnaire, Lizard Zaogun, The Voice of Ruin.\nDurante Invasões:\nBattlemaster Zunzu, Flamecaller Zazrak."
+}

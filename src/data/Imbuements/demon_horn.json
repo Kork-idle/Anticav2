@@ -1,0 +1,11 @@
+{
+  "id": "demon_horn",
+  "name": "Demon Horn",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Demon_Horn.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b8/Demon_Horn.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "10.00",
+  "droppedBy": "Angry Demon, Annihilon, Demon, Ghulosh, Gorzindel, Hellgorak, Horadron, Lokathmor, Madareth, Mazzinor, Prince Drazzak, Terofar, Zavarash, Zugurosh, Ushuriel.\nDurante Invasões:\nGaz'Haragoth, Ghazbaran, Morgaroth, Omrafir, Orshabaal."
+}

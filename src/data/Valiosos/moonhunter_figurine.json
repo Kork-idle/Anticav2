@@ -1,0 +1,11 @@
+{
+  "id": "moonhunter_figurine",
+  "name": "Moonhunter Figurine",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Moonhunter_Figurine.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b2/Moonhunter_Figurine.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "6.50",
+  "droppedBy": "Ninguém."
+}

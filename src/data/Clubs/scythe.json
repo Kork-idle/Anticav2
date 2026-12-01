@@ -1,0 +1,20 @@
+{
+  "id": "scythe",
+  "name": "Scythe",
+  "category": "club",
+  "sprite": "assets/clubs/Scythe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7a/Scythe.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Duas",
+  "attack": "8",
+  "elementalDamage": "Nenhum",
+  "defense": "3",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "30.00",
+  "droppedBy": "Blightwalker, Grim Reaper."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "poisonous_slime",
+  "name": "Poisonous Slime",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Poisonous_Slime.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b9/Poisonous_Slime.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.80",
+  "droppedBy": "Blood Beast, Brimstone Bug, Diremaw, Filth Toad, Ink Blob, Ink Splash, Lancer Beetle, Stonerefiner, Sulphur Scuttler, Toad.\nDurante Invasões:\nThe Blightfather."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "lemonade",
+  "name": "Lemonade",
+  "category": "potion",
+  "sprite": "assets/potions/Lemonade.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/32/Lemonade.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.80",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "steel_axe",
+  "name": "Steel Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Steel_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a7/Steel_Axe.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "21",
+  "elementalDamage": "Nenhum",
+  "defense": "10",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "41.00",
+  "droppedBy": "Ninguém."
+}

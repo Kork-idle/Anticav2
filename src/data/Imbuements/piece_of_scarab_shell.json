@@ -1,0 +1,11 @@
+{
+  "id": "piece_of_scarab_shell",
+  "name": "Piece of Scarab Shell",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Piece_of_Scarab_Shell.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/45/Piece_of_Scarab_Shell.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.42",
+  "droppedBy": "Scarab."
+}

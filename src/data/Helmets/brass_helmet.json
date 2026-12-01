@@ -1,0 +1,17 @@
+{
+  "id": "brass_helmet",
+  "name": "Brass Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Brass_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/dc/Brass_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "3",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "27.00",
+  "droppedBy": "Barbarian Headsplitter, Barbarian Skullhunter, Chakoya Windcaller, Hunter, Minotaur, Minotaur Bruiser, Salamander, Undead Prospector, Zombie."
+}

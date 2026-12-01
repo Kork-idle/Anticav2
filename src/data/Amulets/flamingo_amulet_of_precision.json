@@ -1,0 +1,17 @@
+{
+  "id": "flamingo_amulet_of_precision",
+  "name": "Flamingo Amulet of Precision",
+  "category": "amulet",
+  "sprite": "assets/amulets/Flamingo_Amulet_of_Precision.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/ce/Flamingo_Amulet_of_Precision.gif",
+  "levelReq": "270",
+  "vocation": "Paladins",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "4.60",
+  "droppedBy": "Ninguém."
+}

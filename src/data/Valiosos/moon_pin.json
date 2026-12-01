@@ -1,0 +1,11 @@
+{
+  "id": "moon_pin",
+  "name": "Moon Pin",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Moon_Pin.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b2/Moon_Pin.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.80",
+  "droppedBy": "White Weretiger\nDurante Invasões:\nTamru the Black"
+}

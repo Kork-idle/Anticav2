@@ -1,0 +1,20 @@
+{
+  "id": "dreaded_cleaver",
+  "name": "Dreaded Cleaver",
+  "category": "axe",
+  "sprite": "assets/axes/Dreaded_Cleaver.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8e/Dreaded_Cleaver.gif",
+  "levelReq": "40",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "40",
+  "elementalDamage": "Nenhum",
+  "defense": "19",
+  "defenseMod": "-3",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "38.00",
+  "droppedBy": "Arthei, Askarak Lord, Bloodback, Boreth, Bretzecutioner, Candy Horror, Darkfang, Destroyer, Ghulosh, Glooth Brigand, Gorzindel, Hemming, Lersatio, Lokathmor, Mazzinor, Orclops Ravager, Ogre Savage, Shadowpelt, The Old Widow, Shulgrax, Werebear, Wereboar, Werewolf.\nDurante Invasões:\nFeroxa (Mortal), Mamma Longlegs, The Pale Count, Zevelon Duskbringer."
+}

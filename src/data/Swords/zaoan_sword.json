@@ -1,0 +1,20 @@
+{
+  "id": "zaoan_sword",
+  "name": "Zaoan Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Zaoan_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/63/Zaoan_Sword.gif",
+  "levelReq": "55",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "43",
+  "elementalDamage": "Nenhum",
+  "defense": "18",
+  "defenseMod": "+2",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "49.00",
+  "droppedBy": "Draken Elite, Eternal Guardian, Ethershreck, Ghastly Dragon, Hatebreeder, Lizard Gate Guardian, Paiz the Pauperizer."
+}

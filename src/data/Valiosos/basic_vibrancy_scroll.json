@@ -1,0 +1,11 @@
+{
+  "id": "basic_vibrancy_scroll",
+  "name": "Basic Vibrancy Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Basic_Vibrancy_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/64/Basic_Vibrancy_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Basic de Vibrancy (Remoção de Paralisia).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Criaturas Echo Wardens."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "oil",
+  "name": "Oil",
+  "category": "potion",
+  "sprite": "assets/potions/Oil.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d7/Oil.gif",
+  "attributes": "Você pode usar para recarregar lamps.",
+  "stackable": "",
+  "weight": "1.80",
+  "droppedBy": "Ninguém."
+}

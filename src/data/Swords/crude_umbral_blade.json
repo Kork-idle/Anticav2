@@ -1,0 +1,20 @@
+{
+  "id": "crude_umbral_blade",
+  "name": "Crude Umbral Blade",
+  "category": "sword",
+  "sprite": "assets/swords/Crude_Umbral_Blade.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/0b/Crude_Umbral_Blade.gif",
+  "levelReq": "75",
+  "vocation": "Knights",
+  "hands": "Uma",
+  "attack": "48",
+  "elementalDamage": "Nenhum",
+  "defense": "26",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "63.00",
+  "droppedBy": "Durante Invasões:\nGaz'Haragoth."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "piece_of_corrupted_moonstone",
+  "name": "Piece of Corrupted Moonstone",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Piece_of_Corrupted_Moonstone.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/aa/Piece_of_Corrupted_Moonstone.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "7.70",
+  "droppedBy": "Ashen Beast."
+}

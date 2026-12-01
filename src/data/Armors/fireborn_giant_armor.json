@@ -1,0 +1,17 @@
+{
+  "id": "fireborn_giant_armor",
+  "name": "Fireborn Giant Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Fireborn_Giant_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3e/Fireborn_Giant_Armor.gif",
+  "levelReq": "100",
+  "vocation": "Knights",
+  "armor": "15",
+  "bonus": "Sword Fighting +2",
+  "protection": "Fire +5%, Ice -5%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "120.00",
+  "droppedBy": "Ancient Spawn of Morgathla, Lord of the Elements.\nDurante Invasões:\nMorgaroth."
+}

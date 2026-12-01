@@ -1,0 +1,17 @@
+{
+  "id": "steel_helmet",
+  "name": "Steel Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Steel_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cd/Steel_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "6",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "46.00",
+  "droppedBy": "Assassin, Black Knight, Crystal Spider, Dragon, Dwarf Guard, Foreman Kneebiter, Gargoyle, Giant Spider, Hide, High Templar Cobrass, Lizard Templar, Sandstone Scorpion, Tarantula, The Old Widow, Werelioness, Zombie.\nDurante Invasões:\nMamma Longlegs."
+}

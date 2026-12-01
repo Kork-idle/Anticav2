@@ -1,0 +1,17 @@
+{
+  "id": "ghost_chestplate",
+  "name": "Ghost Chestplate",
+  "category": "armor",
+  "sprite": "assets/armors/Ghost_Chestplate.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/08/Ghost_Chestplate.gif",
+  "levelReq": "230",
+  "vocation": "Paladins",
+  "armor": "17",
+  "bonus": "Distance Fighting +2",
+  "protection": "Physical +3%",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "3",
+  "weight": "123.00",
+  "droppedBy": "The Fear Feaster, The Pale Worm."
+}

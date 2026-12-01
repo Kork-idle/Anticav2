@@ -1,0 +1,11 @@
+{
+  "id": "supreme_health_potion",
+  "name": "Supreme Health Potion",
+  "category": "potion",
+  "sprite": "assets/potions/Supreme_Health_Potion.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/55/Supreme_Health_Potion.gif",
+  "attributes": "Regenera HP quando usado.",
+  "stackable": "",
+  "weight": "3.50",
+  "droppedBy": "Adventurer Group, Alptramun, Arbaziloth, Bone Overlord, Chagorz, Count Vlarkorth, Court Warlock, Drume, Duke Krule, Eldritch Dragon Lord, Ghulosh, Gorzindel, Goshnar's Malice, Izcandar the Banished, Malofur Mangrinder, Maxxenius, Mazzinor, Megasylvan Yselda, Murcion, Phosphorus, Plagueroot, Scarlett Etzel, The Brainstealer, The Dread Maiden, The Last Lore Keeper, The Nightmare Beast, The Pale Worm.\nDurante Eventos:\nThe Percht Queen."
+}

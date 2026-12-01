@@ -1,0 +1,17 @@
+{
+  "id": "energy_ring",
+  "name": "Energy Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Energy_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/80/Energy_Ring.gif",
+  "levelReq": "0",
+  "vocation": "Monks, Knights and Paladins",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "10",
+  "attributes": "Provém Mana Shield.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "0.80",
+  "droppedBy": "Albino Dragon, Animated Feather, Arachnophobica, Askarak Demon, Askarak Lord, Bruise Payne, Choking Fear, Demodras, Dipthrah, Dragon Lord, Energy Elemental, Enlightened of the Cult, Frost Dragon, Golgordan, Hand of Cursed Fate, High Voltage Elemental, Infernalist, Knowledge Elemental, Latrivan, Magma Crawler, Massive Water Elemental, Mazoran, Metal Gargoyle, Mutated Bat, Serpent Spawn, Shaburak Demon, Shaburak Lord, Tarbaz, The Old Widow, Twisted Shaper, Warlock, Water Elemental, Vexclaw.\nDurante Invasões:\nGhazbaran, Mamma Longlegs, Morgaroth, The Handmaiden, Zarabustor.\nDurante Eventos:\nIce Dragon, Kalyassa."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "alptramun_s_toothbrush",
+  "name": "Alptramun's Toothbrush",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Alptramun's_Toothbrush.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a6/Alptramun%27s_Toothbrush.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.70",
+  "droppedBy": "Alptramun."
+}

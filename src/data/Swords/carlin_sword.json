@@ -1,0 +1,20 @@
+{
+  "id": "carlin_sword",
+  "name": "Carlin Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Carlin_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6a/Carlin_Sword.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "15",
+  "elementalDamage": "Nenhum",
+  "defense": "13",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "40.00",
+  "droppedBy": "Cobra Assassin, Stone Golem.\nDurante Invasões:\nGrorlam."
+}

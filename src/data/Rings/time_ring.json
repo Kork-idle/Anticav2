@@ -1,0 +1,17 @@
+{
+  "id": "time_ring",
+  "name": "Time Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Time_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/0d/Time_Ring.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "10",
+  "attributes": "Nenhum.",
+  "bonus": "Speed +30",
+  "protection": "Nenhuma.",
+  "weight": "0.90",
+  "droppedBy": "Adept of the Cult, Armadile, Crystal Spider, Darkfang, Giant Spider, Hemming, Hide, Madareth, Renegade Quara Pincher, Rhindeer, Sir Leonard, Sir Leopold, Spitter, Tarantula, Thalas, The Bloodweb, The Old Widow, Werebear, Werewolf, Wrathful Archivist, Zamulosh.\nDurante Invasões:\nChizzoron the Distorter, Mamma Longlegs."
+}

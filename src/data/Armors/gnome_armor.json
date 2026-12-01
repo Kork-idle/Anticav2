@@ -1,0 +1,17 @@
+{
+  "id": "gnome_armor",
+  "name": "Gnome Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Gnome_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a8/Gnome_Armor.gif",
+  "levelReq": "200",
+  "vocation": "Paladins",
+  "armor": "17",
+  "bonus": "Distance Fighting +3",
+  "protection": "Physical +4%, Energy +8%, Ice -2%",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "3",
+  "weight": "120.00",
+  "droppedBy": "The Baron from Below."
+}

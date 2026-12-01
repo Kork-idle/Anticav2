@@ -1,0 +1,17 @@
+{
+  "id": "hellstalker_visor",
+  "name": "Hellstalker Visor",
+  "category": "helmet",
+  "sprite": "assets/helmets/Hellstalker_Visor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/60/Hellstalker_Visor.gif",
+  "levelReq": "300",
+  "vocation": "Paladins",
+  "armor": "10",
+  "bonus": "Distance Fighting +2",
+  "protection": "Physical +3%, Death +6%",
+  "augments": "Strong Ethereal Spear -> +3% mana leech",
+  "slots": "2",
+  "tier": "4",
+  "weight": "36.00",
+  "droppedBy": "Arbaziloth."
+}

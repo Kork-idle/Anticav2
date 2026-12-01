@@ -1,0 +1,11 @@
+{
+  "id": "scraps_of_a_radiant_attire",
+  "name": "Scraps of a Radiant Attire",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Scraps_of_a_Radiant_Attire.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/28/Scraps_of_a_Radiant_Attire.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.30",
+  "droppedBy": "Maior Domus, Mimar Haffar, Phosphorus (Todos, a partir da dificuldade 5)."
+}

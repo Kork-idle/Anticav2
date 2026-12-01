@@ -1,0 +1,11 @@
+{
+  "id": "minor_crystalline_token",
+  "name": "Minor Crystalline Token",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Minor_Crystalline_Token.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/99/Minor_Crystalline_Token.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

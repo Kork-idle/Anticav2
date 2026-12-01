@@ -1,0 +1,17 @@
+{
+  "id": "mirror_mask",
+  "name": "Mirror Mask",
+  "category": "helmet",
+  "sprite": "assets/helmets/Mirror_Mask.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/50/Mirror_Mask.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "16.00",
+  "droppedBy": "Ninguém."
+}

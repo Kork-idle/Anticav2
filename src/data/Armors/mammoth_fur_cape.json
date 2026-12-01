@@ -1,0 +1,17 @@
+{
+  "id": "mammoth_fur_cape",
+  "name": "Mammoth Fur Cape",
+  "category": "armor",
+  "sprite": "assets/armors/Mammoth_Fur_Cape.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4b/Mammoth_Fur_Cape.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "10",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "2",
+  "weight": "20.00",
+  "droppedBy": "Barbaria, Barbarian Brutetamer, Ravenous Hunger, The Bloodtusk."
+}

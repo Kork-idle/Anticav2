@@ -1,0 +1,15 @@
+{
+  "id": "adamant_shield",
+  "name": "Adamant Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Adamant_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e2/Adamant_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "91.00",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "golden_warlord_sword",
+  "name": "Golden Warlord Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Golden_Warlord_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/5d/Golden_Warlord_Sword.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "0",
+  "elementalDamage": "Nenhum",
+  "defense": "0",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "0",
+  "weight": "64.00",
+  "droppedBy": "Ninguém."
+}

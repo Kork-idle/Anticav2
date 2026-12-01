@@ -1,0 +1,11 @@
+{
+  "id": "surprise_jar",
+  "name": "Surprise Jar",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Surprise_Jar.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/56/Surprise_Jar.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "10.00",
+  "droppedBy": "Ninguém"
+}

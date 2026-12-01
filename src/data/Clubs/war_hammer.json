@@ -1,0 +1,20 @@
+{
+  "id": "war_hammer",
+  "name": "War Hammer",
+  "category": "club",
+  "sprite": "assets/clubs/War_Hammer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/25/War_Hammer.gif",
+  "levelReq": "50",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "45",
+  "elementalDamage": "Nenhum",
+  "defense": "10",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "1",
+  "weight": "85.00",
+  "droppedBy": "Crawler, Enslaved Dwarf, Feral Werecrocodile, Furious Troll, Headpecker, Hero, Hulking Carnisylvan, Hulking Prehemoth, Hideous Fungus, Iks Aucar, Juvenile Bashmu, Ogre Ruffian, Ogre Savage, Plaguesmith, Renegade Knight, Rustheap Golem, Stampor, Thornback Tortoise, Toad, Vicious Squire, Vile Grandmaster, Werelion, Worker Golem.\nDurante Eventos:\nHacker (Criatura)."
+}

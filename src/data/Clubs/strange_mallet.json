@@ -1,0 +1,20 @@
+{
+  "id": "strange_mallet",
+  "name": "Strange Mallet",
+  "category": "club",
+  "sprite": "assets/clubs/Strange_Mallet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/db/Strange_Mallet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "18",
+  "elementalDamage": "Nenhum",
+  "defense": "9",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "0",
+  "weight": "45.00",
+  "droppedBy": "Ninguém."
+}

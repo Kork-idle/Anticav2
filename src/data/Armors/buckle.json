@@ -1,0 +1,17 @@
+{
+  "id": "buckle",
+  "name": "Buckle",
+  "category": "armor",
+  "sprite": "assets/armors/Buckle.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8a/Buckle.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "12",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "75.00",
+  "droppedBy": "Lost Basher, Lost Exile, Lost Husher, Lost Thrower, Spiky Carnivor."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "diamond_necklace",
+  "name": "Diamond Necklace",
+  "category": "amulet",
+  "sprite": "assets/amulets/Diamond_Necklace.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/28/Diamond_Necklace.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "5.00",
+  "droppedBy": "Ninguém."
+}

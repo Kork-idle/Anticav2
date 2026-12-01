@@ -1,0 +1,16 @@
+{
+  "id": "stone_shower_rune",
+  "name": "Stone Shower Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Stone_Shower_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ea/Stone_Shower_Rune.gif",
+  "spellWords": "adori mas tera",
+  "vocation": "Druids",
+  "premiumOnly": "",
+  "levelToMake": "28",
+  "levelToUse": "28",
+  "magicLevelToUse": "4",
+  "manaToMake": "430",
+  "soulPoints": "3",
+  "effect": "Dano terra em uma área de até 37 Sqms."
+}

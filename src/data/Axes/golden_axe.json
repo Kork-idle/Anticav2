@@ -1,0 +1,20 @@
+{
+  "id": "golden_axe",
+  "name": "Golden Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Golden_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1a/Golden_Axe.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Duas",
+  "attack": "10",
+  "elementalDamage": "Nenhum",
+  "defense": "5",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "19.89",
+  "droppedBy": "Ninguém."
+}

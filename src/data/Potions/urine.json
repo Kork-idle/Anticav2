@@ -1,0 +1,11 @@
+{
+  "id": "urine",
+  "name": "Urine",
+  "category": "potion",
+  "sprite": "assets/potions/Urine.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/60/Bottle_with_Rat_Urine.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.80",
+  "droppedBy": "Ninguém."
+}

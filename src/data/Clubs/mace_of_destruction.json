@@ -1,0 +1,20 @@
+{
+  "id": "mace_of_destruction",
+  "name": "Mace of Destruction",
+  "category": "club",
+  "sprite": "assets/clubs/Mace_of_Destruction.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bd/Mace_of_Destruction.gif",
+  "levelReq": "200",
+  "vocation": "Knights",
+  "hands": "Uma",
+  "attack": "50",
+  "elementalDamage": "Nenhum",
+  "defense": "32",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "50.00",
+  "droppedBy": "Ninguém."
+}

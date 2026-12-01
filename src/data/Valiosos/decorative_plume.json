@@ -1,0 +1,11 @@
+{
+  "id": "decorative_plume",
+  "name": "Decorative Plume",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Decorative_Plume.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a3/Decorative_Plume.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "7.30",
+  "droppedBy": "Retros Treasure."
+}

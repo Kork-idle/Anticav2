@@ -1,0 +1,11 @@
+{
+  "id": "brooch_of_embracement",
+  "name": "Brooch of Embracement",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Brooch_of_Embracement.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/51/Brooch_of_Embracement.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.80",
+  "droppedBy": "Cloak Of Terror, The Abomination."
+}

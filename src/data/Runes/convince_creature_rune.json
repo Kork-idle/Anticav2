@@ -1,0 +1,16 @@
+{
+  "id": "convince_creature_rune",
+  "name": "Convince Creature Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Convince_Creature_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/91/Convince_Creature_Rune.gif",
+  "spellWords": "adeta sio",
+  "vocation": "Druids",
+  "premiumOnly": "",
+  "levelToMake": "16",
+  "levelToUse": "16",
+  "magicLevelToUse": "5",
+  "manaToMake": "200 (Irá gastar mais mana para convencer a criatura)",
+  "soulPoints": "3",
+  "effect": "Convence uma criatura a ajudá-lo."
+}

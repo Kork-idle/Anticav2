@@ -1,0 +1,15 @@
+{
+  "id": "tusk_shield",
+  "name": "Tusk Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Tusk_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e0/Tusk_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "36",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "69.00",
+  "droppedBy": "Clomp, Elephant, Mammoth, Stone Rhino, Terrified Elephant, The Bloodtusk."
+}

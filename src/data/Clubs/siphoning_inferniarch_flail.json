@@ -1,0 +1,20 @@
+{
+  "id": "siphoning_inferniarch_flail",
+  "name": "Siphoning Inferniarch Flail",
+  "category": "club",
+  "sprite": "assets/clubs/Siphoning_Inferniarch_Flail.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/48/Siphoning_Inferniarch_Flail.gif",
+  "levelReq": "300",
+  "vocation": "Knights",
+  "hands": "Uma",
+  "attack": "8",
+  "elementalDamage": "44 Death",
+  "defense": "31",
+  "defenseMod": "+3",
+  "bonus": "Club Fighting +3",
+  "modifiers": "Nenhum",
+  "slots": "1",
+  "tier": "4",
+  "weight": "65.00",
+  "droppedBy": "Ninguém."
+}

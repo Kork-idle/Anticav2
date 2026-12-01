@@ -1,0 +1,17 @@
+{
+  "id": "enchanted_pendulet",
+  "name": "Enchanted Pendulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Enchanted_Pendulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1c/Enchanted_Pendulet.gif",
+  "levelReq": "180",
+  "vocation": "Paladins",
+  "armor": "2",
+  "charges": "-",
+  "durationMin": "120",
+  "attributes": "Nenhum.",
+  "bonus": "Distance Fighting +3",
+  "protection": "Energy +18%, Physical +5%",
+  "weight": "6.50",
+  "droppedBy": "Faceless Bane."
+}

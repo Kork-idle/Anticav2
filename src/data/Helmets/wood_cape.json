@@ -1,0 +1,17 @@
+{
+  "id": "wood_cape",
+  "name": "Wood Cape",
+  "category": "helmet",
+  "sprite": "assets/helmets/Wood_Cape.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/68/Wood_Cape.gif",
+  "levelReq": "0",
+  "vocation": "Paladins",
+  "armor": "3",
+  "bonus": "Distance Fighting +1",
+  "protection": "Earth +4%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "11.00",
+  "droppedBy": "Adult Goanna, Arctic Faun, Crazed Summer Rearguard, Dark Faun, Faun, Monk's Apparition, Pirat Bombardier, Ravenous Hunger, Raxias, Rotten Golem, Rotten Man-Maggot, Soul-Broken Harbinger, Turbulent Elemental, Usurper Archer, Varnished Diremaw, Venerable Girtablilu."
+}

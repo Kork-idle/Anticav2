@@ -1,0 +1,20 @@
+{
+  "id": "twiceslicer",
+  "name": "Twiceslicer",
+  "category": "sword",
+  "sprite": "assets/swords/Twiceslicer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/83/Twiceslicer.gif",
+  "levelReq": "58",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "47",
+  "elementalDamage": "Nenhum",
+  "defense": "30",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "2",
+  "weight": "180.00",
+  "droppedBy": "Darklight Source, Draken Elite, Mean Lost Soul, Paiz the Pauperizer, The Count Of The Core."
+}

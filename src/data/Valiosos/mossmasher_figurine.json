@@ -1,0 +1,11 @@
+{
+  "id": "mossmasher_figurine",
+  "name": "Mossmasher Figurine",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Mossmasher_Figurine.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bc/Mossmasher_Figurine.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "6.50",
+  "droppedBy": "Ninguém."
+}

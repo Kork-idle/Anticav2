@@ -1,0 +1,17 @@
+{
+  "id": "merudri_brooch",
+  "name": "Merudri Brooch",
+  "category": "amulet",
+  "sprite": "assets/amulets/Merudri_Brooch.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d3/Merudri_Brooch.gif",
+  "levelReq": "220",
+  "vocation": "Monks",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "4.50",
+  "droppedBy": "Ninguém."
+}

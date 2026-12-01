@@ -1,0 +1,16 @@
+{
+  "id": "fire_field_rune",
+  "name": "Fire Field Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Fire_Field_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/23/Fire_Field_Rune.gif",
+  "spellWords": "adevo grav flam",
+  "vocation": "Druids, Sorcerers.",
+  "premiumOnly": "",
+  "levelToMake": "15",
+  "levelToUse": "15",
+  "magicLevelToUse": "1",
+  "manaToMake": "240",
+  "soulPoints": "1",
+  "effect": "Cria um Fire Field."
+}

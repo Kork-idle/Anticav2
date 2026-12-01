@@ -1,0 +1,20 @@
+{
+  "id": "moohtant_cudgel",
+  "name": "Moohtant Cudgel",
+  "category": "club",
+  "sprite": "assets/clubs/Moohtant_Cudgel.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e4/Moohtant_Cudgel.gif",
+  "levelReq": "60",
+  "vocation": "Todas",
+  "hands": "Duas",
+  "attack": "47",
+  "elementalDamage": "Nenhum",
+  "defense": "21",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "85.00",
+  "droppedBy": "Bullwark, Moohtant, Moohtant Wallbreaker."
+}

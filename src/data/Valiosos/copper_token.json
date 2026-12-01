@@ -1,0 +1,11 @@
+{
+  "id": "copper_token",
+  "name": "Copper Token",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Copper_Token.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7e/Copper_Token.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.20",
+  "droppedBy": "Ninguém."
+}

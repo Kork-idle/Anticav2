@@ -1,0 +1,17 @@
+{
+  "id": "prismatic_armor",
+  "name": "Prismatic Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Prismatic_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/42/Prismatic_Armor.gif",
+  "levelReq": "120",
+  "vocation": "Knights and Paladins",
+  "armor": "15",
+  "bonus": "Speed +15",
+  "protection": "Physical +5%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "2",
+  "weight": "79.00",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "leather_boots",
+  "name": "Leather Boots",
+  "category": "boot",
+  "sprite": "assets/boots/Leather_Boots.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/94/Leather_Boots.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "1",
+  "weight": "9.00",
+  "droppedBy": "Big Boss Trolliver, Dwarf Guard, Elf, Island Troll, Swamp Troll, Troll, Troll Champion, Troll Marauder, Witch, Young Troll."
+}

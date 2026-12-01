@@ -1,0 +1,18 @@
+{
+  "id": "wand_of_draconia",
+  "name": "Wand of Draconia",
+  "category": "wand",
+  "sprite": "assets/wands/Wand_of_Draconia.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d9/Wand_of_Draconia.gif",
+  "levelReq": "22",
+  "vocation": "Sorcerer",
+  "damageType": "Fire",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "30",
+  "slots": "2",
+  "tier": "1",
+  "weight": "27.00",
+  "droppedBy": "Blistering Fire Elemental, Crazed Summer Vanguard, Elder Wyrm, Feral Sphinx, Gazer Spectre, Insane Siren, Magma Crawler, Manticore, Ogre Rowdy, Seacrest Serpent, Wyrm."
+}

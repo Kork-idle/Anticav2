@@ -1,0 +1,17 @@
+{
+  "id": "falcon_coif",
+  "name": "Falcon Coif",
+  "category": "helmet",
+  "sprite": "assets/helmets/Falcon_Coif.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b9/Falcon_Coif.gif",
+  "levelReq": "300",
+  "vocation": "Knights and Paladins",
+  "armor": "10",
+  "bonus": "Distance Fighting +2, Shielding +2",
+  "protection": "Physical +3%, Fire +10%",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "4",
+  "weight": "28.00",
+  "droppedBy": "Grand Commander Soeren, Grand Master Oberon."
+}

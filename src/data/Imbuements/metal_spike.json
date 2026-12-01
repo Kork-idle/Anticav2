@@ -1,0 +1,11 @@
+{
+  "id": "metal_spike",
+  "name": "Metal Spike",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Metal_Spike.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cf/Metal_Spike.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.50",
+  "droppedBy": "Destroyer, Bretzecutioner."
+}

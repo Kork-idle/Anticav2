@@ -1,0 +1,17 @@
+{
+  "id": "alicorn_headguard",
+  "name": "Alicorn Headguard",
+  "category": "helmet",
+  "sprite": "assets/helmets/Alicorn_Headguard.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/95/Alicorn_Headguard.gif",
+  "levelReq": "400",
+  "vocation": "Paladins",
+  "armor": "11",
+  "bonus": "Distance Fighting +3",
+  "protection": "Physical +5%, Fire +5%, Earth +5%, Energy +5%, Ice +5%, Holy +5%, Death +5%",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "4",
+  "weight": "39.00",
+  "droppedBy": "Magma Bubble."
+}

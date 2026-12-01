@@ -1,0 +1,20 @@
+{
+  "id": "lich_staff",
+  "name": "Lich Staff",
+  "category": "club",
+  "sprite": "assets/clubs/Lich_Staff.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/5c/Lich_Staff.gif",
+  "levelReq": "40",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "40",
+  "elementalDamage": "Nenhum",
+  "defense": "30",
+  "defenseMod": "+2",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "4",
+  "weight": "41.00",
+  "droppedBy": "Ninguém."
+}

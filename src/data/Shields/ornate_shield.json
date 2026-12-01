@@ -1,0 +1,15 @@
+{
+  "id": "ornate_shield",
+  "name": "Ornate Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Ornate_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/41/Ornate_Shield.gif",
+  "levelReq": "130",
+  "vocation": "Knights",
+  "slots": "1",
+  "defense": "47",
+  "skillBonus": "Nenhum.",
+  "protection": "Physical +5%",
+  "weight": "71.00",
+  "droppedBy": "Jaul,Tanjis."
+}

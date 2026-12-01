@@ -1,0 +1,15 @@
+{
+  "id": "shield_of_care",
+  "name": "Shield of Care",
+  "category": "shield",
+  "sprite": "assets/shields/Shield_of_Care.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4a/Shield_of_Care.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "11",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "17.00",
+  "droppedBy": "Monstor."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "brass_armor",
+  "name": "Brass Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Brass_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/5f/Brass_Armor.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "8",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "80.00",
+  "droppedBy": "Bandit, Crypt Defiler, Gladiator, Grave Robber, Hunter, Minotaur Archer, Minotaur Guard, Nomad, Nomad (Blue), Orc Warlord, Quara Constrictor, Quara Constrictor Scout, Renegade Quara Constrictor, The Horned Fox, Undead Gladiator, Wild Warrior.\nDurante Invasões:\nGeneral Murius."
+}

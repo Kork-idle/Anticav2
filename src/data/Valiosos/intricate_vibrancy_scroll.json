@@ -1,0 +1,11 @@
+{
+  "id": "intricate_vibrancy_scroll",
+  "name": "Intricate Vibrancy Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Intricate_Vibrancy_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/9a/Intricate_Vibrancy_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Intricate de Vibrancy (Remoção de Paralisia).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "the_stomper",
+  "name": "The Stomper",
+  "category": "club",
+  "sprite": "assets/clubs/The_Stomper.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a0/The_Stomper.gif",
+  "levelReq": "100",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "51",
+  "elementalDamage": "Nenhum",
+  "defense": "20",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "3",
+  "weight": "115.00",
+  "droppedBy": "Annihilon.\nDurante Invasões:\nMorgaroth."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "lesser_fragment",
+  "name": "Lesser Fragment",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Lesser_Fragment.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/39/Lesser_Fragment.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.05",
+  "droppedBy": "Criaturas Demoníacas e Bosses."
+}

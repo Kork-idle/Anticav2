@@ -1,0 +1,20 @@
+{
+  "id": "wyvern_fang",
+  "name": "Wyvern Fang",
+  "category": "sword",
+  "sprite": "assets/swords/Wyvern_Fang.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/71/Wyvern_Fang.gif",
+  "levelReq": "25",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "32",
+  "elementalDamage": "Nenhum",
+  "defense": "19",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "20.00",
+  "droppedBy": "Ripper Spectre, Wyvern."
+}

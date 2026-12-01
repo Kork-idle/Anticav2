@@ -1,0 +1,11 @@
+{
+  "id": "spectral_scrap_of_cloth",
+  "name": "Spectral Scrap of Cloth",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Spectral_Scrap_of_Cloth.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/da/Spectral_Scrap_of_Cloth.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "3.50",
+  "droppedBy": "The Pale Worm."
+}

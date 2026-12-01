@@ -1,0 +1,11 @@
+{
+  "id": "intricate_demon_presence_scroll",
+  "name": "Intricate Demon Presence Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Intricate_Demon_Presence_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2e/Intricate_Demon_Presence_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Intricate de Demon Presence (Proteção de Sagrado).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "mystic_blade",
+  "name": "Mystic Blade",
+  "category": "sword",
+  "sprite": "assets/swords/Mystic_Blade.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/ff/Mystic_Blade.gif",
+  "levelReq": "60",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "44",
+  "elementalDamage": "Nenhum",
+  "defense": "25",
+  "defenseMod": "+2",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "35.00",
+  "droppedBy": "Ninguém."
+}

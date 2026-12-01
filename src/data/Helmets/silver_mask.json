@@ -1,0 +1,17 @@
+{
+  "id": "silver_mask",
+  "name": "Silver Mask",
+  "category": "helmet",
+  "sprite": "assets/helmets/Silver_Mask.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7a/Silver_Mask.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "32.00",
+  "droppedBy": "Ninguém"
+}

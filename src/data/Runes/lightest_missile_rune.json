@@ -1,0 +1,16 @@
+{
+  "id": "lightest_missile_rune",
+  "name": "Lightest Missile Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Lightest_Missile_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/67/Lightest_Missile_Rune.gif",
+  "spellWords": "adori infir vis",
+  "vocation": "Druids, Sorcerers.",
+  "premiumOnly": "",
+  "levelToMake": "1",
+  "levelToUse": "1",
+  "magicLevelToUse": "0",
+  "manaToMake": "0",
+  "soulPoints": "0",
+  "effect": "Dano de energia em um alvo."
+}

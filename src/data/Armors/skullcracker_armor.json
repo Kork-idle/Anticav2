@@ -1,0 +1,17 @@
+{
+  "id": "skullcracker_armor",
+  "name": "Skullcracker Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Skullcracker_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1b/Skullcracker_Armor.gif",
+  "levelReq": "85",
+  "vocation": "Knights",
+  "armor": "14",
+  "bonus": "Nenhum",
+  "protection": "Death +5%, Holy -5%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "110.00",
+  "droppedBy": "Annihilon, Bony Sea Devil, Frost Flower Asura, Grim Reaper, Midnight Asura, Sopping Corpus, The Moonlight Aster, The Scourge of Oblivion, The Source Of Corruption, True Frost Flower Asura, True Midnight Asura, Undead Dragon.\nDurante Eventos:\nHaunted Dragon."
+}

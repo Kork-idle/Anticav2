@@ -1,0 +1,18 @@
+{
+  "id": "amber_wand",
+  "name": "Amber Wand",
+  "category": "wand",
+  "sprite": "assets/wands/Amber_Wand.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/18/Amber_Wand.gif",
+  "levelReq": "330",
+  "vocation": "Sorcerers",
+  "damageType": "Energy",
+  "bonus": "Magic Level +2, Energy Magic Level +2",
+  "protection": "Ice +6%",
+  "modifiers": "Nenhum",
+  "averageDamage": "",
+  "slots": "2",
+  "tier": "4",
+  "weight": "20.00",
+  "droppedBy": "The Rootkraken."
+}

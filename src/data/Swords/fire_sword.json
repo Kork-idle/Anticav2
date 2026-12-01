@@ -1,0 +1,20 @@
+{
+  "id": "fire_sword",
+  "name": "Fire Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Fire_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4c/Fire_Sword.gif",
+  "levelReq": "30",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "24",
+  "elementalDamage": "11 Fire",
+  "defense": "20",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "23.00",
+  "droppedBy": "Albino Dragon, Amenef The Burning, Arbaziloth, Demodras, Dragon Lord, Guardian Of Tales, Hellfire Fighter, Hellhound, Hero, Honey Elemental, Kerberos, Lava Golem, Magma Crawler, Massive Fire Elemental, Pirat Mate, Renegade Knight, Retching Horror, The Count Of The Core, The Baron from Below, The Duke Of The Depths, Thornfire Wolf, Vile Grandmaster, Vulcongra, Ushuriel, Wandering Pillar, Weeper.\nDurante Invasões:\nFuryosa, Mawhawk.\nDurante Eventos:\nKalyassa."
+}

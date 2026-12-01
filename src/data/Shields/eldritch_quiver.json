@@ -1,0 +1,15 @@
+{
+  "id": "eldritch_quiver",
+  "name": "Eldritch Quiver",
+  "category": "shield",
+  "sprite": "assets/shields/Eldritch_Quiver.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/94/Eldritch_Quiver.gif",
+  "levelReq": "250",
+  "vocation": "Paladins",
+  "slots": "0",
+  "defense": "",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "22.00",
+  "droppedBy": "The Brainstealer."
+}

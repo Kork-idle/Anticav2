@@ -1,0 +1,11 @@
+{
+  "id": "polar_bear_paw",
+  "name": "Polar Bear Paw",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Polar_Bear_Paw.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3e/Polar_Bear_Paw.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.50",
+  "droppedBy": "Polar Bear."
+}

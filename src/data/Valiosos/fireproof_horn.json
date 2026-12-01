@@ -1,0 +1,11 @@
+{
+  "id": "fireproof_horn",
+  "name": "Fireproof Horn",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Fireproof_Horn.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/0d/Fireproof_Horn.gif",
+  "attributes": "Pode-se dar \"Use\".",
+  "stackable": "",
+  "weight": "2.00",
+  "droppedBy": "Chakoya Toolshaper, Chakoya Tribewarden, Chakoya Windcaller"
+}

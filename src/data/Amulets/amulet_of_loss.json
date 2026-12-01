@@ -1,0 +1,17 @@
+{
+  "id": "amulet_of_loss",
+  "name": "Amulet of Loss",
+  "category": "amulet",
+  "sprite": "assets/amulets/Amulet_of_Loss.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/13/Amulet_of_Loss.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "100% contra a perda de itens",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "4.20",
+  "droppedBy": "Blightwalker, Sulphider, Zugurosh, Zorvorax.\nDurante Eventos:\nZorvorax."
+}

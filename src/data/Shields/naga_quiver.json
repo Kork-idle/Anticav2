@@ -1,0 +1,15 @@
+{
+  "id": "naga_quiver",
+  "name": "Naga Quiver",
+  "category": "shield",
+  "sprite": "assets/shields/Naga_Quiver.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/78/Naga_Quiver.gif",
+  "levelReq": "250",
+  "vocation": "Paladins",
+  "slots": "0",
+  "defense": "",
+  "skillBonus": "Nenhum.",
+  "protection": "Ice +2%",
+  "weight": "19.00",
+  "droppedBy": "Timira the Many-Headed."
+}

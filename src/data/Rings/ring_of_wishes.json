@@ -1,0 +1,17 @@
+{
+  "id": "ring_of_wishes",
+  "name": "Ring of Wishes",
+  "category": "ring",
+  "sprite": "assets/rings/Ring_of_Wishes.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f0/Ring_of_Wishes.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "0.50",
+  "droppedBy": "Ninguém."
+}

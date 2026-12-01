@@ -1,0 +1,17 @@
+{
+  "id": "zaoan_robe",
+  "name": "Zaoan Robe",
+  "category": "armor",
+  "sprite": "assets/armors/Zaoan_Robe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/ce/Zaoan_Robe.gif",
+  "levelReq": "60",
+  "vocation": "Sorcerers and Druids",
+  "armor": "11",
+  "bonus": "Nenhum",
+  "protection": "Fire +10%, Ice -10%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "24.50",
+  "droppedBy": "Lizard Dragon Priest, Draken Spellweaver.\nDurante Invasões:\nFlamecaller Zazrak."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "icicle_the_percht_queen",
+  "name": "Icicle (The Percht Queen)",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Icicle_(The_Percht_Queen).gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a7/Icicle_%28The_Percht_Queen%29.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "19.00",
+  "droppedBy": "Durante Eventos:\nThe Percht Queen."
+}

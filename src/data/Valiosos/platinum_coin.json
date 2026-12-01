@@ -1,0 +1,11 @@
+{
+  "id": "platinum_coin",
+  "name": "Platinum Coin",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Platinum_Coin.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f8/Platinum_Coin.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.10",
+  "droppedBy": "Várias Criaturas."
+}

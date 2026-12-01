@@ -1,0 +1,16 @@
+{
+  "id": "soulfire_rune",
+  "name": "Soulfire Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Soulfire_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/65/Soulfire_Rune.gif",
+  "spellWords": "adevo res flam",
+  "vocation": "Druids, Sorcerers.",
+  "premiumOnly": "",
+  "levelToMake": "27",
+  "levelToUse": "27",
+  "magicLevelToUse": "7",
+  "manaToMake": "420",
+  "soulPoints": "3",
+  "effect": "Adiciona efeito Burning ao alvo."
+}

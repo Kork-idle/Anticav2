@@ -1,0 +1,11 @@
+{
+  "id": "charm_upgrade",
+  "name": "Charm Upgrade",
+  "category": "potion",
+  "sprite": "assets/potions/Charm_Upgrade.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/96/Charm_Upgrade.gif",
+  "attributes": "Aumenta as chances de acionar um charm ofensivo em 5% (exceto Cripple) por uma hora.",
+  "stackable": "",
+  "weight": "2.10",
+  "droppedBy": "Ninguém"
+}

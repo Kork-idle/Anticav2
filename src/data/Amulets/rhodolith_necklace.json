@@ -1,0 +1,17 @@
+{
+  "id": "rhodolith_necklace",
+  "name": "Rhodolith Necklace",
+  "category": "amulet",
+  "sprite": "assets/amulets/Rhodolith_Necklace.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a7/Rhodolith_Necklace.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "5.50",
+  "droppedBy": "Ninguém."
+}

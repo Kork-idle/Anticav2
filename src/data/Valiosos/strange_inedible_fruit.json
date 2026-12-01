@@ -1,0 +1,11 @@
+{
+  "id": "strange_inedible_fruit",
+  "name": "Strange Inedible Fruit",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Strange_Inedible_Fruit.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a5/Strange_Inedible_Fruit.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.25",
+  "droppedBy": "The Rootkraken."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "intricate_featherweight_scroll",
+  "name": "Intricate Featherweight Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Intricate_Featherweight_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/54/Intricate_Featherweight_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Intricate de Featherweight (Aumento de Capacidade).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

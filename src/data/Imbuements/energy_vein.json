@@ -1,0 +1,11 @@
+{
+  "id": "energy_vein",
+  "name": "Energy Vein",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Energy_Vein.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/dc/Energy_Vein.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.00",
+  "droppedBy": "Dreadful Disruptor, Realityquake, Reality Reaver, The Last Lore Keeper, Tunnel Tyrant, World Devourer."
+}

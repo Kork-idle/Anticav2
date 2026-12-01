@@ -1,0 +1,20 @@
+{
+  "id": "jade_hammer",
+  "name": "Jade Hammer",
+  "category": "club",
+  "sprite": "assets/clubs/Jade_Hammer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/07/Jade_Hammer.gif",
+  "levelReq": "70",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "46",
+  "elementalDamage": "Nenhum",
+  "defense": "20",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "32.00",
+  "droppedBy": "Brachiodemon, Eyeless Devourer, Ferumbras Mortal Shell, Katex Blood Tongue, Oozing Corpus, Plagirath, Roaming Dread, The Time Guardian, War Golem, Yirkas Blue Scales.\nDurante Invasões:\nFerumbras, Sight of Surrender."
+}

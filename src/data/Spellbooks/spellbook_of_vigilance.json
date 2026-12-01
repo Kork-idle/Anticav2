@@ -1,0 +1,15 @@
+{
+  "id": "spellbook_of_vigilance",
+  "name": "Spellbook of Vigilance",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Spellbook_of_Vigilance.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2c/Spellbook_of_Vigilance.gif",
+  "levelReq": "130",
+  "vocation": "Sorcerers and Druids",
+  "defense": "32",
+  "bonus": "Magic Level +3",
+  "protection": "Earth +3%, Fire -3%",
+  "slots": "0",
+  "weight": "27.00",
+  "droppedBy": "Ninguém."
+}

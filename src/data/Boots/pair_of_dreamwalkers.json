@@ -1,0 +1,17 @@
+{
+  "id": "pair_of_dreamwalkers",
+  "name": "Pair of Dreamwalkers",
+  "category": "boot",
+  "sprite": "assets/boots/Pair_of_Dreamwalkers.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/53/Pair_of_Dreamwalkers.gif",
+  "levelReq": "180",
+  "vocation": "Sorcerers and Druids",
+  "armor": "2",
+  "bonus": "Magic Level +1",
+  "protection": "Earth +8%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "3",
+  "weight": "8.00",
+  "droppedBy": "Alptramun."
+}

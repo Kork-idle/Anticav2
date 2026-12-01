@@ -1,0 +1,17 @@
+{
+  "id": "gnomish_cuirass",
+  "name": "Gnomish Cuirass",
+  "category": "armor",
+  "sprite": "assets/armors/Gnomish_Cuirass.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/05/Gnomish_Cuirass.gif",
+  "levelReq": "150",
+  "vocation": "Monks",
+  "armor": "8",
+  "bonus": "Fist Fighting +3",
+  "protection": "Physical +2%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "2",
+  "weight": "100.00",
+  "droppedBy": "Ninguém."
+}

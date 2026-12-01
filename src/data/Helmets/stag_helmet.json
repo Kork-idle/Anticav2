@@ -1,0 +1,17 @@
+{
+  "id": "stag_helmet",
+  "name": "Stag Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Stag_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/69/Stag_Helmet.gif",
+  "levelReq": "350",
+  "vocation": "Sorcerers",
+  "armor": "8",
+  "bonus": "Magic Level +2, Fire Magic Level +2",
+  "protection": "Physical 2%, Energy +8%",
+  "augments": "Great Fire Wave -> +6.5% critical extra damage",
+  "slots": "2",
+  "tier": "4",
+  "weight": "14.00",
+  "droppedBy": "Court Warlock."
+}

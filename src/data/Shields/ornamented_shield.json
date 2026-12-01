@@ -1,0 +1,15 @@
+{
+  "id": "ornamented_shield",
+  "name": "Ornamented Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Ornamented_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fb/Ornamented_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "29",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "67.00",
+  "droppedBy": "Ninguém"
+}

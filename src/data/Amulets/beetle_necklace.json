@@ -1,0 +1,17 @@
+{
+  "id": "beetle_necklace",
+  "name": "Beetle Necklace",
+  "category": "amulet",
+  "sprite": "assets/amulets/Beetle_Necklace.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d2/Beetle_Necklace.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Speed +2",
+  "protection": "Nenhuma.",
+  "weight": "8.20",
+  "droppedBy": "Lancer Beetle, Orclops Doomhauler."
+}

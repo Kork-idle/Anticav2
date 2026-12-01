@@ -1,0 +1,17 @@
+{
+  "id": "mutated_skin_armor",
+  "name": "Mutated Skin Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Mutated_Skin_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/73/Mutated_Skin_Armor.gif",
+  "levelReq": "270",
+  "vocation": "Paladins",
+  "armor": "17",
+  "bonus": "Distance Fighting +3",
+  "protection": "Physical +3%, Earth +8%",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "4",
+  "weight": "63.00",
+  "droppedBy": "The Monster."
+}

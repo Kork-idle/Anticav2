@@ -1,0 +1,11 @@
+{
+  "id": "energy_amplification",
+  "name": "Energy Amplification",
+  "category": "potion",
+  "sprite": "assets/potions/Energy_Amplification.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e5/Energy_Amplification.gif",
+  "attributes": "Aumenta o dano, fazendo com que seus ataques e magias tratem as sensibilidades do alvo como se fossem 8% maiores, por uma hora.",
+  "stackable": "",
+  "weight": "2.30",
+  "droppedBy": "Ninguém"
+}

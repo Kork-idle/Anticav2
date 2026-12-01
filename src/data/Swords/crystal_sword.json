@@ -1,0 +1,20 @@
+{
+  "id": "crystal_sword",
+  "name": "Crystal Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Crystal_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/48/Crystal_Sword.gif",
+  "levelReq": "25",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "35",
+  "elementalDamage": "Nenhum",
+  "defense": "26",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "69.00",
+  "droppedBy": "Afflicted Strider, Barbarian Skullhunter, Boar Man, Crystal Spider, Elf Overseer, Energy Elemental, Enraged Crystal Golem, High Voltage Elemental, Ice Golem, Ice Witch, Knowledge Elemental, Madareth, Melting Frozen Horror, Menacing Carnivor, Nighthunter, Pirat Cutthroat, Rotspit, Shardhead, Spitter, Squid Warden, Werelion, Werelioness.\nDurante Invasões:\nHirintror, Zushuka (Mortal), Yakchal."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "mycological_mace",
+  "name": "Mycological Mace",
+  "category": "club",
+  "sprite": "assets/clubs/Mycological_Mace.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e6/Mycological_Mace.gif",
+  "levelReq": "120",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "50",
+  "elementalDamage": "Nenhum",
+  "defense": "31",
+  "defenseMod": "+3",
+  "bonus": "Club Fighting +1",
+  "modifiers": "Nenhum",
+  "slots": "1",
+  "tier": "2",
+  "weight": "59.00",
+  "droppedBy": "Abyssador, Deathstrike, Gnomevil."
+}

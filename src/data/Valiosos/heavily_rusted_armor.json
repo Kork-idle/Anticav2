@@ -1,0 +1,11 @@
+{
+  "id": "heavily_rusted_armor",
+  "name": "Heavily Rusted Armor",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Heavily_Rusted_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6c/Heavily_Rusted_Armor.gif",
+  "attributes": "Pode-se desenferrujar.",
+  "stackable": "",
+  "weight": "120.00",
+  "droppedBy": "Crazed Beggar, Damaged Worker Golem, Earth Elemental, Iron Servant, Golden Servant Replica, Mutated Bat, Mutated Human, Soul of Dragonking Zyrtarch, Young Sea Serpent, Zombie.\nDurante Invasões:\nGroam."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "the_chiller",
+  "name": "The Chiller",
+  "category": "rod",
+  "sprite": "assets/rods/The_Chiller.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/03/The_Chiller.gif",
+  "levelReq": "0",
+  "vocation": "Druids",
+  "damageType": "Ice",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "6",
+  "slots": "0",
+  "tier": "0",
+  "weight": "15.00",
+  "droppedBy": "Ninguém."
+}

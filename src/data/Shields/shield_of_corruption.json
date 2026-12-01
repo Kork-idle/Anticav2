@@ -1,0 +1,15 @@
+{
+  "id": "shield_of_corruption",
+  "name": "Shield of Corruption",
+  "category": "shield",
+  "sprite": "assets/shields/Shield_of_Corruption.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2b/Shield_of_Corruption.gif",
+  "levelReq": "80",
+  "vocation": "Knights",
+  "slots": "1",
+  "defense": "47",
+  "skillBonus": "Sword Fighting +3",
+  "protection": "Nenhuma.",
+  "weight": "49.00",
+  "droppedBy": "Draken Abomination, Essence Of Malice, Soul of Dragonking Zyrtarch, The Souldespoiler."
+}

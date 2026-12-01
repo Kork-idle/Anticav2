@@ -1,0 +1,11 @@
+{
+  "id": "bladespark_figurine",
+  "name": "Bladespark Figurine",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Bladespark_Figurine.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a1/Bladespark_Figurine.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "6.50",
+  "droppedBy": "Ninguém."
+}

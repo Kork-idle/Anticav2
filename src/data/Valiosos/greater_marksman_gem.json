@@ -1,0 +1,11 @@
+{
+  "id": "greater_marksman_gem",
+  "name": "Greater Marksman Gem",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Greater_Marksman_Gem.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/be/Greater_Marksman_Gem.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.20",
+  "droppedBy": "Criaturas Demoníacas e Bosses."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "devil_helmet",
+  "name": "Devil Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Devil_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bf/Devil_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "7",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "50.00",
+  "droppedBy": "Angry Demon, Arbaziloth, Bloated Man-Maggot, Demon, Demon Outcast, Golgordan, Grimeleech, Latrivan, Rage Squid, Razzagorn, The Source Of Corruption, Vexclaw.\nDurante Invasões:\nMorgaroth, Orshabaal."
+}

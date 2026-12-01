@@ -1,0 +1,17 @@
+{
+  "id": "garlic_necklace",
+  "name": "Garlic Necklace",
+  "category": "amulet",
+  "sprite": "assets/amulets/Garlic_Necklace.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/16/Garlic_Necklace.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "150",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Life Drain +20%",
+  "weight": "3.80",
+  "droppedBy": "Arachnophobica, Blightwalker, Burster Spectre, Exotic Bat, Novice of the Cult, Witch.\nDurante Invasões:\nYaga the Crone."
+}

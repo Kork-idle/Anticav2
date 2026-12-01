@@ -1,0 +1,17 @@
+{
+  "id": "red_tunic",
+  "name": "Red Tunic",
+  "category": "armor",
+  "sprite": "assets/armors/Red_Tunic.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f6/Red_Tunic.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "2",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "14.00",
+  "droppedBy": "Ninguém"
+}

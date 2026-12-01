@@ -1,0 +1,11 @@
+{
+  "id": "gloom_wolf_fur",
+  "name": "Gloom Wolf Fur",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Gloom_Wolf_Fur.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/ff/Gloom_Wolf_Fur.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.20",
+  "droppedBy": "Gloom Wolf."
+}

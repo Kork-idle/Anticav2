@@ -1,0 +1,12 @@
+{
+  "id": "shatterstorm_arrow",
+  "name": "Shatterstorm Arrow",
+  "category": "ammo",
+  "sprite": "assets/ammo/Shatterstorm_Arrow.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/9b/Shatterstorm_Arrow.gif",
+  "levelReq": "50",
+  "attack": "27",
+  "elementalDamage": "Nenhum",
+  "weight": "0.80",
+  "droppedBy": "Ninguém."
+}

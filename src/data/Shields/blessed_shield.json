@@ -1,0 +1,15 @@
+{
+  "id": "blessed_shield",
+  "name": "Blessed Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Blessed_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1f/Blessed_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "52",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "68.00",
+  "droppedBy": "Ninguém"
+}

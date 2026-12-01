@@ -1,0 +1,15 @@
+{
+  "id": "studded_shield",
+  "name": "Studded Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Studded_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/5f/Studded_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "20",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "58.00",
+  "droppedBy": "Ancient Lion Knight, Orc, Woodling.\nDurante Invasões:\nXenia."
+}

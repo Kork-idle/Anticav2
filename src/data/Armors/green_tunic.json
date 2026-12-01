@@ -1,0 +1,17 @@
+{
+  "id": "green_tunic",
+  "name": "Green Tunic",
+  "category": "armor",
+  "sprite": "assets/armors/Green_Tunic.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a0/Green_Tunic.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "9.30",
+  "droppedBy": "Elf Arcanist, Hero, Vicious Squire.\nDurante Invasões:\nFernfang."
+}

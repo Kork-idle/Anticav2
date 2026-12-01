@@ -1,0 +1,11 @@
+{
+  "id": "skewered_fish",
+  "name": "Skewered Fish",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Skewered_Fish.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/76/Skewered_Fish.gif",
+  "attributes": "Doma uma criatura específica.",
+  "stackable": "",
+  "weight": "2.00",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "glutton_s_mace",
+  "name": "Glutton's Mace",
+  "category": "club",
+  "sprite": "assets/clubs/Glutton's_Mace.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/0b/Glutton%27s_Mace.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "16",
+  "elementalDamage": "Nenhum",
+  "defense": "10",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "13.00",
+  "droppedBy": "Doctor Perhaps."
+}

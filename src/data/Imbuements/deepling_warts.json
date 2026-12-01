@@ -1,0 +1,11 @@
+{
+  "id": "deepling_warts",
+  "name": "Deepling Warts",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Deepling_Warts.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/54/Deepling_Warts.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.40",
+  "droppedBy": "Deathling Scout, Deathling Spellsinger, Deepling Elite, Deepling Warrior."
+}

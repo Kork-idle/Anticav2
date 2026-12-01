@@ -1,0 +1,11 @@
+{
+  "id": "red_crystal_fragment",
+  "name": "Red Crystal Fragment",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Red_Crystal_Fragment.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c1/Red_Crystal_Fragment.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.15",
+  "droppedBy": "Boar Man, Bloodback, Boogy, Cinder Wyrmling, Crazed Summer Rearguard, Crazed Winter Rearguard, Drillworm, Emerald Tortoise, Enslaved Dwarf, Faceless Bane, Floating Savant, Frazzlemaw, Gazer Spectre, Girtablilu Warrior, Guzzlemaw, Ironblight, Kroazur, Lamassu, Lava Golem, Mantosaurus, Mazoran, Nibblemaw, Nighthunter, Parder, Pirat Mate, Plagirath, Prince Drazzak, Ragiaz, Reality Reaver, Tremor Worm, Venerable Girtablilu, Vulcongra, Weeper, Werehyaena.\nDurante Invasões:\nFeroxa (Mortal)."
+}

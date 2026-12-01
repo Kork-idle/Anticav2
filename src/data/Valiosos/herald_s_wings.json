@@ -1,0 +1,11 @@
+{
+  "id": "herald_s_wings",
+  "name": "Herald's Wings",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Herald's_Wings.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bc/Herald%27s_Wings.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "12.50",
+  "droppedBy": "Dragon Hoard."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "shimmer_wand",
+  "name": "Shimmer Wand",
+  "category": "wand",
+  "sprite": "assets/wands/Shimmer_Wand.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/58/Shimmer_Wand.gif",
+  "levelReq": "40",
+  "vocation": "Sorcerer",
+  "damageType": "Energy",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "65",
+  "slots": "0",
+  "tier": "0",
+  "weight": "31.00",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "royal_helmet",
+  "name": "Royal Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Royal_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/9e/Royal_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "9",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "2",
+  "weight": "48.00",
+  "droppedBy": "Albino Dragon, Brachiodemon, Dragon Lord, Frost Dragon, Hydra, Lost Berserker, Serpent Spawn, Shock Head, Terofar, The Enraged Thorn Knight, The Many, The Noxious Spawn, Undead Dragon, Ushuriel, Zanakeph.\nDurante Invasões:\nThe Welter.\nDurante Eventos:\nKalyassa."
+}

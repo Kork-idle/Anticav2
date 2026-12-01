@@ -1,0 +1,17 @@
+{
+  "id": "norcferatu_bonehood",
+  "name": "Norcferatu Bonehood",
+  "category": "helmet",
+  "sprite": "assets/helmets/Norcferatu_Bonehood.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/04/Norcferatu_Bonehood.gif",
+  "levelReq": "230",
+  "vocation": "Monks",
+  "armor": "5",
+  "bonus": "Fist Fighting +2",
+  "protection": "Physical +2%, Ice +5%",
+  "augments": "Greater Tiger Clash -> +33% base damage",
+  "slots": "2",
+  "tier": "4",
+  "weight": "14.00",
+  "droppedBy": "Vladrukh."
+}

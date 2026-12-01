@@ -1,0 +1,20 @@
+{
+  "id": "hammer_of_prophecy",
+  "name": "Hammer of Prophecy",
+  "category": "club",
+  "sprite": "assets/clubs/Hammer_of_Prophecy.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e3/Hammer_of_Prophecy.gif",
+  "levelReq": "120",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "52",
+  "elementalDamage": "Nenhum",
+  "defense": "35",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "4",
+  "weight": "110.00",
+  "droppedBy": "The Last Lore Keeper."
+}

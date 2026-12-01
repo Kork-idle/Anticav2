@@ -1,0 +1,17 @@
+{
+  "id": "helmet_of_the_ancients",
+  "name": "Helmet of the Ancients",
+  "category": "helmet",
+  "sprite": "assets/helmets/Helmet_of_the_Ancients.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/af/Helmet_of_the_Ancients.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "8",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "27.60",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "leviathan_s_amulet",
+  "name": "Leviathan's Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Leviathan's_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d3/Leviathan%27s_Amulet.gif",
+  "levelReq": "80",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "5",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Physical +60%, Ice +40%",
+  "weight": "7.00",
+  "droppedBy": "Animated Feather, Icecold Book, Leviathan, Liodile, Sea Serpent, Squid Warden."
+}

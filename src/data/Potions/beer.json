@@ -1,0 +1,11 @@
+{
+  "id": "beer",
+  "name": "Beer",
+  "category": "potion",
+  "sprite": "assets/potions/Beer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8b/Beer.gif",
+  "attributes": "Te deixa bêbado.",
+  "stackable": "",
+  "weight": "1.80",
+  "droppedBy": "Ninguém."
+}

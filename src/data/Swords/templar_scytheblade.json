@@ -1,0 +1,20 @@
+{
+  "id": "templar_scytheblade",
+  "name": "Templar Scytheblade",
+  "category": "sword",
+  "sprite": "assets/swords/Templar_Scytheblade.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a7/Templar_Scytheblade.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "23",
+  "elementalDamage": "Nenhum",
+  "defense": "15",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "29.00",
+  "droppedBy": "High Templar Cobrass, Lizard Templar, Lizard Executioner."
+}

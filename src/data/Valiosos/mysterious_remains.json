@@ -1,0 +1,11 @@
+{
+  "id": "mysterious_remains",
+  "name": "Mysterious Remains",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Mysterious_Remains.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/60/Mysterious_Remains.gif",
+  "attributes": "Pode-se dar \"Use\".",
+  "stackable": "",
+  "weight": "120.00",
+  "droppedBy": "Alptramun, Anomaly, Eradicator, Essence Of Malice, Izcandar the Banished, Malofur Mangrinder, Maxxenius, Outburst, Plagueroot, Ravenous Hunger, Realityquake, Rupture, The False God, The Nightmare Beast, The Scourge of Oblivion, The Souldespoiler, The Unarmored Voidborn, World Devourer.\nDurante Eventos:\nThe Percht Queen."
+}

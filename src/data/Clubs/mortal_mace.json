@@ -1,0 +1,20 @@
+{
+  "id": "mortal_mace",
+  "name": "Mortal Mace",
+  "category": "club",
+  "sprite": "assets/clubs/Mortal_Mace.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7d/Mortal_Mace.gif",
+  "levelReq": "220",
+  "vocation": "Knights",
+  "hands": "Uma",
+  "attack": "8",
+  "elementalDamage": "44 Death",
+  "defense": "27",
+  "defenseMod": "+2",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "3",
+  "weight": "41.00",
+  "droppedBy": "King Zelos."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "sapphire_hammer",
+  "name": "Sapphire Hammer",
+  "category": "club",
+  "sprite": "assets/clubs/Sapphire_Hammer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c2/Sapphire_Hammer.gif",
+  "levelReq": "30",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "37",
+  "elementalDamage": "Nenhum",
+  "defense": "18",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "21.00",
+  "droppedBy": "Animated Feather, Boar Man, Cliff Strider, Crystal Spider, Enslaved Dwarf, Icecold Book, Ironblight, Squid Warden, Stone Devourer, The Bloodweb, The Souldespoiler, The Source Of Corruption."
+}

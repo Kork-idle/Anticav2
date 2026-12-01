@@ -1,0 +1,11 @@
+{
+  "id": "gold_brocaded_cloth",
+  "name": "Gold-Brocaded Cloth",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Gold-Brocaded_Cloth.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/79/Gold-Brocaded_Cloth.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.10",
+  "droppedBy": "Ahau, Iks Ahpututu, Iks Aucar, Iks Chuka, Iks Pututu, Mitmah Scout, Mitmah Seer."
+}

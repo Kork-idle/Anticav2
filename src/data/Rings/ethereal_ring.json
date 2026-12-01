@@ -1,0 +1,17 @@
+{
+  "id": "ethereal_ring",
+  "name": "Ethereal Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Ethereal_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/73/Ethereal_Ring.gif",
+  "levelReq": "400",
+  "vocation": "Monks",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Physical 1%, Fire +4%, Earth +4%, Energy +4%, Ice +4%",
+  "weight": "0.85",
+  "droppedBy": "Magma Bubble."
+}

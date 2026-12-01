@@ -1,0 +1,11 @@
+{
+  "id": "powerful_demon_presence_scroll",
+  "name": "Powerful Demon Presence Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Powerful_Demon_Presence_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ea/Powerful_Demon_Presence_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Powerful de Demon Presence (Proteção de Sagrado).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

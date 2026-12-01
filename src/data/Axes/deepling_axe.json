@@ -1,0 +1,20 @@
+{
+  "id": "deepling_axe",
+  "name": "Deepling Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Deepling_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/24/Deepling_Axe.gif",
+  "levelReq": "80",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "49",
+  "elementalDamage": "Nenhum",
+  "defense": "29",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "91.00",
+  "droppedBy": "Jaul, Obujos, Reflection Of Obujos."
+}

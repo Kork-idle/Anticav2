@@ -1,0 +1,20 @@
+{
+  "id": "phantasmal_axe",
+  "name": "Phantasmal Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Phantasmal_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/44/Phantasmal_Axe.gif",
+  "levelReq": "180",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "5",
+  "elementalDamage": "49 Fire",
+  "defense": "32",
+  "defenseMod": "0",
+  "bonus": "Axe Fighting +2",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "3",
+  "weight": "72.00",
+  "droppedBy": "Brain Head, The Pale Worm."
+}

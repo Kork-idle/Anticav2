@@ -1,0 +1,17 @@
+{
+  "id": "broken_iks_faulds",
+  "name": "Broken Iks Faulds",
+  "category": "leg",
+  "sprite": "assets/legs/Broken_Iks_Faulds.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b4/Broken_Iks_Faulds.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "15.00",
+  "droppedBy": "Ahau, Iks Aucar, Iks Pututu."
+}

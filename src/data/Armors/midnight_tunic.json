@@ -1,0 +1,17 @@
+{
+  "id": "midnight_tunic",
+  "name": "Midnight Tunic",
+  "category": "armor",
+  "sprite": "assets/armors/Midnight_Tunic.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/5d/Midnight_Tunic.gif",
+  "levelReq": "300",
+  "vocation": "Druids",
+  "armor": "16",
+  "bonus": "Magic Level +4",
+  "protection": "Physical +3%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "4",
+  "weight": "27.00",
+  "droppedBy": "Timira the Many-Headed."
+}

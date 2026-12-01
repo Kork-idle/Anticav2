@@ -1,0 +1,17 @@
+{
+  "id": "golden_legs",
+  "name": "Golden Legs",
+  "category": "leg",
+  "sprite": "assets/legs/Golden_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4e/Golden_Legs.gif",
+  "levelReq": "0",
+  "vocation": "Knights and Paladins",
+  "armor": "9",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "56.00",
+  "droppedBy": "Angry Demon, Arbaziloth, Dark Torturer, Demon, Fury, Hellgorak, Juggernaut, Latrivan, Phosphorus, Realityquake, Vexclaw, World Devourer.\nDurante Invasões:\nFerumbras, Gaz'Haragoth, Ghazbaran, Morgaroth, Orshabaal, The Imperor, Rotrender.\nDurante Eventos:\nMinishabaal."
+}

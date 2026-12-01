@@ -1,0 +1,11 @@
+{
+  "id": "flask_of_demonic_blood",
+  "name": "Flask of Demonic Blood",
+  "category": "potion",
+  "sprite": "assets/potions/Flask_of_Demonic_Blood.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8c/Flask_of_Demonic_Blood.gif",
+  "attributes": "Pode se dar \"use\" neste item.",
+  "stackable": "",
+  "weight": "2.90",
+  "droppedBy": "Betrayed Wraith, Burning Book, Dark Torturer, Dawnfire Asura, Diabolic Imp, Falcon Knight, Floating Savant, Fury, Grand Chaplain Gaunder, Grim Reaper, Grimeleech, Hand of Cursed Fate, Hellflayer, Hellhound, Juggernaut, Kerberos, Mazoran, Midnight Asura, Nightmare, Preceptor Lazare, Ragiaz, Razzagorn, Shulgrax, Tarbaz, The Blazing Rose, The Diamond Blossom, Tormentor, True Dawnfire Asura, True Midnight Asura.\nDurante Invasões:\nFuryosa.\nDurante Eventos:\nFluffy."
+}

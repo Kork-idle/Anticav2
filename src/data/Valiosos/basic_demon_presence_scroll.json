@@ -1,0 +1,11 @@
+{
+  "id": "basic_demon_presence_scroll",
+  "name": "Basic Demon Presence Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Basic_Demon_Presence_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/ba/Basic_Demon_Presence_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Basic de Demon Presence (Proteção de Sagrado).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Criaturas Echo Wardens."
+}

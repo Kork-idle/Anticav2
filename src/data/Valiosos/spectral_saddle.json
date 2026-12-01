@@ -1,0 +1,11 @@
+{
+  "id": "spectral_saddle",
+  "name": "Spectral Saddle",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Spectral_Saddle.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b2/Spectral_Saddle.gif",
+  "attributes": "Doma uma criatura específica.",
+  "stackable": "",
+  "weight": "2.70",
+  "droppedBy": "Goshnar's Cruelty, Goshnar's Greed, Goshnar's Hatred, Goshnar's Malice, Goshnar's Megalomania, Goshnar's Spite."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "phoenix_shield",
+  "name": "Phoenix Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Phoenix_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ef/Phoenix_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "45",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "35.00",
+  "droppedBy": "Ferumbras Mortal Shell, Mahrdis, The Time Guardian.\nDurante Invasões:\nFerumbras, Furyosa."
+}

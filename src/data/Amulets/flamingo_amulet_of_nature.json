@@ -1,0 +1,17 @@
+{
+  "id": "flamingo_amulet_of_nature",
+  "name": "Flamingo Amulet of Nature",
+  "category": "amulet",
+  "sprite": "assets/amulets/Flamingo_Amulet_of_Nature.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/ff/Flamingo_Amulet_of_Nature.gif",
+  "levelReq": "270",
+  "vocation": "Druids",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "4.30",
+  "droppedBy": "Ninguém."
+}

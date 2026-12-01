@@ -1,0 +1,16 @@
+{
+  "id": "magic_wall_rune",
+  "name": "Magic Wall Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Magic_Wall_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/95/Magic_Wall_Rune.gif",
+  "spellWords": "adevo grav tera",
+  "vocation": "Sorcerers",
+  "premiumOnly": "",
+  "levelToMake": "32",
+  "levelToUse": "32",
+  "magicLevelToUse": "9",
+  "manaToMake": "750",
+  "soulPoints": "5",
+  "effect": "Cria uma parede mágica de 1 sqm."
+}

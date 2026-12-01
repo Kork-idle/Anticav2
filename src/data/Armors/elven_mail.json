@@ -1,0 +1,17 @@
+{
+  "id": "elven_mail",
+  "name": "Elven Mail",
+  "category": "armor",
+  "sprite": "assets/armors/Elven_Mail.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/01/Elven_Mail.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "9",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "3",
+  "tier": "3",
+  "weight": "90.00",
+  "droppedBy": "Ravenous Hunger."
+}

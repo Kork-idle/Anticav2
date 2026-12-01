@@ -1,0 +1,15 @@
+{
+  "id": "sparking_rainbow_shield",
+  "name": "Sparking Rainbow Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Sparking_Rainbow_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/73/Sparking_Rainbow_Shield.gif",
+  "levelReq": "100",
+  "vocation": "Knights",
+  "slots": "0",
+  "defense": "47",
+  "skillBonus": "Speed +10",
+  "protection": "Nenhuma.",
+  "weight": "69.00",
+  "droppedBy": "Ninguém."
+}

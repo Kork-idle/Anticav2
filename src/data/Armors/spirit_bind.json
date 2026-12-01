@@ -1,0 +1,17 @@
+{
+  "id": "spirit_bind",
+  "name": "Spirit Bind",
+  "category": "armor",
+  "sprite": "assets/armors/Spirit_Bind.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/29/Spirit_Bind.gif",
+  "levelReq": "75",
+  "vocation": "Monks",
+  "armor": "8",
+  "bonus": "Fist Fighting +2",
+  "protection": "Energy +5%, Ice -5%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "135.00",
+  "droppedBy": "Ninguém."
+}

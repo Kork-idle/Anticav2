@@ -1,0 +1,20 @@
+{
+  "id": "scimitar",
+  "name": "Scimitar",
+  "category": "sword",
+  "sprite": "assets/swords/Scimitar.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a3/Scimitar.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "19",
+  "elementalDamage": "Nenhum",
+  "defense": "13",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "29.00",
+  "droppedBy": "Burning Book, Cobra Assassin, Crazed Summer Vanguard, Diabolic Imp, Fire Devil, Honour Guard, Naga Warrior, Orc Leader, Orc Warlord, Renegade Orc, Salamander, Undead Elite Gladiator, Undead Gladiator, Ushuriel.\nDurante Invasões:\nWarlord Ruzad."
+}

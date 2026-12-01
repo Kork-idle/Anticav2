@@ -1,0 +1,17 @@
+{
+  "id": "dwarven_helmet",
+  "name": "Dwarven Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Dwarven_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b9/Dwarven_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "6",
+  "bonus": "Nenhum",
+  "protection": "Physical +2%",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "3",
+  "weight": "42.00",
+  "droppedBy": "The Horned Fox."
+}

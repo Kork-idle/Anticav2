@@ -1,0 +1,11 @@
+{
+  "id": "peacock_feather_fan",
+  "name": "Peacock Feather Fan",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Peacock_Feather_Fan.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fc/Peacock_Feather_Fan.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.00",
+  "droppedBy": "Dawnfire Asura, Kusuma, Midnight Asura, The Blazing Rose, The Diamond Blossom, The Flaming Orchid, The Lily Of Night, True Dawnfire Asura, True Midnight Asura."
+}

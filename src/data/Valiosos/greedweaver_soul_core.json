@@ -1,0 +1,11 @@
+{
+  "id": "greedweaver_soul_core",
+  "name": "Greedweaver Soul Core",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Greedweaver_Soul_Core.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/67/Greedweaver_Soul_Core.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "10.00",
+  "droppedBy": "Greedweaver em sua forma Demoníaca."
+}

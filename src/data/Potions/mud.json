@@ -1,0 +1,11 @@
+{
+  "id": "mud",
+  "name": "Mud",
+  "category": "potion",
+  "sprite": "assets/potions/Mud.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/97/Mud.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.80",
+  "droppedBy": "Ninguém."
+}

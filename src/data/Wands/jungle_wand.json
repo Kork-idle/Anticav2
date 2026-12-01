@@ -1,0 +1,18 @@
+{
+  "id": "jungle_wand",
+  "name": "Jungle Wand",
+  "category": "wand",
+  "sprite": "assets/wands/Jungle_Wand.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/60/Jungle_Wand.gif",
+  "levelReq": "150",
+  "vocation": "Sorcerers",
+  "damageType": "Earth",
+  "bonus": "Magic Level +1",
+  "protection": "Ice +3%",
+  "modifiers": "Nenhum",
+  "averageDamage": "80-100",
+  "slots": "2",
+  "tier": "4",
+  "weight": "32.00",
+  "droppedBy": "Ratmiral Blackwhiskers"
+}

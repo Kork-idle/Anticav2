@@ -1,0 +1,15 @@
+{
+  "id": "mathmaster_shield",
+  "name": "Mathmaster Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Mathmaster_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/89/Mathmaster_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "3.14",
+  "droppedBy": "Ninguém."
+}

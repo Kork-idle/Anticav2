@@ -1,0 +1,17 @@
+{
+  "id": "yalahari_mask",
+  "name": "Yalahari Mask",
+  "category": "helmet",
+  "sprite": "assets/helmets/Yalahari_Mask.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f6/Yalahari_Mask.gif",
+  "levelReq": "80",
+  "vocation": "Sorcerers and Druids",
+  "armor": "5",
+  "bonus": "Magic Level +2",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "2",
+  "weight": "35.00",
+  "droppedBy": "Ninguém."
+}

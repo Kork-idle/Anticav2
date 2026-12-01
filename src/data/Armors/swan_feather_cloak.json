@@ -1,0 +1,17 @@
+{
+  "id": "swan_feather_cloak",
+  "name": "Swan Feather Cloak",
+  "category": "armor",
+  "sprite": "assets/armors/Swan_Feather_Cloak.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2b/Swan_Feather_Cloak.gif",
+  "levelReq": "60",
+  "vocation": "Todas",
+  "armor": "12",
+  "bonus": "Speed +10",
+  "protection": "Earth +12%, Energy +12%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "4.00",
+  "droppedBy": "Ninguém."
+}

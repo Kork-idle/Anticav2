@@ -1,0 +1,11 @@
+{
+  "id": "scallop_shell",
+  "name": "Scallop Shell",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Scallop_Shell.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1f/Scallop_Shell.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.20",
+  "droppedBy": "Tropical Desolator."
+}

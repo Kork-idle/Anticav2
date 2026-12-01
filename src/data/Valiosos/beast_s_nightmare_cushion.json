@@ -1,0 +1,11 @@
+{
+  "id": "beast_s_nightmare_cushion",
+  "name": "Beast's Nightmare-Cushion",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Beast's_Nightmare-Cushion.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b6/Beast%27s_Nightmare-Cushion.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.70",
+  "droppedBy": "The Nightmare Beast."
+}

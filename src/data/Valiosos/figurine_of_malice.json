@@ -1,0 +1,11 @@
+{
+  "id": "figurine_of_malice",
+  "name": "Figurine of Malice",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Figurine_of_Malice.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e9/Figurine_of_Malice.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.44",
+  "droppedBy": "Goshnar's Malice."
+}

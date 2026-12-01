@@ -1,0 +1,20 @@
+{
+  "id": "cobra_club",
+  "name": "Cobra Club",
+  "category": "club",
+  "sprite": "assets/clubs/Cobra_Club.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2f/Cobra_Club.gif",
+  "levelReq": "220",
+  "vocation": "Knights",
+  "hands": "Uma",
+  "attack": "8",
+  "elementalDamage": "44 Fire",
+  "defense": "29",
+  "defenseMod": "+2",
+  "bonus": "Club Fighting +2",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "4",
+  "weight": "25.00",
+  "droppedBy": "Scarlett Etzel, Ugly Monster."
+}

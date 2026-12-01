@@ -1,0 +1,11 @@
+{
+  "id": "quill",
+  "name": "Quill",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Quill.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fd/Quill.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.90",
+  "droppedBy": "Animated Feather, Icecold Book, Knowledge Elemental."
+}

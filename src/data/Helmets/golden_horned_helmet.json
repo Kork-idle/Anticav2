@@ -1,0 +1,17 @@
+{
+  "id": "golden_horned_helmet",
+  "name": "Golden Horned Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Golden_Horned_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/0a/Golden_Horned_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "51.00",
+  "droppedBy": "Ninguém."
+}

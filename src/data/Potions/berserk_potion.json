@@ -1,0 +1,11 @@
+{
+  "id": "berserk_potion",
+  "name": "Berserk Potion",
+  "category": "potion",
+  "sprite": "assets/potions/Berserk_Potion.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c0/Berserk_Potion.gif",
+  "attributes": "Concede um bônus de +5 em todos os Melee skills e uma penalidade de −10 em Shielding por 10 minutos.",
+  "stackable": "",
+  "weight": "2.90",
+  "droppedBy": "Adventurer Group, Alptramun, Annihilon, Boogy, Chagorz, Darkfang, Drume, Duke Krule, Flameborn, Gorzindel, Hellspawn, Hemming, Izcandar the Banished, Lokathmor, Madareth, Malofur Mangrinder, Maxxenius, Mazzinor, Megasylvan Yselda, Murcion, Ogre Savage, Orc Cult Inquisitor, Orc Cult Minion, Orc Cult Priest, Orc Cultist, Orclops Bloodbreaker, Orclops Doomhauler, Orclops Ravager, Overcharged Energy Elemental, Plagueroot, Razzagorn, Scarlett Etzel, Tentugly's Head, The Dread Maiden, The Enraged Thorn Knight, The Monster, The Nightmare Beast, The Time Guardian, War Golem, Werebear, Wereboar, Werewolf, Worker Golem, Timira the Many-Headed.\nDurante Invasões:\nGhazbaran, Owin (Criatura), Zushuka (Mortal), Yakchal."
+}

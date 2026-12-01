@@ -1,0 +1,447 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #242424;
+  --bg-panel: #424242;
+  --bg-panel-alt: #363636;
+  --bg-slot: #2b2b2b;
+  --border-dark: #121212;
+  --border-light: rgba(255, 255, 255, 0.22);
+  --border-gold: #c9a243;
+  --accent-gold: #f2da91;
+  --accent-teal: #7dd3fc;
+  --text-main: #dfdfdf;
+  --text-dim: #a8a8a8;
+  /* Authentic classic Tibia pixel concrete/stone grain */
+  --tibia-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.92' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='48' height='48' filter='url(%23n)' opacity='0.09'/%3E%3C/svg%3E");
+}
+
+* {
+  box-sizing: border-box;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+input,
+textarea,
+select {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+  height: 100%;
+  background-color: var(--bg-canvas);
+  background-image: var(--tibia-grain);
+  color: var(--text-main);
+  font-family: Tahoma, Verdana, "Plus Jakarta Sans", sans-serif;
+  font-size: 11px;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+.px-safe {
+  padding-left: max(0.25rem, env(safe-area-inset-left, 0px));
+  padding-right: max(0.25rem, env(safe-area-inset-right, 0px));
+}
+
+@layer components {
+  .touch-scroll-panel {
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-y;
+    overscroll-behavior: contain;
+  }
+
+  .touch-scroll-panel button,
+  .touch-scroll-panel img,
+  .touch-scroll-panel div,
+  .touch-scroll-panel span {
+    touch-action: pan-y;
+  }
+
+  .touch-scroll-panel input,
+  .touch-scroll-panel select,
+  .touch-scroll-panel textarea {
+    touch-action: auto;
+  }
+
+  .font-display {
+    font-family: "Cinzel", Georgia, serif;
+  }
+
+  .font-num {
+    font-family: "JetBrains Mono", Tahoma, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .pixelated-canvas,
+  .pixelated {
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+  }
+
+  /* ============================================================================
+     AUTHENTIC CLASSIC TIBIA CONCRETE-GRAY BEVELED TEXTURED UI
+     ============================================================================ */
+
+  .tibia-window,
+  .obsidian-panel {
+    background-color: #424242;
+    background-image:
+      var(--tibia-grain),
+      linear-gradient(180deg, #494949 0%, #404040 50%, #383838 100%);
+    border: 1px solid #111111;
+    border-radius: 1px;
+    box-shadow:
+      inset 1px 1px 0 rgba(255, 255, 255, 0.24),
+      inset -1px -1px 0 rgba(0, 0, 0, 0.65),
+      0 2px 8px rgba(0, 0, 0, 0.55);
+  }
+
+  .tibia-panel {
+    background-color: #3d3d3d;
+    background-image:
+      var(--tibia-grain),
+      linear-gradient(180deg, #454545 0%, #3a3a3a 100%);
+    border: 1px solid #141414;
+    border-radius: 1px;
+    box-shadow:
+      inset 1px 1px 0 rgba(255, 255, 255, 0.18),
+      inset -1px -1px 0 rgba(0, 0, 0, 0.6);
+  }
+
+  .tibia-recessed,
+  .obsidian-inset {
+    background-color: #2b2b2b;
+    background-image:
+      var(--tibia-grain),
+      linear-gradient(180deg, #272727 0%, #2f2f2f 100%);
+    border: 1px solid #141414;
+    border-radius: 0px;
+    box-shadow:
+      inset 1px 1px 0 rgba(0, 0, 0, 0.8),
+      inset -1px -1px 0 rgba(255, 255, 255, 0.12);
+  }
+
+  .tibia-titlebar,
+  .panel-header {
+    position: relative;
+    z-index: 2;
+    background-color: #353535;
+    background-image:
+      var(--tibia-grain),
+      linear-gradient(180deg, #4a4a4a 0%, #3b3b3b 52%, #2f2f2f 100%);
+    border-bottom: 1px solid #141414;
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.22),
+      inset 0 -1px 0 rgba(0, 0, 0, 0.55);
+    padding: 3px 7px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #e4e4e4;
+    text-shadow: 0 1px 0 #111111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    letter-spacing: 0.01em;
+    border-radius: 0px;
+  }
+
+  .tibia-input {
+    background-color: #262626;
+    background-image: var(--tibia-grain);
+    color: #e6e6e6;
+    border: 1px solid #121212;
+    border-radius: 0px;
+    box-shadow:
+      inset 1px 1px 2px rgba(0, 0, 0, 0.85),
+      inset -1px -1px 0 rgba(255, 255, 255, 0.1);
+    outline: none;
+    transition: border-color 120ms ease;
+  }
+
+  .tibia-input::placeholder {
+    color: #888888;
+  }
+
+  .tibia-input:focus {
+    border-color: #c9a243;
+  }
+
+  .tibia-btn,
+  .q-btn {
+    background-color: #4f4f4f;
+    background-image:
+      var(--tibia-grain),
+      linear-gradient(180deg, #5c5c5c 0%, #4b4b4b 55%, #3d3d3d 100%);
+    color: #e6e6e6;
+    border: 1px solid #121212;
+    border-radius: 1px;
+    box-shadow:
+      inset 1px 1px 0 rgba(255, 255, 255, 0.24),
+      inset -1px -1px 0 rgba(0, 0, 0, 0.65);
+    padding: 3px 8px;
+    font-family: inherit;
+    font-size: 10.5px;
+    font-weight: 600;
+    text-shadow: 0 1px 0 #111111;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: filter 100ms ease, border-color 100ms ease;
+  }
+
+  .tibia-btn:hover,
+  .q-btn:hover {
+    filter: brightness(1.09);
+    border-color: #8c8c8c;
+  }
+
+  .tibia-btn:active,
+  .q-btn:active {
+    padding-top: 4px;
+    padding-bottom: 2px;
+    box-shadow:
+      inset 1px 1px 2px rgba(0, 0, 0, 0.8),
+      inset -1px -1px 0 rgba(255, 255, 255, 0.12);
+  }
+
+  .tibia-btn:focus-visible,
+  .q-btn:focus-visible {
+    outline: 1px solid #f2da91;
+    outline-offset: 1px;
+  }
+
+  .tibia-btn-primary {
+    background-color: #36567a;
+    background-image:
+      var(--tibia-grain),
+      linear-gradient(180deg, #446c98 0%, #345274 55%, #273e58 100%);
+    color: #f4efe2;
+    border: 1px solid #111111;
+    border-radius: 1px;
+    box-shadow:
+      inset 1px 1px 0 rgba(255, 255, 255, 0.28),
+      inset -1px -1px 0 rgba(0, 0, 0, 0.72);
+    text-shadow: 0 1px 0 #0e1722;
+    cursor: pointer;
+    transition: filter 100ms ease, border-color 100ms ease;
+  }
+
+  .tibia-btn-primary:hover {
+    filter: brightness(1.1);
+    border-color: #c9a243;
+  }
+
+  .tibia-btn-primary:active {
+    box-shadow: inset 1px 1px 2px rgba(0, 0, 0, 0.82);
+  }
+
+  .q-btn.btn-emerald {
+    background-color: #3b5837;
+    background-image:
+      var(--tibia-grain),
+      linear-gradient(180deg, #496c44 0%, #395535 58%, #2b4128 100%);
+    border-color: #121212;
+    box-shadow:
+      inset 1px 1px 0 rgba(210, 245, 200, 0.24),
+      inset -1px -1px 0 rgba(0, 0, 0, 0.72);
+    color: #e8f5e3;
+  }
+  .q-btn.btn-emerald:hover {
+    border-color: #7ca872;
+  }
+
+  .q-btn.btn-crimson {
+    background-color: #6a332e;
+    background-image:
+      var(--tibia-grain),
+      linear-gradient(180deg, #7c3e38 0%, #63302b 58%, #4b221e 100%);
+    border-color: #121212;
+    box-shadow:
+      inset 1px 1px 0 rgba(255, 205, 200, 0.22),
+      inset -1px -1px 0 rgba(0, 0, 0, 0.72);
+    color: #f8e5e3;
+  }
+  .q-btn.btn-crimson:hover {
+    border-color: #b5655d;
+  }
+
+  .q-btn.btn-gold {
+    background-color: #6e5726;
+    background-image:
+      var(--tibia-grain),
+      linear-gradient(180deg, #82672e 0%, #685223 58%, #4f3d19 100%);
+    border-color: #121212;
+    box-shadow:
+      inset 1px 1px 0 rgba(250, 232, 165, 0.26),
+      inset -1px -1px 0 rgba(0, 0, 0, 0.72);
+    color: #f6eed9;
+  }
+  .q-btn.btn-gold:hover {
+    border-color: #c9a243;
+  }
+
+  .q-btn.btn-azure {
+    background-color: #36506e;
+    background-image:
+      var(--tibia-grain),
+      linear-gradient(180deg, #436287 0%, #344d6a 58%, #26384e 100%);
+    border-color: #121212;
+    box-shadow:
+      inset 1px 1px 0 rgba(200, 225, 255, 0.24),
+      inset -1px -1px 0 rgba(0, 0, 0, 0.72);
+    color: #e6eff8;
+  }
+  .q-btn.btn-azure:hover {
+    border-color: #779ec9;
+  }
+
+  /* Sunken Tibia Inventory / Hotkey / Paperdoll Slot */
+  .rpg-slot {
+    position: relative;
+    overflow: hidden;
+    min-width: 0;
+    min-height: 0;
+    background-color: #2d2d2d;
+    background-image:
+      var(--tibia-grain),
+      linear-gradient(180deg, #282828 0%, #323232 100%);
+    border: 1px solid #141414;
+    border-radius: 0px;
+    box-shadow:
+      inset 1px 1px 0 #141414,
+      inset -1px -1px 0 #5e5e5e;
+    transition: border-color 100ms ease;
+  }
+
+  .rpg-slot:hover {
+    border-color: #9e9e9e;
+  }
+
+  .rpg-slot > img,
+  .rpg-slot > svg,
+  .rpg-slot-media {
+    width: 82%;
+    height: 82%;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+
+  .rpg-slot-silhouette,
+  .rpg-slot > img.rpg-slot-silhouette {
+    width: 72%;
+    height: 72%;
+    object-fit: contain;
+    opacity: 0.58;
+    display: block;
+  }
+
+  .rpg-slot svg {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  /* Classic Solid Beveled Tibia Bars (Zero Gloss/Shimmer) */
+  .bar-hp,
+  .bar-mp,
+  .bar-xp,
+  .bar-task {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .bar-hp {
+    background: linear-gradient(180deg, #de3b3b 0%, #c02424 55%, #991a1a 100%);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  }
+
+  .bar-mp {
+    background: linear-gradient(180deg, #4272e3 0%, #2b54bd 55%, #1e3d94 100%);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  }
+
+  .bar-xp {
+    background: linear-gradient(90deg, #b8831f 0%, #d4a635 55%, #65993b 100%);
+  }
+
+  .bar-task {
+    background: linear-gradient(180deg, #cfa336 0%, #a87e1f 100%);
+  }
+
+  /* Muted Classic Tibia Rarity Borders (No Neon Blur) */
+  .rarity-uncommon {
+    box-shadow:
+      inset 1px 1px 0 #141414,
+      inset -1px -1px 0 #5e5e5e,
+      inset 0 0 0 1px rgba(74, 168, 102, 0.55);
+  }
+
+  .rarity-rare {
+    box-shadow:
+      inset 1px 1px 0 #141414,
+      inset -1px -1px 0 #5e5e5e,
+      inset 0 0 0 1px rgba(84, 152, 214, 0.65);
+  }
+
+  .rarity-epic {
+    box-shadow:
+      inset 1px 1px 0 #141414,
+      inset -1px -1px 0 #5e5e5e,
+      inset 0 0 0 1px rgba(154, 106, 206, 0.72);
+  }
+
+  .rarity-legendary {
+    box-shadow:
+      inset 1px 1px 0 #141414,
+      inset -1px -1px 0 #5e5e5e,
+      inset 0 0 0 1px rgba(212, 168, 58, 0.8);
+  }
+
+  .drag-over {
+    outline: 1px solid #f2da91;
+    background: rgba(242, 218, 145, 0.14) !important;
+  }
+
+  .log-hit { color: #e2e2e2; }
+  .log-dmg { color: #e59090; }
+  .log-heal { color: #7cd49c; }
+  .log-loot { color: #e8cf7d; }
+  .log-sys { color: #8ec8e8; }
+  .log-trade { color: #d8a6e2; }
+}
+
+/* Classic Square Tibia Scrollbar */
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-track {
+  background: #282828;
+  border-left: 1px solid #141414;
+}
+::-webkit-scrollbar-thumb {
+  background: #4d4d4d;
+  border: 1px solid #141414;
+  box-shadow: inset 1px 1px 0 #6e6e6e, inset -1px -1px 0 #262626;
+  border-radius: 0px;
+}
+::-webkit-scrollbar-thumb:hover { background: #5a5a5a; }
+

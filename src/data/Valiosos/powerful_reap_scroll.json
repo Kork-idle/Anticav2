@@ -1,0 +1,11 @@
+{
+  "id": "powerful_reap_scroll",
+  "name": "Powerful Reap Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Powerful_Reap_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ea/Powerful_Reap_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Powerful de Reap (Dano de Morte).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "focus_cape",
+  "name": "Focus Cape",
+  "category": "armor",
+  "sprite": "assets/armors/Focus_Cape.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8e/Focus_Cape.gif",
+  "levelReq": "0",
+  "vocation": "Sorcerers and Druids",
+  "armor": "9",
+  "bonus": "Magic Level +1",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "21.00",
+  "droppedBy": "Afflicted Strider, Amenef The Burning, Converter, Dawnfire Asura, Draken Spellweaver, Girtablilu Warrior, Harpy, Hellgorak, Lizard Dragon Priest, Lumbering Carnivor, Nightmare Scion, Pirat Cutthroat, Raging Mage, Reality Reaver, Sea Serpent, Tremendous Tyrant, True Dawnfire Asura, Wyrm.\nDurante Invasões:\nCaptain Jones."
+}

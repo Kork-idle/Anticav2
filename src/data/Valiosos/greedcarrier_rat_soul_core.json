@@ -1,0 +1,11 @@
+{
+  "id": "greedcarrier_rat_soul_core",
+  "name": "Greedcarrier Rat Soul Core",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Greedcarrier_Rat_Soul_Core.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d3/Greedcarrier_Rat_Soul_Core.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "10.00",
+  "droppedBy": "Greedcarrier Rat em sua forma Demoníaca."
+}

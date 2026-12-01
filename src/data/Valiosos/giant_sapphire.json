@@ -1,0 +1,11 @@
+{
+  "id": "giant_sapphire",
+  "name": "Giant Sapphire",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Giant_Sapphire.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7c/Giant_Sapphire.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.50",
+  "droppedBy": "Adventurer Group, Arbaziloth, Chagorz, Count Vlarkorth, Court Warlock, Drume, Goshnar's Malice, Izcandar the Banished, King Zelos, Lord Retro, Phosphorus, Scarlett Etzel, The Rootkraken, The Scourge of Oblivion, Timira the Many-Headed, Urmahlullu the Weakened."
+}

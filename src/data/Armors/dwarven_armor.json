@@ -1,0 +1,17 @@
+{
+  "id": "dwarven_armor",
+  "name": "Dwarven Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Dwarven_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2c/Dwarven_Armor.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "10",
+  "bonus": "Nenhum",
+  "protection": "Physical +5%",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "3",
+  "weight": "130.00",
+  "droppedBy": "Ninguém"
+}

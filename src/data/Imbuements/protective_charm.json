@@ -1,0 +1,11 @@
+{
+  "id": "protective_charm",
+  "name": "Protective Charm",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Protective_Charm.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fb/Protective_Charm.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.20",
+  "droppedBy": "Amazon, Valkyrie."
+}

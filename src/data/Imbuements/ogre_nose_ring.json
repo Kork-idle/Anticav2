@@ -1,0 +1,11 @@
+{
+  "id": "ogre_nose_ring",
+  "name": "Ogre Nose Ring",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Ogre_Nose_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/9b/Ogre_Nose_Ring.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "21.00",
+  "droppedBy": "Animated Ogre Brute, Animated Ogre Shaman, Ogre Brute, Ogre Rowdy, Ogre Ruffian, Ogre Sage, Ogre Savage, Ogre Shaman, Shaper Matriarch."
+}

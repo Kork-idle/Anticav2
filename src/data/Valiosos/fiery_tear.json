@@ -1,0 +1,11 @@
+{
+  "id": "fiery_tear",
+  "name": "Fiery Tear",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Fiery_Tear.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/ae/Fiery_Tear.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.75",
+  "droppedBy": "Magma Bubble, Bakragore."
+}

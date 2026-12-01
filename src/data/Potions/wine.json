@@ -1,0 +1,11 @@
+{
+  "id": "wine",
+  "name": "Wine",
+  "category": "potion",
+  "sprite": "assets/potions/Wine.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/15/Wine.gif",
+  "attributes": "Te deixa bêbado.",
+  "stackable": "",
+  "weight": "1.80",
+  "droppedBy": "Ninguém."
+}

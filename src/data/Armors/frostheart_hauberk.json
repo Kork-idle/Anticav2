@@ -1,0 +1,17 @@
+{
+  "id": "frostheart_hauberk",
+  "name": "Frostheart Hauberk",
+  "category": "armor",
+  "sprite": "assets/armors/Frostheart_Hauberk.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ec/Frostheart_Hauberk.gif",
+  "levelReq": "200",
+  "vocation": "Knights",
+  "armor": "18",
+  "bonus": "Axe Fighting +4",
+  "protection": "Ice +8%, Energy -8%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "145.00",
+  "droppedBy": "Ninguém"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "stone_of_wisdom",
+  "name": "Stone of Wisdom",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Stone_of_Wisdom.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/20/Stone_of_Wisdom.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "9.99",
+  "droppedBy": "Ninguém."
+}

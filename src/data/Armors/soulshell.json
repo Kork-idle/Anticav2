@@ -1,0 +1,17 @@
+{
+  "id": "soulshell",
+  "name": "Soulshell",
+  "category": "armor",
+  "sprite": "assets/armors/Soulshell.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fd/Soulshell.gif",
+  "levelReq": "400",
+  "vocation": "Paladins",
+  "armor": "18",
+  "bonus": "Distance Fighting +4",
+  "protection": "Physical +3%, Fire +15%",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "4",
+  "weight": "123.00",
+  "droppedBy": "Ninguém."
+}

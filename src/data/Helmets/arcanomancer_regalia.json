@@ -1,0 +1,17 @@
+{
+  "id": "arcanomancer_regalia",
+  "name": "Arcanomancer Regalia",
+  "category": "helmet",
+  "sprite": "assets/helmets/Arcanomancer_Regalia.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b1/Arcanomancer_Regalia.gif",
+  "levelReq": "400",
+  "vocation": "Sorcerers",
+  "armor": "9",
+  "bonus": "Magic Level +3",
+  "protection": "Physical +3%, Earth +7%",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "4",
+  "weight": "15.00",
+  "droppedBy": "Magma Bubble."
+}

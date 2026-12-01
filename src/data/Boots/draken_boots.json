@@ -1,0 +1,17 @@
+{
+  "id": "draken_boots",
+  "name": "Draken Boots",
+  "category": "boot",
+  "sprite": "assets/boots/Draken_Boots.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/86/Draken_Boots.gif",
+  "levelReq": "80",
+  "vocation": "Knights and Paladins",
+  "armor": "3",
+  "bonus": "Speed +15",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "2",
+  "weight": "25.00",
+  "droppedBy": "Draken Abomination, Draken Elite, Hatebreeder."
+}

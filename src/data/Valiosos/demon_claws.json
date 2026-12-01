@@ -1,0 +1,11 @@
+{
+  "id": "demon_claws",
+  "name": "Demon Claws",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Demon_Claws.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c5/Demon_Claws.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.40",
+  "droppedBy": "Arbaziloth"
+}

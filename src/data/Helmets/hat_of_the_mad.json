@@ -1,0 +1,17 @@
+{
+  "id": "hat_of_the_mad",
+  "name": "Hat of the Mad",
+  "category": "helmet",
+  "sprite": "assets/helmets/Hat_of_the_Mad.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c7/Hat_of_the_Mad.gif",
+  "levelReq": "0",
+  "vocation": "Sorcerers and Druids",
+  "armor": "3",
+  "bonus": "Magic Level +1",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "2",
+  "weight": "7.00",
+  "droppedBy": "Ninguém."
+}

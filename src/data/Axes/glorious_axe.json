@@ -1,0 +1,20 @@
+{
+  "id": "glorious_axe",
+  "name": "Glorious Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Glorious_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c0/Glorious_Axe.gif",
+  "levelReq": "30",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "40",
+  "elementalDamage": "Nenhum",
+  "defense": "23",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "95.00",
+  "droppedBy": "Bashmu, Enfeebled Silencer, Enraged Crystal Golem, Enslaved Dwarf, Infernal Phantom, Lumbering Carnivor, Mutated Tiger, Orewalker, Silencer, Stone Devourer, Werelion.\nDurante Invasões:\nFeroxa, Ghazbaran, Weakened Shlorg."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "the_dragon_spirit",
+  "name": "The Dragon Spirit",
+  "category": "shield",
+  "sprite": "assets/shields/The_Dragon_Spirit.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/75/The_Dragon_Spirit.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "26.02",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "elven_legs",
+  "name": "Elven Legs",
+  "category": "leg",
+  "sprite": "assets/legs/Elven_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c2/Elven_Legs.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "4",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "3",
+  "weight": "33.00",
+  "droppedBy": "Ravenous Hunger."
+}

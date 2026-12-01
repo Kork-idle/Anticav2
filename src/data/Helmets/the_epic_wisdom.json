@@ -1,0 +1,17 @@
+{
+  "id": "the_epic_wisdom",
+  "name": "The Epic Wisdom",
+  "category": "helmet",
+  "sprite": "assets/helmets/The_Epic_Wisdom.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/ce/The_Epic_Wisdom.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "8.05",
+  "droppedBy": "Ninguém."
+}

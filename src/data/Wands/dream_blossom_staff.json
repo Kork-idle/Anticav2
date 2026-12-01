@@ -1,0 +1,18 @@
+{
+  "id": "dream_blossom_staff",
+  "name": "Dream Blossom Staff",
+  "category": "wand",
+  "sprite": "assets/wands/Dream_Blossom_Staff.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/61/Dream_Blossom_Staff.gif",
+  "levelReq": "80",
+  "vocation": "Sorcerers and Druids",
+  "damageType": "Energy",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "70",
+  "slots": "2",
+  "tier": "2",
+  "weight": "32.00",
+  "droppedBy": "Boogy, Dark Faun, Mercurial Menace, Nymph, Pixie, Pooka, Sugar Mommy."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "soap",
+  "name": "Soap",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Soap.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b8/Soap.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.80",
+  "droppedBy": "Ratmiral Blackwhiskers."
+}

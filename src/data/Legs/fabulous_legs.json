@@ -1,0 +1,17 @@
+{
+  "id": "fabulous_legs",
+  "name": "Fabulous Legs",
+  "category": "leg",
+  "sprite": "assets/legs/Fabulous_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/60/Fabulous_Legs.gif",
+  "levelReq": "225",
+  "vocation": "Knights and Paladins",
+  "armor": "9",
+  "bonus": "Distance Fighting +2, Sword Fighting +2, Club Fighting +2, Axe Fighting +2",
+  "protection": "Physical +4%, Fire +2%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "3",
+  "weight": "55.00",
+  "droppedBy": "The Unwelcome, The Pale Worm"
+}

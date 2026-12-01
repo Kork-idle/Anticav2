@@ -1,0 +1,17 @@
+{
+  "id": "gearwheel_chain",
+  "name": "Gearwheel Chain",
+  "category": "amulet",
+  "sprite": "assets/amulets/Gearwheel_Chain.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/74/Gearwheel_Chain.gif",
+  "levelReq": "75",
+  "vocation": "Todas",
+  "armor": "3",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "10.00",
+  "droppedBy": "Control Tower, Glooth Bomb, Glooth Golem, Iks Yapunac, Rustheap Golem, Sir Leonard, Walker."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "envenomed_arrow",
+  "name": "Envenomed Arrow",
+  "category": "ammo",
+  "sprite": "assets/ammo/Envenomed_Arrow.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/90/Envenomed_Arrow.gif",
+  "levelReq": "70",
+  "attack": "27 Physical",
+  "elementalDamage": "27 Earth",
+  "weight": "0.70",
+  "droppedBy": "Adult Goanna, Armadile, Hideous Fungus, Ink Blob, Young Goanna."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "sphinx_tiara",
+  "name": "Sphinx Tiara",
+  "category": "helmet",
+  "sprite": "assets/helmets/Sphinx_Tiara.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/aa/Sphinx_Tiara.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "3.50",
+  "droppedBy": "Feral Sphinx, Sphinx."
+}

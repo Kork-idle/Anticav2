@@ -1,0 +1,20 @@
+{
+  "id": "leaf_star",
+  "name": "Leaf Star",
+  "category": "crossbow",
+  "sprite": "assets/crossbows/Leaf_Star.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/66/Leaf_Star.gif",
+  "levelReq": "60",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "range": "5",
+  "attack": "48",
+  "hitPercent": "0",
+  "bonus": "Nenhum",
+  "elementalDamage": "2 Earth",
+  "protection": "Nenhum",
+  "slots": "0",
+  "tier": "0",
+  "weight": "2.00",
+  "droppedBy": "Arctic Faun, Baleful Bunny, Boogy, Crazed Summer Rearguard, Dark Faun, Faun, Guard Captain Quaid, Pixie, Young Goanna."
+}

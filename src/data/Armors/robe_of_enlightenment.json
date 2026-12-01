@@ -1,0 +1,17 @@
+{
+  "id": "robe_of_enlightenment",
+  "name": "Robe of Enlightenment",
+  "category": "armor",
+  "sprite": "assets/armors/Robe_of_Enlightenment.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1d/Robe_of_Enlightenment.gif",
+  "levelReq": "150",
+  "vocation": "Monks",
+  "armor": "8",
+  "bonus": "Fist Fighting +3",
+  "protection": "Ice +4%",
+  "augments": "Forceful Uppercut -> -15s cooldown",
+  "slots": "1",
+  "tier": "1",
+  "weight": "24.00",
+  "droppedBy": "Ninguém."
+}

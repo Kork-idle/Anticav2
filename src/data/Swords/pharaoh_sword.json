@@ -1,0 +1,20 @@
+{
+  "id": "pharaoh_sword",
+  "name": "Pharaoh Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Pharaoh_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/85/Pharaoh_Sword.gif",
+  "levelReq": "45",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "41",
+  "elementalDamage": "Nenhum",
+  "defense": "23",
+  "defenseMod": "+2",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "3",
+  "weight": "52.00",
+  "droppedBy": "Dipthrah, Horestis."
+}

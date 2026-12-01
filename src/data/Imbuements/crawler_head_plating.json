@@ -1,0 +1,11 @@
+{
+  "id": "crawler_head_plating",
+  "name": "Crawler Head Plating",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Crawler_Head_Plating.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/be/Crawler_Head_Plating.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.65",
+  "droppedBy": "Crawler, Shadowstalker."
+}

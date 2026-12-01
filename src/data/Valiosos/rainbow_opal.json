@@ -1,0 +1,11 @@
+{
+  "id": "rainbow_opal",
+  "name": "Rainbow Opal",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Rainbow_Opal.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2d/Rainbow_Opal.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.75",
+  "droppedBy": "Desconhecido."
+}

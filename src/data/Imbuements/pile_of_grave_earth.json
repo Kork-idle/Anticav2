@@ -1,0 +1,11 @@
+{
+  "id": "pile_of_grave_earth",
+  "name": "Pile of Grave Earth",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Pile_of_Grave_Earth.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/65/Pile_of_Grave_Earth.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.98",
+  "droppedBy": "Ghoul, Gravedigger."
+}

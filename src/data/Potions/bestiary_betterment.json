@@ -1,0 +1,11 @@
+{
+  "id": "bestiary_betterment",
+  "name": "Bestiary Betterment",
+  "category": "potion",
+  "sprite": "assets/potions/Bestiary_Betterment.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/86/Bestiary_Betterment.gif",
+  "attributes": "Faz com que as mortes para o Bestiário contem duas vezes, por uma hora.",
+  "stackable": "",
+  "weight": "2.10",
+  "droppedBy": "Ninguém"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "terra_mantle",
+  "name": "Terra Mantle",
+  "category": "armor",
+  "sprite": "assets/armors/Terra_Mantle.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/37/Terra_Mantle.gif",
+  "levelReq": "50",
+  "vocation": "Sorcerers and Druids",
+  "armor": "11",
+  "bonus": "Nenhum",
+  "protection": "Earth +8%, Fire -8%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "22.50",
+  "droppedBy": "Adlerauge, Ancient Spawn of Morgathla, Askarak Lord, Askarak Prince, Banshee, Blightwalker, Bramble Wyrmling, Choking Fear, Cursed Book, Drume, Earth Overlord, Esmeralda, Exotic Cave Spider, Feral Werecrocodile, Fleshcrawler, Glooth Bandit, Glooth Brigand, Gorgo, Hideous Fungus, Humongous Fungus, Ink Blob, Ink Splash, Medusa, Raubritter Marksman, Rotten Golem, Scarlett Etzel, Spiky Carnivor.\nDurante Invasões:\nThe Evil Eye."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "crimson_sword_rashid",
+  "name": "Crimson Sword (Rashid)",
+  "category": "sword",
+  "sprite": "assets/swords/Crimson_Sword_(Rashid).gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3d/Crimson_Sword_%28Rashid%29.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "18",
+  "elementalDamage": "Nenhum",
+  "defense": "10",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "36.00",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "brass_legs",
+  "name": "Brass Legs",
+  "category": "leg",
+  "sprite": "assets/legs/Brass_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/0d/Brass_Legs.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "5",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "38.00",
+  "droppedBy": "Black Knight, Blood Crab, Deepsea Blood Crab, Orc Cult Fanatic, Orc Leader, Stalker, Tarantula, Undead Gladiator.\nDurante Invasões:\nWarlord Ruzad."
+}

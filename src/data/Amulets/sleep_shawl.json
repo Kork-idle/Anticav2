@@ -1,0 +1,17 @@
+{
+  "id": "sleep_shawl",
+  "name": "Sleep Shawl",
+  "category": "amulet",
+  "sprite": "assets/amulets/Sleep_Shawl.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/21/Sleep_Shawl.gif",
+  "levelReq": "180",
+  "vocation": "Paladins",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "4.30",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "crunor_idol",
+  "name": "Crunor Idol",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Crunor_Idol.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/ac/Crunor_Idol.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "6.50",
+  "droppedBy": "Alptramun, Malofur Mangrinder, Plagueroot."
+}

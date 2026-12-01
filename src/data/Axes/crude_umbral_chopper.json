@@ -1,0 +1,20 @@
+{
+  "id": "crude_umbral_chopper",
+  "name": "Crude Umbral Chopper",
+  "category": "axe",
+  "sprite": "assets/axes/Crude_Umbral_Chopper.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f9/Crude_Umbral_Chopper.gif",
+  "levelReq": "75",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "51",
+  "elementalDamage": "Nenhum",
+  "defense": "27",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "120.00",
+  "droppedBy": "Durante Invasões:\nGaz'Haragoth."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "norcferatu_fleshguards",
+  "name": "Norcferatu Fleshguards",
+  "category": "leg",
+  "sprite": "assets/legs/Norcferatu_Fleshguards.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/9e/Norcferatu_Fleshguards.gif",
+  "levelReq": "230",
+  "vocation": "Monks",
+  "armor": "5",
+  "bonus": "Fist Fighting +2",
+  "protection": "Death +4%",
+  "augments": "Greater Tiger Clash -> +2.5% critical hit chance, Greater Tiger Clash -> +10% critical extra damage",
+  "slots": "0",
+  "tier": "4",
+  "weight": "11.50",
+  "droppedBy": "Vladrukh."
+}

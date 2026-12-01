@@ -1,0 +1,15 @@
+{
+  "id": "book_of_lies",
+  "name": "Book of Lies",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Book_of_Lies.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/00/Book_of_Lies.gif",
+  "levelReq": "150",
+  "vocation": "Sorcerers and Druids",
+  "defense": "29",
+  "bonus": "Magic Level +4",
+  "protection": "Nenhuma.",
+  "slots": "1",
+  "weight": "24.00",
+  "droppedBy": "Lady Tenebris, Zamulosh."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "refined_stag_shield",
+  "name": "Refined Stag Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Refined_Stag_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d8/Refined_Stag_Shield.gif",
+  "levelReq": "350",
+  "vocation": "Knights",
+  "slots": "1",
+  "defense": "54",
+  "skillBonus": "Axe Fighting +2, Club Fighting +2, Sword Fighting +2",
+  "protection": "Physical +5%, Ice +12%",
+  "weight": "62.00",
+  "droppedBy": "Ninguém."
+}

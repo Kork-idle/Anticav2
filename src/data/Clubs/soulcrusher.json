@@ -1,0 +1,20 @@
+{
+  "id": "soulcrusher",
+  "name": "Soulcrusher",
+  "category": "club",
+  "sprite": "assets/clubs/Soulcrusher.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/93/Soulcrusher.gif",
+  "levelReq": "400",
+  "vocation": "Knights",
+  "hands": "Uma",
+  "attack": "6",
+  "elementalDamage": "46 Ice",
+  "defense": "33",
+  "defenseMod": "+3",
+  "bonus": "Club Fighting +5",
+  "modifiers": "Life Leech amount +5%, Mana Leech amount +3%",
+  "slots": "2",
+  "tier": "4",
+  "weight": "41.00",
+  "droppedBy": "Ninguém."
+}

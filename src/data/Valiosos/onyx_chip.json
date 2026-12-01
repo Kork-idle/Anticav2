@@ -1,0 +1,11 @@
+{
+  "id": "onyx_chip",
+  "name": "Onyx Chip",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Onyx_Chip.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f1/Onyx_Chip.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.20",
+  "droppedBy": "Adult Goanna, Ancient Spawn of Morgathla, Blight Mariner, Broken Shaper, Crusader, Darkfang, Diremaw, Gazer Spectre, Ghulosh, Gloom Maw, Gorzindel, Iks Aucar, Iks Churrascan, Iks Yapunac, Lion Hydra, Lokathmor, Mazzinor, Menacing Carnivor, Nibblemaw, Ogre Brute, Ogre Savage, Ogre Shaman, Pirat Mate, Razzagorn, Sharpclaw, Shulgrax, The Last Lore Keeper, The Source Of Corruption, Twisted Shaper, Wandering Pillar, Werelion, Young Goanna."
+}

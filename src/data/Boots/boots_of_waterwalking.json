@@ -1,0 +1,17 @@
+{
+  "id": "boots_of_waterwalking",
+  "name": "Boots of Waterwalking",
+  "category": "boot",
+  "sprite": "assets/boots/Boots_of_Waterwalking.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7e/Boots_of_Waterwalking.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "4",
+  "weight": "7.70",
+  "droppedBy": "Ninguém"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "verdant_ratbook",
+  "name": "Verdant Ratbook",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Verdant_Ratbook.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d9/Verdant_Ratbook.gif",
+  "levelReq": "150",
+  "vocation": "Druids",
+  "defense": "30",
+  "bonus": "Magic Level +3, Earth Magic Level +1",
+  "protection": "Physical +2%",
+  "slots": "1",
+  "weight": "18.00",
+  "droppedBy": "The Greedking."
+}

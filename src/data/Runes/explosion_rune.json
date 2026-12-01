@@ -1,0 +1,16 @@
+{
+  "id": "explosion_rune",
+  "name": "Explosion Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Explosion_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c6/Explosion_Rune.gif",
+  "spellWords": "adevo mas hur",
+  "vocation": "Druids, Sorcerers.",
+  "premiumOnly": "",
+  "levelToMake": "31",
+  "levelToUse": "31",
+  "magicLevelToUse": "6",
+  "manaToMake": "570",
+  "soulPoints": "4",
+  "effect": "Dano físico em área atingindo 9 sqm's."
+}

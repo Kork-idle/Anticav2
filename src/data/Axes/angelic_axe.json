@@ -1,0 +1,20 @@
+{
+  "id": "angelic_axe",
+  "name": "Angelic Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Angelic_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/be/Angelic_Axe.gif",
+  "levelReq": "45",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "44",
+  "elementalDamage": "Nenhum",
+  "defense": "24",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "56.00",
+  "droppedBy": "Humongous Fungus, Mutated Tiger, Weretiger.\nDurante Invasões:\nFeroxa (Mortal)."
+}

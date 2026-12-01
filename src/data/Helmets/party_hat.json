@@ -1,0 +1,17 @@
+{
+  "id": "party_hat",
+  "name": "Party Hat",
+  "category": "helmet",
+  "sprite": "assets/helmets/Party_Hat.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/42/Party_Hat.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "7.50",
+  "droppedBy": "Durante Eventos:\nAzure Frog, Badger, Bat, Bolfrim (Criatura), Bonelord, Crystal Spider, Deepling Guard, Deepling Scout, Deepling Spellsinger, Deepling Worker, Dire Penguin, Dragon, Dragon Lord, Dragon Lord Hatchling, Elder Bonelord, Frost Dragon, Frost Dragon Hatchling, Frost Giant, Frost Giantess, Frost Troll, Killer Caiman, Lancer Beetle, Lizard Chosen, Lizard High Guard, Lizard Legionnaire, Mutated Bat, Orchid Frog, Penguin, Polar Bear, Quara Constrictor, Quara Constrictor Scout, Quara Mantassin, Quara Mantassin Scout, Sandcrawler, Squirrel, Terror Bird, Tortoise, Winter Wolf, Yeti."
+}

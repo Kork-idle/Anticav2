@@ -1,0 +1,20 @@
+{
+  "id": "drakinata",
+  "name": "Drakinata",
+  "category": "axe",
+  "sprite": "assets/axes/Drakinata.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/9d/Drakinata.gif",
+  "levelReq": "60",
+  "vocation": "Todas",
+  "hands": "Duas",
+  "attack": "47",
+  "elementalDamage": "Nenhum",
+  "defense": "20",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "2",
+  "weight": "54.00",
+  "droppedBy": "Draken Warmaster, Ethershreck, Ghastly Dragon, Hatebreeder, Lizard Legionnaire, Soul of Dragonking Zyrtarch."
+}

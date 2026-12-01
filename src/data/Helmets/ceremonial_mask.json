@@ -1,0 +1,17 @@
+{
+  "id": "ceremonial_mask",
+  "name": "Ceremonial Mask",
+  "category": "helmet",
+  "sprite": "assets/helmets/Ceremonial_Mask.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e1/Ceremonial_Mask.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "9",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "4",
+  "weight": "40.00",
+  "droppedBy": "Ninguém"
+}

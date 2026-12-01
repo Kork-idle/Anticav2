@@ -1,0 +1,11 @@
+{
+  "id": "powerful_quara_scale_scroll",
+  "name": "Powerful Quara Scale Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Powerful_Quara_Scale_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f8/Powerful_Quara_Scale_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Powerful de Quara Scale (Proteção de Gelo).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "jade_conical_hat",
+  "name": "Jade Conical Hat",
+  "category": "helmet",
+  "sprite": "assets/helmets/Jade_Conical_Hat.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3e/Jade_Conical_Hat.gif",
+  "levelReq": "110",
+  "vocation": "Monks",
+  "armor": "5",
+  "bonus": "Fist Fighting +2",
+  "protection": "Ice +4%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "2",
+  "weight": "21.00",
+  "droppedBy": "Armadile, Lord of the Elements, Spirit Overlord."
+}

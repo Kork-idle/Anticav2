@@ -1,0 +1,17 @@
+{
+  "id": "magma_boots",
+  "name": "Magma Boots",
+  "category": "boot",
+  "sprite": "assets/boots/Magma_Boots.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/eb/Magma_Boots.gif",
+  "levelReq": "35",
+  "vocation": "Sorcerers and Druids",
+  "armor": "2",
+  "bonus": "Nenhum",
+  "protection": "Fire +5%, Ice -5%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "2",
+  "weight": "7.50",
+  "droppedBy": "Burning Gladiator, Crazed Summer Vanguard, Dragon Lord Hatchling, Feral Sphinx, Hellflayer, Hellhound, Honey Elemental, Infernalist, Lava Golem, Magma Crawler, Manticore, Massive Fire Elemental, Orc Warlord, Pirat Bombardier, Sphinx, Sulphider, The Souldespoiler, Wandering Pillar.\nDurante Invasões:\nWarlord Ruzad."
+}

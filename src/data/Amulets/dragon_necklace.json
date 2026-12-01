@@ -1,0 +1,17 @@
+{
+  "id": "dragon_necklace",
+  "name": "Dragon Necklace",
+  "category": "amulet",
+  "sprite": "assets/amulets/Dragon_Necklace.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b0/Dragon_Necklace.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "200",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Fire +8%",
+  "weight": "6.30",
+  "droppedBy": "Acolyte of the Cult, Burster Spectre, Crazed Summer Vanguard, Feral Sphinx, Hunter, Inkwing, Stalking Stalk, The Count Of The Core, The Duke Of The Depths, Lizard Commander.\nDurante Invasões:\nArthom the Hunter, Yakchal, Zushuka (Mortal).\nDurante Eventos:\nHaunted Dragon, Tazhadur."
+}

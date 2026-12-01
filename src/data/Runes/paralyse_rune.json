@@ -1,0 +1,16 @@
+{
+  "id": "paralyse_rune",
+  "name": "Paralyse Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Paralyse_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7e/Paralyse_Rune.gif",
+  "spellWords": "adana ani",
+  "vocation": "Druids",
+  "premiumOnly": "",
+  "levelToMake": "54",
+  "levelToUse": "54",
+  "magicLevelToUse": "18",
+  "manaToMake": "1400 (Irá gastar a mesma quantia de mana para paralisar o alvo)",
+  "soulPoints": "3",
+  "effect": "Paralisa o alvo."
+}

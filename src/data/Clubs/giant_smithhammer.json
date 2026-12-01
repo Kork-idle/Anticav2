@@ -1,0 +1,20 @@
+{
+  "id": "giant_smithhammer",
+  "name": "Giant Smithhammer",
+  "category": "club",
+  "sprite": "assets/clubs/Giant_Smithhammer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/ff/Giant_Smithhammer.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "24",
+  "elementalDamage": "Nenhum",
+  "defense": "14",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "68.00",
+  "droppedBy": "Ninguém."
+}

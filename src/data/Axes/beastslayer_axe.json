@@ -1,0 +1,20 @@
+{
+  "id": "beastslayer_axe",
+  "name": "Beastslayer Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Beastslayer_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fb/Beastslayer_Axe.gif",
+  "levelReq": "30",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "35",
+  "elementalDamage": "Nenhum",
+  "defense": "12",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "61.50",
+  "droppedBy": "Barbarian Bloodwalker, Choking Fear, Girtablilu Warrior, Glooth Bandit, Hellgorak, Horadron, Retching Horror, Thanatursus."
+}

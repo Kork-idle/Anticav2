@@ -1,0 +1,11 @@
+{
+  "id": "eye_of_the_chasm",
+  "name": "Eye of the Chasm",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Eye_of_the_Chasm.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c2/Eye_of_the_Chasm.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Thaian."
+}

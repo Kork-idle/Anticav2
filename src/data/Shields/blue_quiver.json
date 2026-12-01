@@ -1,0 +1,15 @@
+{
+  "id": "blue_quiver",
+  "name": "Blue Quiver",
+  "category": "shield",
+  "sprite": "assets/shields/Blue_Quiver.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/63/Blue_Quiver.gif",
+  "levelReq": "0",
+  "vocation": "Paladins",
+  "slots": "0",
+  "defense": "",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "17.00",
+  "droppedBy": "Ninguém."
+}

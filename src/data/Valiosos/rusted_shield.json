@@ -1,0 +1,11 @@
+{
+  "id": "rusted_shield",
+  "name": "Rusted Shield",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Rusted_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8d/Rusted_Shield.gif",
+  "attributes": "Pode-se desenferrujar.",
+  "stackable": "",
+  "weight": "65.00",
+  "droppedBy": "Ghulosh, Gorzindel, Lokathmor, The Baron from Below, The Duke Of The Depths."
+}

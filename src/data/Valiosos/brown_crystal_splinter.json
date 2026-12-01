@@ -1,0 +1,11 @@
+{
+  "id": "brown_crystal_splinter",
+  "name": "Brown Crystal Splinter",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Brown_Crystal_Splinter.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/5a/Brown_Crystal_Splinter.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.10",
+  "droppedBy": "Choking Fear, Crystalcrusher, Drillworm, Enslaved Dwarf, Frazzlemaw, Gazer Spectre, Guzzlemaw, Iks Aucar, Iks Churrascan, Iks Yapunac, Ironblight, Lost Berserker, Magma Crawler, Norcferatu Heartless, Orc Cultist, Orclops Doomhauler, Orclops Ravager, Omnivora, Reflection Of Mawhawk, Rhindeer, Spiky Carnivor, Varnished Diremaw, Vulcongra, Weeper, Werehyaena Shaman, Zamulosh.\nDurante Invasões:\nFeroxa (Mortal), Gaz'Haragoth, Sight of Surrender."
+}

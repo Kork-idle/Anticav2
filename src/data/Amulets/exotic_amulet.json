@@ -1,0 +1,17 @@
+{
+  "id": "exotic_amulet",
+  "name": "Exotic Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Exotic_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ef/Exotic_Amulet.gif",
+  "levelReq": "180",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Physical +4%, Earth +5%",
+  "weight": "7.30",
+  "droppedBy": "Ratmiral Blackwhiskers."
+}

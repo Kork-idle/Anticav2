@@ -1,0 +1,15 @@
+{
+  "id": "soil_rat_quiver",
+  "name": "Soil Rat Quiver",
+  "category": "shield",
+  "sprite": "assets/shields/Soil_Rat_Quiver.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/75/Soil_Rat_Quiver.gif",
+  "levelReq": "150",
+  "vocation": "Paladins",
+  "slots": "0",
+  "defense": "",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "17.50",
+  "droppedBy": "The Greedking."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rotten_demonbone",
+  "name": "Rotten Demonbone",
+  "category": "club",
+  "sprite": "assets/clubs/Rotten_Demonbone.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/07/Rotten_Demonbone.gif",
+  "levelReq": "80",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "46",
+  "elementalDamage": "Nenhum",
+  "defense": "40",
+  "defenseMod": "-1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "3",
+  "weight": "180.00",
+  "droppedBy": "Lokathmor."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "demonbone_amulet",
+  "name": "Demonbone Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Demonbone_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/35/Demonbone_Amulet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "6.90",
+  "droppedBy": "Arbaziloth, Falcon Knight, Hellfire Fighter, Hellflayer, Hellgorak, Juggernaut, Lokathmor, Morguthis, Preceptor Lazare, Prince Drazzak, Shulgrax, Spectre.\nDurante Invasões:\nThe Imperor."
+}

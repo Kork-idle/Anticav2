@@ -1,0 +1,17 @@
+{
+  "id": "ranger_s_cloak",
+  "name": "Ranger's Cloak",
+  "category": "armor",
+  "sprite": "assets/armors/Ranger's_Cloak.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/42/Ranger%27s_Cloak.gif",
+  "levelReq": "0",
+  "vocation": "Paladins",
+  "armor": "7",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "48.00",
+  "droppedBy": "Corrupted Skeleton, The Corruptor, Corrupted Ghost, Muglex Clan Footman e Muglex Clan Assassin."
+}

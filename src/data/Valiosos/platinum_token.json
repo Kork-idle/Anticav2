@@ -1,0 +1,11 @@
+{
+  "id": "platinum_token",
+  "name": "Platinum Token",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Platinum_Token.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/30/Platinum_Token.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.20",
+  "droppedBy": "Ninguém."
+}

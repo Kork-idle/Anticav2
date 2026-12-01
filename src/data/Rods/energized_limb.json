@@ -1,0 +1,18 @@
+{
+  "id": "energized_limb",
+  "name": "Energized Limb",
+  "category": "rod",
+  "sprite": "assets/rods/Energized_Limb.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a7/Energized_Limb.gif",
+  "levelReq": "180",
+  "vocation": "Sorcerers and Druids",
+  "damageType": "Fire",
+  "bonus": "Magic Level +1",
+  "protection": "Energy +10%",
+  "modifiers": "Nenhum",
+  "averageDamage": "98",
+  "slots": "2",
+  "tier": "3",
+  "weight": "27.00",
+  "droppedBy": "Maxxenius."
+}

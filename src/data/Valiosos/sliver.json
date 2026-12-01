@@ -1,0 +1,11 @@
+{
+  "id": "sliver",
+  "name": "Sliver",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Sliver.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/26/Sliver.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.10",
+  "droppedBy": "Todas as criaturas demoníacas."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "shoulder_plate",
+  "name": "Shoulder Plate",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Shoulder_Plate.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/32/Shoulder_Plate.gif",
+  "levelReq": "180",
+  "vocation": "Sorcerers and Druids",
+  "defense": "34",
+  "bonus": "Magic Level +3",
+  "protection": "Earth +6%, Physical +2%",
+  "slots": "1",
+  "weight": "35.00",
+  "droppedBy": "Malofur Mangrinder."
+}

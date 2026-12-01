@@ -1,0 +1,17 @@
+{
+  "id": "mystic_turban",
+  "name": "Mystic Turban",
+  "category": "helmet",
+  "sprite": "assets/helmets/Mystic_Turban.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/9c/Mystic_Turban.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "8.50",
+  "droppedBy": "Blood Hand, Blood Priest, Blue Djinn, Dawnfire Asura, Efreet, Fahim the Wise, Green Djinn, Ice Witch, Marid, Merikh the Slaughterer, Necromancer, Necropharus, Shadow Pupil, True Dawnfire Asura.\nDurante Invasões:\nZushuka (Mortal)."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "tea",
+  "name": "Tea",
+  "category": "potion",
+  "sprite": "assets/potions/Tea.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/65/Tea.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.80",
+  "droppedBy": "Ninguém."
+}

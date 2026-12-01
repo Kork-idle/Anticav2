@@ -1,0 +1,17 @@
+{
+  "id": "corrupted_moonsilver_flamestrider",
+  "name": "Corrupted Moonsilver Flamestrider",
+  "category": "leg",
+  "sprite": "assets/legs/Corrupted_Moonsilver_Flamestrider.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2a/Corrupted_Moonsilver_Flamestrider.gif",
+  "levelReq": "700",
+  "vocation": "Sorcerers",
+  "armor": "12",
+  "bonus": "Magic Level +4",
+  "protection": "Ice +9%, Holy +4%",
+  "augments": "Death Echo -> +8% critical extra damage",
+  "slots": "0",
+  "tier": "4",
+  "weight": "35.20",
+  "droppedBy": "Banner's Nemesis."
+}

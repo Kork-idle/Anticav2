@@ -1,0 +1,20 @@
+{
+  "id": "life_preserver",
+  "name": "Life Preserver",
+  "category": "club",
+  "sprite": "assets/clubs/Life_Preserver.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c8/Life_Preserver.gif",
+  "levelReq": "15",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "27",
+  "elementalDamage": "Nenhum",
+  "defense": "19",
+  "defenseMod": "+2",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "1",
+  "weight": "46.00",
+  "droppedBy": "Ancient Lion Knight, Corym Charlatan, Corym Skirmisher, Corym Vanguard, Werehyaena."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "shield_of_endless_search",
+  "name": "Shield of Endless Search",
+  "category": "shield",
+  "sprite": "assets/shields/Shield_of_Endless_Search.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/5c/Shield_of_Endless_Search.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "11.00",
+  "droppedBy": "Ninguém."
+}

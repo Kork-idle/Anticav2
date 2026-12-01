@@ -1,0 +1,20 @@
+{
+  "id": "silver_mace",
+  "name": "Silver Mace",
+  "category": "club",
+  "sprite": "assets/clubs/Silver_Mace.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fc/Silver_Mace.gif",
+  "levelReq": "45",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "41",
+  "elementalDamage": "Nenhum",
+  "defense": "30",
+  "defenseMod": "+2",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "3",
+  "weight": "67.00",
+  "droppedBy": "Ninguém.\nDurante Invasões:\nCountess Sorrow."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stag_boots",
+  "name": "Stag Boots",
+  "category": "boot",
+  "sprite": "assets/boots/Stag_Boots.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2a/Stag_Boots.gif",
+  "levelReq": "350",
+  "vocation": "Druids",
+  "armor": "2",
+  "bonus": "Earth Magic Level +1, Magic Level +1",
+  "protection": "Energy +8%",
+  "augments": "Terra Wave -> +6.5% critical extra damage",
+  "slots": "1",
+  "tier": "4",
+  "weight": "14.00",
+  "droppedBy": "Court Warlock."
+}

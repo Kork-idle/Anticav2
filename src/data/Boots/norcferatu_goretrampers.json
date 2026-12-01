@@ -1,0 +1,17 @@
+{
+  "id": "norcferatu_goretrampers",
+  "name": "Norcferatu Goretrampers",
+  "category": "boot",
+  "sprite": "assets/boots/Norcferatu_Goretrampers.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ea/Norcferatu_Goretrampers.gif",
+  "levelReq": "270",
+  "vocation": "Knights",
+  "armor": "3",
+  "bonus": "Speed +15",
+  "protection": "Physical +5%, Earth +5%",
+  "augments": "Brutal Strike -> +33% base damage",
+  "slots": "1",
+  "tier": "4",
+  "weight": "12.50",
+  "droppedBy": "Vladrukh."
+}

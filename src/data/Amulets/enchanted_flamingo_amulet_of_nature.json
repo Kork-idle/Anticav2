@@ -1,0 +1,17 @@
+{
+  "id": "enchanted_flamingo_amulet_of_nature",
+  "name": "Enchanted Flamingo Amulet of Nature",
+  "category": "amulet",
+  "sprite": "assets/amulets/Enchanted_Flamingo_Amulet_of_Nature.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e8/Enchanted_Flamingo_Amulet_of_Nature.gif",
+  "levelReq": "270",
+  "vocation": "Druids",
+  "armor": "3",
+  "charges": "-",
+  "durationMin": "180",
+  "attributes": "Nenhum.",
+  "bonus": "Magic Level +3, Ice Magic Level +1",
+  "protection": "Physical +3%, Fire +11%",
+  "weight": "4.30",
+  "droppedBy": "The Moonsnow Magnolia."
+}

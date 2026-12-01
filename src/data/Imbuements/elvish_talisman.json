@@ -1,0 +1,11 @@
+{
+  "id": "elvish_talisman",
+  "name": "Elvish Talisman",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Elvish_Talisman.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a4/Elvish_Talisman.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.10",
+  "droppedBy": "Crazed Summer Rearguard, Elf, Elf Arcanist, Elf Overseer, Elf Scout, Firestarter, Soul-Broken Harbinger.\nDurante Invasões:\nDharalion."
+}

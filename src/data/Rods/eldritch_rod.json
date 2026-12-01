@@ -1,0 +1,18 @@
+{
+  "id": "eldritch_rod",
+  "name": "Eldritch Rod",
+  "category": "rod",
+  "sprite": "assets/rods/Eldritch_Rod.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bd/Eldritch_Rod.gif",
+  "levelReq": "250",
+  "vocation": "Druids",
+  "damageType": "Ice",
+  "bonus": "Magic Level +2, Healing Magic Level +2",
+  "protection": "Earth +4%",
+  "modifiers": "Nenhum",
+  "averageDamage": "85-105",
+  "slots": "2",
+  "tier": "4",
+  "weight": "35.00",
+  "droppedBy": "The Brainstealer."
+}

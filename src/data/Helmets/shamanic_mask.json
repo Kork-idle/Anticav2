@@ -1,0 +1,17 @@
+{
+  "id": "shamanic_mask",
+  "name": "Shamanic Mask",
+  "category": "helmet",
+  "sprite": "assets/helmets/Shamanic_Mask.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/40/Shamanic_Mask.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "4",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "2",
+  "weight": "31.00",
+  "droppedBy": "Ogre Brute, Ogre Savage, Ogre Shaman."
+}

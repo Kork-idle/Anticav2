@@ -1,0 +1,20 @@
+{
+  "id": "amber_staff",
+  "name": "Amber Staff",
+  "category": "club",
+  "sprite": "assets/clubs/Amber_Staff.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/77/Amber_Staff.gif",
+  "levelReq": "40",
+  "vocation": "Todas",
+  "hands": "Duas",
+  "attack": "43",
+  "elementalDamage": "Nenhum",
+  "defense": "25",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "2",
+  "weight": "35.00",
+  "droppedBy": "Adept of the Cult, Amenef The Burning, Crypt Construct, Darklight Emitter, Enlightened of the Cult, Fleshcrawler, Hellhound, Juvenile Bashmu, Outburst, Ragiaz, Rupture, Sulphider, The Count Of The Core, World Devourer."
+}

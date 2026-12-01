@@ -1,0 +1,20 @@
+{
+  "id": "ruthless_axe",
+  "name": "Ruthless Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Ruthless_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c2/Ruthless_Axe.gif",
+  "levelReq": "75",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "50",
+  "elementalDamage": "Nenhum",
+  "defense": "15",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "58.00",
+  "droppedBy": "Anomaly, Crypt Warrior, Hellhound, Kerberos, Rupture, Shulgrax, Skeleton Elite Warrior, Tarbaz, The Enraged Thorn Knight.\nDurante Invasões:\nGhazbaran."
+}

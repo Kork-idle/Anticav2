@@ -1,0 +1,11 @@
+{
+  "id": "mooh_tah_shell",
+  "name": "Mooh'tah Shell",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Mooh'tah_Shell.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b2/Mooh%27tah_Shell.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "5.00",
+  "droppedBy": "Moohtant Wallbreaker, Mooh'Tah Warrior."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "gnome_sword",
+  "name": "Gnome Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Gnome_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4d/Gnome_Sword.gif",
+  "levelReq": "250",
+  "vocation": "Knights",
+  "hands": "Uma",
+  "attack": "10",
+  "elementalDamage": "42 Energy",
+  "defense": "29",
+  "defenseMod": "+3",
+  "bonus": "Sword Fighting +1",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "3",
+  "weight": "85.00",
+  "droppedBy": "The Baron from Below, The Count Of The Core, The Duke Of The Depths."
+}

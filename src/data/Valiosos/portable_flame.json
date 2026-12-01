@@ -1,0 +1,11 @@
+{
+  "id": "portable_flame",
+  "name": "Portable Flame",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Portable_Flame.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/eb/Portable_Flame.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.15",
+  "droppedBy": "Magma Bubble."
+}

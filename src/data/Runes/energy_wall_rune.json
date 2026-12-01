@@ -1,0 +1,16 @@
+{
+  "id": "energy_wall_rune",
+  "name": "Energy Wall Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Energy_Wall_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1e/Energy_Wall_Rune.gif",
+  "spellWords": "adevo mas grav vis",
+  "vocation": "Druids, Sorcerers",
+  "premiumOnly": "",
+  "levelToMake": "41",
+  "levelToUse": "41",
+  "magicLevelToUse": "9",
+  "manaToMake": "1000",
+  "soulPoints": "5",
+  "effect": "Cria uma barreira de 1x7 de Energy Fields."
+}

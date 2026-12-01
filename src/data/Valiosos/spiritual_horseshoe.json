@@ -1,0 +1,11 @@
+{
+  "id": "spiritual_horseshoe",
+  "name": "Spiritual Horseshoe",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Spiritual_Horseshoe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/5c/Spiritual_Horseshoe.gif",
+  "attributes": "Doma uma criatura específica.",
+  "stackable": "",
+  "weight": "1.20",
+  "droppedBy": "Bakragore, Chagorz, Ichgahal, Murcion, Vemiath."
+}

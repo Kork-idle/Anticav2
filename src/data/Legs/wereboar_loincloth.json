@@ -1,0 +1,17 @@
+{
+  "id": "wereboar_loincloth",
+  "name": "Wereboar Loincloth",
+  "category": "leg",
+  "sprite": "assets/legs/Wereboar_Loincloth.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e0/Wereboar_Loincloth.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "6",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "13.00",
+  "droppedBy": "Bloodback, Wereboar.\nDurante Invasões:\nFeroxa (Mortal), Owin (Criatura)."
+}

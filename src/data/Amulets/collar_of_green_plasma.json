@@ -1,0 +1,17 @@
+{
+  "id": "collar_of_green_plasma",
+  "name": "Collar of Green Plasma",
+  "category": "amulet",
+  "sprite": "assets/amulets/Collar_of_Green_Plasma.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e5/Collar_of_Green_Plasma.gif",
+  "levelReq": "150",
+  "vocation": "Sorcerers and Druids",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "30",
+  "attributes": "Regeneração rápida.",
+  "bonus": "Magic Level +3",
+  "protection": "Nenhuma.",
+  "weight": "5.00",
+  "droppedBy": "Adventurer Group, Ahau, Alptramun, Arachnophobica, Dread Intruder, Eradicator, Izcandar the Banished, King Zelos, Malofur Mangrinder, Maxxenius, Outburst, Plagueroot, Reality Reaver, Rhindeer, Sparkion, The Nightmare Beast, Tropical Desolator.\nDurante Eventos:\nThe Percht Queen."
+}

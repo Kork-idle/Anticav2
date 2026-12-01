@@ -1,0 +1,15 @@
+{
+  "id": "crude_umbral_spellbook",
+  "name": "Crude Umbral Spellbook",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Crude_Umbral_Spellbook.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/50/Crude_Umbral_Spellbook.gif",
+  "levelReq": "75",
+  "vocation": "Sorcerers and Druids",
+  "defense": "23",
+  "bonus": "Magic Level +1",
+  "protection": "Earth +2%, Energy +2%, Fire +2%, Ice +2%",
+  "slots": "0",
+  "weight": "40.00",
+  "droppedBy": "Lady Tenebris.\nDurante Invasões:\nGaz'Haragoth."
+}

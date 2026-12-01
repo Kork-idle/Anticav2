@@ -1,0 +1,15 @@
+{
+  "id": "meat_shield",
+  "name": "Meat Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Meat_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/5c/Meat_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "13",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "5.00",
+  "droppedBy": "Doctor Perhaps."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "sandals",
+  "name": "Sandals",
+  "category": "boot",
+  "sprite": "assets/boots/Sandals.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/af/Sandals.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "1",
+  "weight": "6.00",
+  "droppedBy": "Dark Monk, Elf Arcanist, Elf Scout, Monk.\nDurante Invasões:\nFernfang."
+}

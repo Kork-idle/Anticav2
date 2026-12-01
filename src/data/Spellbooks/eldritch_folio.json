@@ -1,0 +1,15 @@
+{
+  "id": "eldritch_folio",
+  "name": "Eldritch Folio",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Eldritch_Folio.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/75/Eldritch_Folio.gif",
+  "levelReq": "300",
+  "vocation": "Sorcerers",
+  "defense": "34",
+  "bonus": "Magic Level +4, Death Magic Level +1",
+  "protection": "Earth +6%",
+  "slots": "1",
+  "weight": "28.00",
+  "droppedBy": "The Brainstealer."
+}

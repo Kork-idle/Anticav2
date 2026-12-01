@@ -1,0 +1,17 @@
+{
+  "id": "white_dress",
+  "name": "White Dress",
+  "category": "armor",
+  "sprite": "assets/armors/White_Dress.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/38/White_Dress.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "24.00",
+  "droppedBy": "Ninguém"
+}

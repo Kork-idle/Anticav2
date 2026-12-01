@@ -1,0 +1,11 @@
+{
+  "id": "flames_of_the_percht_queen",
+  "name": "Flames of the Percht Queen",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Flames_of_the_Percht_Queen.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f4/Flames_of_the_Percht_Queen.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Durante Eventos:\nThe Percht Queen."
+}

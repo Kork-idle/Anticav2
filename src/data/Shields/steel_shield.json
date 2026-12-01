@@ -1,0 +1,15 @@
+{
+  "id": "steel_shield",
+  "name": "Steel Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Steel_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/17/Steel_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "28",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "69.00",
+  "droppedBy": "Assassin, Bonelord, Braindeath, Crypt Defiler, Dragon, Elder Bonelord, Gladiator, Grave Robber, Nomad, Pirate Cutthroat, Plaguesmith, Wild Warrior.\nDurante Invasões:\nGrorlam, Rukor Zad, The Evil Eye."
+}

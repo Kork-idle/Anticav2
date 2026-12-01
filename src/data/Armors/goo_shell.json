@@ -1,0 +1,17 @@
+{
+  "id": "goo_shell",
+  "name": "Goo Shell",
+  "category": "armor",
+  "sprite": "assets/armors/Goo_Shell.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/20/Goo_Shell.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "12",
+  "bonus": "Nenhum",
+  "protection": "Earth +2%, Fire -2%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "3",
+  "weight": "58.00",
+  "droppedBy": "Durante Invasões:\nWeakened Shlorg."
+}

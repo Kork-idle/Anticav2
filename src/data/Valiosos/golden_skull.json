@@ -1,0 +1,11 @@
+{
+  "id": "golden_skull",
+  "name": "Golden Skull",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Golden_Skull.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/9a/Golden_Skull.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "4.30",
+  "droppedBy": "Tentugly's Head, Rotrender."
+}

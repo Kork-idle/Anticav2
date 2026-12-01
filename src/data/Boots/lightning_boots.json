@@ -1,0 +1,17 @@
+{
+  "id": "lightning_boots",
+  "name": "Lightning Boots",
+  "category": "boot",
+  "sprite": "assets/boots/Lightning_Boots.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/46/Lightning_Boots.gif",
+  "levelReq": "35",
+  "vocation": "Sorcerers and Druids",
+  "armor": "2",
+  "bonus": "Nenhum",
+  "protection": "Energy +5%, Earth -5%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "2",
+  "weight": "7.50",
+  "droppedBy": "Burning Gladiator, Cursed Prospector, Elder Wyrm, Lich, Juvenile Bashmu, Mazzinor, Mercurial Menace, Phosphorus, Pirat Bombardier, Prince Drazzak, War Golem.\nDurante Invasões:\nOmrafir."
+}

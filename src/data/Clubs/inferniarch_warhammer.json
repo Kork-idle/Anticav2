@@ -1,0 +1,20 @@
+{
+  "id": "inferniarch_warhammer",
+  "name": "Inferniarch Warhammer",
+  "category": "club",
+  "sprite": "assets/clubs/Inferniarch_Warhammer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e5/Inferniarch_Warhammer.gif",
+  "levelReq": "300",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "8",
+  "elementalDamage": "48 Ice",
+  "defense": "33",
+  "defenseMod": "0",
+  "bonus": "Club Fighting +4",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "4",
+  "weight": "86.00",
+  "droppedBy": "Arbaziloth."
+}

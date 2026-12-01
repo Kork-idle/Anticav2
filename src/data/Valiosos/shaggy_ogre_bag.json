@@ -1,0 +1,11 @@
+{
+  "id": "shaggy_ogre_bag",
+  "name": "Shaggy Ogre Bag",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Shaggy_Ogre_Bag.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ea/Shaggy_Ogre_Bag.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "8.00",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "antidote_potion",
+  "name": "Antidote Potion",
+  "category": "potion",
+  "sprite": "assets/potions/Antidote_Potion.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/54/Antidote_Potion.gif",
+  "attributes": "Cura poison.",
+  "stackable": "",
+  "weight": "2.65",
+  "droppedBy": "Ninguém."
+}

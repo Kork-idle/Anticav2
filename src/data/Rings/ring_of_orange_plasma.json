@@ -1,0 +1,17 @@
+{
+  "id": "ring_of_orange_plasma",
+  "name": "Ring of Orange Plasma",
+  "category": "ring",
+  "sprite": "assets/rings/Ring_of_Orange_Plasma.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b1/Ring_of_Orange_Plasma.gif",
+  "levelReq": "100",
+  "vocation": "Monks",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "30",
+  "attributes": "Nenhum.",
+  "bonus": "Fist Fighting +3, Magic Level +1",
+  "protection": "Physical +2%",
+  "weight": "0.90",
+  "droppedBy": "Barbarian Skullhunter, Brain Squid, Breach Brood, Burster, Distorted Phantom, Dread Intruder, Feral Werecrocodile, Iks Pututu, Monk's Apparition, Raubritter Skirmisher, Reality Reaver, Sorcerer's Apparition, Sparkion, White Weretiger."
+}

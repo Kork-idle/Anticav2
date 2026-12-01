@@ -1,0 +1,11 @@
+{
+  "id": "blue_crystal_splinter",
+  "name": "Blue Crystal Splinter",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Blue_Crystal_Splinter.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7b/Blue_Crystal_Splinter.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.10",
+  "droppedBy": "Bluebeak, Brain Squid, Breach Brood, Burster, Choking Fear, Cliff Strider, Crystalcrusher, Dread Intruder, Drillworm, Enraged Crystal Golem, Feversleep, Instable Sparkion, Lost Berserker, Malvaroth, Misguided Thief, Norcferatu Heartless, Omnivora, Orewalker, Reality Reaver, Reflection Of Mawhawk, Shiversleep, Sparkion, Spiky Carnivor, Stabilizing Dread Intruder, Terrorsleep, Wrathful Archivist, Young Goanna, Zamulosh.\nDurante Invasões:\nFeroxa (Mortal), Gaz'Haragoth, Mawhawk, Sight of Surrender."
+}

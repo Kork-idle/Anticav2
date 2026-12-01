@@ -1,0 +1,15 @@
+{
+  "id": "eldritch_tome",
+  "name": "Eldritch Tome",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Eldritch_Tome.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f8/Eldritch_Tome.gif",
+  "levelReq": "300",
+  "vocation": "Druids",
+  "defense": "34",
+  "bonus": "Magic Level +4, Earth Magic Level +1",
+  "protection": "Fire +6%",
+  "slots": "1",
+  "weight": "26.00",
+  "droppedBy": "The Brainstealer."
+}

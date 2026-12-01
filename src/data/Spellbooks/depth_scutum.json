@@ -1,0 +1,15 @@
+{
+  "id": "depth_scutum",
+  "name": "Depth Scutum",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Depth_Scutum.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f4/Depth_Scutum.gif",
+  "levelReq": "120",
+  "vocation": "Sorcerers and Druids",
+  "defense": "33",
+  "bonus": "Magic Level +2",
+  "protection": "Nenhuma.",
+  "slots": "1",
+  "weight": "30.00",
+  "droppedBy": "Ancient Spawn of Morgathla, Obujos, Reflection Of Obujos."
+}

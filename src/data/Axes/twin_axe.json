@@ -1,0 +1,20 @@
+{
+  "id": "twin_axe",
+  "name": "Twin Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Twin_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a8/Twin_Axe.gif",
+  "levelReq": "50",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "45",
+  "elementalDamage": "Nenhum",
+  "defense": "24",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "3",
+  "weight": "64.00",
+  "droppedBy": "Rahemos, Horestis.\nDurante Invasões:\nGhazbaran."
+}

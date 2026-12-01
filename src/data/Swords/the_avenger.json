@@ -1,0 +1,20 @@
+{
+  "id": "the_avenger",
+  "name": "The Avenger",
+  "category": "sword",
+  "sprite": "assets/swords/The_Avenger.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c1/The_Avenger.gif",
+  "levelReq": "75",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "50",
+  "elementalDamage": "Nenhum",
+  "defense": "38",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "64.00",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "leather_armor",
+  "name": "Leather Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Leather_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/0d/Leather_Armor.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "4",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "60.00",
+  "droppedBy": "Dworc Fleshhunter, Dworc Venomsniper, Dworc Voodoomaster, Goblin, Goblin Assassin, Goblin Leader, Goblin Scavenger, Mountain Troll, Muglex Clan Assassin, Muglex Clan Footman, Muglex Clan Scavenger.\nDurante Invasões:\nOodok Witchmaster."
+}

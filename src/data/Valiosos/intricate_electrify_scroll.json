@@ -1,0 +1,11 @@
+{
+  "id": "intricate_electrify_scroll",
+  "name": "Intricate Electrify Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Intricate_Electrify_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/33/Intricate_Electrify_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Intricate de Electrify (Dano de Energia).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

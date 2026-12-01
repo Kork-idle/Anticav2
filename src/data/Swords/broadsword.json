@@ -1,0 +1,20 @@
+{
+  "id": "broadsword",
+  "name": "Broadsword",
+  "category": "sword",
+  "sprite": "assets/swords/Broadsword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/87/Broadsword.gif",
+  "levelReq": "0",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "26",
+  "elementalDamage": "Nenhum",
+  "defense": "23",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "1",
+  "weight": "52.50",
+  "droppedBy": "Afflicted Strider, Dragon, Orc Leader, Renegade Orc."
+}

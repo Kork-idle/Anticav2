@@ -1,0 +1,12 @@
+{
+  "id": "burst_arrow",
+  "name": "Burst Arrow",
+  "category": "ammo",
+  "sprite": "assets/ammo/Burst_Arrow.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bd/Burst_Arrow.gif",
+  "levelReq": "0",
+  "attack": "27",
+  "elementalDamage": "Nenhum",
+  "weight": "0.90",
+  "droppedBy": "Destroyer, Dragon, Elf Scout, Hunter, Omruc, Wyrm, Infernoid Soul, Infernoid Spiritual.\nDurante Invasões:\nArthom the Hunter."
+}

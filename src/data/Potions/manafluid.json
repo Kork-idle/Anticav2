@@ -1,0 +1,11 @@
+{
+  "id": "manafluid",
+  "name": "Manafluid",
+  "category": "potion",
+  "sprite": "assets/potions/Manafluid.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bd/Manafluid.gif",
+  "attributes": "Restaura de 50 a 150 de mana por vial.",
+  "stackable": "",
+  "weight": "1.80",
+  "droppedBy": "Ninguém."
+}

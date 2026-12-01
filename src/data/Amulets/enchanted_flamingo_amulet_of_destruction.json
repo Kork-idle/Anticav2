@@ -1,0 +1,17 @@
+{
+  "id": "enchanted_flamingo_amulet_of_destruction",
+  "name": "Enchanted Flamingo Amulet of Destruction",
+  "category": "amulet",
+  "sprite": "assets/amulets/Enchanted_Flamingo_Amulet_of_Destruction.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1a/Enchanted_Flamingo_Amulet_of_Destruction.gif",
+  "levelReq": "270",
+  "vocation": "Sorcerers",
+  "armor": "3",
+  "charges": "-",
+  "durationMin": "180",
+  "attributes": "Nenhum.",
+  "bonus": "Magic Level +3, Energy Magic Level +1",
+  "protection": "Physical +3%, Fire +11%",
+  "weight": "4.70",
+  "droppedBy": "The Moonsnow Magnolia."
+}

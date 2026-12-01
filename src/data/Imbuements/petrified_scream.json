@@ -1,0 +1,11 @@
+{
+  "id": "petrified_scream",
+  "name": "Petrified Scream",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Petrified_Scream.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/0f/Petrified_Scream.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.50",
+  "droppedBy": "Banshee."
+}

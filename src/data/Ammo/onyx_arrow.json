@@ -1,0 +1,12 @@
+{
+  "id": "onyx_arrow",
+  "name": "Onyx Arrow",
+  "category": "ammo",
+  "sprite": "assets/ammo/Onyx_Arrow.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3f/Onyx_Arrow.gif",
+  "levelReq": "40",
+  "attack": "38",
+  "elementalDamage": "Nenhum",
+  "weight": "0.70",
+  "droppedBy": "Demodras, Falcon Knight, Falcon Paladin, Golgordan, Grand Chaplain Gaunder, Grand Commander Soeren, Juggernaut, Latrivan, Omruc, Plaguesmith.\nDurante Invasões:\nGhazbaran.\nDurante Eventos:\nKalyassa."
+}

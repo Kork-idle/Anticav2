@@ -1,0 +1,11 @@
+{
+  "id": "brass_button",
+  "name": "Brass Button",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Brass_Button.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d3/Brass_Button.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "12.50",
+  "droppedBy": "Retros Treasure."
+}

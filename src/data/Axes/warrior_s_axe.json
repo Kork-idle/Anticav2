@@ -1,0 +1,20 @@
+{
+  "id": "warrior_s_axe",
+  "name": "Warrior's Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Warrior's_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d2/Warrior%27s_Axe.gif",
+  "levelReq": "40",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "42",
+  "elementalDamage": "Nenhum",
+  "defense": "21",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "88.00",
+  "droppedBy": "Deathling Scout, Deathling Spellsinger, Deepling Elite, Deepling Warrior, Eyeless Devourer, Infernal Phantom, Mean Lost Soul, Nighthunter, Stalking Stalk, Streaked Devourer, Thanatursus, Utua Stone Sting."
+}

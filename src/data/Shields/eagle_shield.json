@@ -1,0 +1,15 @@
+{
+  "id": "eagle_shield",
+  "name": "Eagle Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Eagle_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/21/Eagle_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "42",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "62.00",
+  "droppedBy": "Ninguém"
+}

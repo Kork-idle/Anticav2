@@ -1,0 +1,11 @@
+{
+  "id": "rotrender_s_sceptre",
+  "name": "Rotrender's Sceptre",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Rotrender's_Sceptre.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bb/Rotrender%27s_Sceptre.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "12.00",
+  "droppedBy": "Rotrender"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "dream_matter",
+  "name": "Dream Matter",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Dream_Matter.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f6/Dream_Matter.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "3.90",
+  "droppedBy": "Horadron, Prince Drazzak, Terofar, Zavarash.\nDurante Invasões:\nGaz'Haragoth, Omrafir."
+}

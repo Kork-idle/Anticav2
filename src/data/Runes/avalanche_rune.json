@@ -1,0 +1,16 @@
+{
+  "id": "avalanche_rune",
+  "name": "Avalanche Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Avalanche_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/05/Avalanche_Rune.gif",
+  "spellWords": "adori mas frigo",
+  "vocation": "Druids",
+  "premiumOnly": "",
+  "levelToMake": "30",
+  "levelToUse": "30",
+  "magicLevelToUse": "4",
+  "manaToMake": "530",
+  "soulPoints": "3",
+  "effect": "Dano de Gelo em uma área de até 37 Sqms."
+}

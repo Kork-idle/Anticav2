@@ -1,0 +1,17 @@
+{
+  "id": "horseman_helmet",
+  "name": "Horseman Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Horseman_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/79/Horseman_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "6",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "42.00",
+  "droppedBy": "Assassin."
+}

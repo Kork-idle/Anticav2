@@ -1,0 +1,20 @@
+{
+  "id": "throwing_axe",
+  "name": "Throwing Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Throwing_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/be/Throwing_Axe.gif",
+  "levelReq": "150",
+  "vocation": "Knights",
+  "hands": "Uma",
+  "attack": "51",
+  "elementalDamage": "Nenhum",
+  "defense": "30",
+  "defenseMod": "+2",
+  "bonus": "Axe Fighting +2",
+  "modifiers": "Nenhum",
+  "slots": "1",
+  "tier": "4",
+  "weight": "47.00",
+  "droppedBy": "Ratmiral Blackwhiskers."
+}

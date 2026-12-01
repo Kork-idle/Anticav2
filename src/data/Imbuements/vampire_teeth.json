@@ -1,0 +1,11 @@
+{
+  "id": "vampire_teeth",
+  "name": "Vampire Teeth",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Vampire_Teeth.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f1/Vampire_Teeth.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.50",
+  "droppedBy": "Dworc Shadowstalker, Nightfiend, Norcferatu Heartless, Orclops Bloodbreaker, Vampire, Vampire Bride, Vampire Viscount.\nDurante Invasões:\nVicious Manbat."
+}

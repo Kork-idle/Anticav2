@@ -1,0 +1,17 @@
+{
+  "id": "merudri_battle_mail",
+  "name": "Merudri Battle Mail",
+  "category": "armor",
+  "sprite": "assets/armors/Merudri_Battle_Mail.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/12/Merudri_Battle_Mail.gif",
+  "levelReq": "300",
+  "vocation": "Monks",
+  "armor": "10",
+  "bonus": "Fist Fighting +4, Magic Level +1",
+  "protection": "Earth +10%, Energy -5%",
+  "augments": "Flurry of Blows -> +3% life leech",
+  "slots": "2",
+  "tier": "4",
+  "weight": "29.00",
+  "droppedBy": "Dragon Pack"
+}

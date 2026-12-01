@@ -1,0 +1,17 @@
+{
+  "id": "unerring_dragon_scale_armor",
+  "name": "Unerring Dragon Scale Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Unerring_Dragon_Scale_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bc/Unerring_Dragon_Scale_Armor.gif",
+  "levelReq": "300",
+  "vocation": "Paladins",
+  "armor": "17",
+  "bonus": "Distance Fighting +3, Holy Magic Level +1",
+  "protection": "Energy +10%, Earth -5%",
+  "augments": "Strong Ethereal Spear -> +4% Life Leech",
+  "slots": "2",
+  "tier": "4",
+  "weight": "135.00",
+  "droppedBy": "Dragon Hoard."
+}

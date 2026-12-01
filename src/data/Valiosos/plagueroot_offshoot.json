@@ -1,0 +1,11 @@
+{
+  "id": "plagueroot_offshoot",
+  "name": "Plagueroot Offshoot",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Plagueroot_Offshoot.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fe/Plagueroot_Offshoot.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.70",
+  "droppedBy": "Plagueroot."
+}

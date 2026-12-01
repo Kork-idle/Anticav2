@@ -1,0 +1,11 @@
+{
+  "id": "tiara",
+  "name": "Tiara",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Tiara.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/66/Tiara.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.50",
+  "droppedBy": "Ratmiral Blackwhiskers, Tentugly's Head."
+}

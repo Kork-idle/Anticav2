@@ -1,0 +1,15 @@
+{
+  "id": "tower_shield",
+  "name": "Tower Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Tower_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4b/Tower_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "42",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "82.00",
+  "droppedBy": "Albino Dragon, Annihilon, Armadile, Boar Man, Dragon Lord, Draken Warmaster, Enslaved Dwarf, Esmeralda, Eternal Guardian, Frost Dragon, Lizard High Guard, Lizard Zaogun, Lizard Chosen, Lost Berserker, Lost Exile, Lost Husher, Lost Soul, Mutated Rat, Retching Horror, Serpent Spawn, The Noxious Spawn.\nDurante Invasões:\nSight of Surrender, Zulazza the Corruptor."
+}

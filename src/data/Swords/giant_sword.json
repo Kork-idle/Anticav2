@@ -1,0 +1,20 @@
+{
+  "id": "giant_sword",
+  "name": "Giant Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Giant_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1b/Giant_Sword.gif",
+  "levelReq": "55",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "46",
+  "elementalDamage": "Nenhum",
+  "defense": "22",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "2",
+  "weight": "180.00",
+  "droppedBy": "Angry Demon, Arbaziloth, Askarak Prince, Behemoth, Bibby Bloodbath, Bretzecutioner, Cliff Strider, Demon, Demon Outcast, Destroyer, Eyeless Devourer, Golgordan, Hellhound, Katex Blood Tongue, Latrivan, Rage Squid, Rotten Golem, Srezz Yellow Eyes, Stonecracker, Stone Devourer, Streaked Devourer, Terrorsleep, The Count Of The Core, The False God, Ushuriel, Vexclaw, Yirkas Blue Scales.\nDurante Invasões:\nCountess Sorrow, Ghazbaran, Morgaroth, Orshabaal."
+}

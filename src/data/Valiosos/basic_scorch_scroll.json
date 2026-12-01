@@ -1,0 +1,11 @@
+{
+  "id": "basic_scorch_scroll",
+  "name": "Basic Scorch Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Basic_Scorch_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/09/Basic_Scorch_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Basic de Scorch (Dano de Fogo).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Criaturas Echo Wardens."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "depth_galea",
+  "name": "Depth Galea",
+  "category": "helmet",
+  "sprite": "assets/helmets/Depth_Galea.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/dc/Depth_Galea.gif",
+  "levelReq": "150",
+  "vocation": "Todas",
+  "armor": "8",
+  "bonus": "Speed +300 *",
+  "protection": "Drowning +100%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "46.00",
+  "droppedBy": "Jaul."
+}

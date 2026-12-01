@@ -1,0 +1,18 @@
+{
+  "id": "ogre_scepta",
+  "name": "Ogre Scepta",
+  "category": "rod",
+  "sprite": "assets/rods/Ogre_Scepta.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b4/Ogre_Scepta.gif",
+  "levelReq": "37",
+  "vocation": "Druids",
+  "damageType": "Earth",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "65",
+  "slots": "2",
+  "tier": "2",
+  "weight": "29.00",
+  "droppedBy": "Ogre Sage, Ogre Shaman, Shaper Matriarch."
+}

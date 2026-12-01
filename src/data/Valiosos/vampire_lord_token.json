@@ -1,0 +1,11 @@
+{
+  "id": "vampire_lord_token",
+  "name": "Vampire Lord Token",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Vampire_Lord_Token.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7f/Vampire_Lord_Token.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.05",
+  "droppedBy": "Durante Invasões:\nArachir the Ancient One, Diblis the Fair, Sir Valorcrest, The Pale Count, Zevelon Duskbringer."
+}

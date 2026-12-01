@@ -1,0 +1,20 @@
+{
+  "id": "guardian_halberd",
+  "name": "Guardian Halberd",
+  "category": "axe",
+  "sprite": "assets/axes/Guardian_Halberd.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/72/Guardian_Halberd.gif",
+  "levelReq": "55",
+  "vocation": "Todas",
+  "hands": "Duas",
+  "attack": "46",
+  "elementalDamage": "Nenhum",
+  "defense": "15",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "2",
+  "weight": "110.00",
+  "droppedBy": "Afflicted Strider, Amenef The Burning, Annihilon, Crape Man, Eternal Guardian, Mazoran, Poisonous Carnisylvan, Streaked Devourer."
+}

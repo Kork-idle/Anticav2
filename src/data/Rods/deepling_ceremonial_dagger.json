@@ -1,0 +1,18 @@
+{
+  "id": "deepling_ceremonial_dagger",
+  "name": "Deepling Ceremonial Dagger",
+  "category": "rod",
+  "sprite": "assets/rods/Deepling_Ceremonial_Dagger.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1b/Deepling_Ceremonial_Dagger.gif",
+  "levelReq": "180",
+  "vocation": "Sorcerers and Druids",
+  "damageType": "Ice",
+  "bonus": "Magic Level +1",
+  "protection": "Earth +5%",
+  "modifiers": "Nenhum",
+  "averageDamage": "90",
+  "slots": "2",
+  "tier": "3",
+  "weight": "32.00",
+  "droppedBy": "Brokul"
+}

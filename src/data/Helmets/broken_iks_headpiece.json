@@ -1,0 +1,17 @@
+{
+  "id": "broken_iks_headpiece",
+  "name": "Broken Iks Headpiece",
+  "category": "helmet",
+  "sprite": "assets/helmets/Broken_Iks_Headpiece.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/31/Broken_Iks_Headpiece.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "9.00",
+  "droppedBy": "Ahau, Iks Chuka, Iks Pututu."
+}

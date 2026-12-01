@@ -1,0 +1,11 @@
+{
+  "id": "moonstone",
+  "name": "Moonstone",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Moonstone.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2a/Moonstone.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.35",
+  "droppedBy": "Blight Mariner, Brain Head, The Brainstealer, The Dread Maiden, The Fear Feaster, The Pale Worm, The Unwelcome, Unaz the Mean, Vok the Freakish."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "fiery_horseshoe",
+  "name": "Fiery Horseshoe",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Fiery_Horseshoe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8d/Fiery_Horseshoe.gif",
+  "attributes": "Doma uma criatura específica.",
+  "stackable": "",
+  "weight": "1.20",
+  "droppedBy": "The Abomination."
+}

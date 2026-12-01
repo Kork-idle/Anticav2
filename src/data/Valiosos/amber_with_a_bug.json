@@ -1,0 +1,11 @@
+{
+  "id": "amber_with_a_bug",
+  "name": "Amber with a Bug",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Amber_with_a_Bug.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/89/Amber_with_a_Bug.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.00",
+  "droppedBy": "Ahau, Creepy Crawler, Crypt Construct, Crypt Fiend, Lord Retro, Maior Domus, The Dread Maiden, The Pale Worm, The Rootkraken."
+}

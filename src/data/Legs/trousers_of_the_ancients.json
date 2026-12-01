@@ -1,0 +1,17 @@
+{
+  "id": "trousers_of_the_ancients",
+  "name": "Trousers of the Ancients",
+  "category": "leg",
+  "sprite": "assets/legs/Trousers_of_the_Ancients.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cb/Trousers_of_the_Ancients.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "2",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "0.30",
+  "droppedBy": "Doctor Perhaps."
+}

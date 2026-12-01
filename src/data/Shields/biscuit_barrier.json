@@ -1,0 +1,15 @@
+{
+  "id": "biscuit_barrier",
+  "name": "Biscuit Barrier",
+  "category": "shield",
+  "sprite": "assets/shields/Biscuit_Barrier.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/12/Biscuit_Barrier.gif",
+  "levelReq": "200",
+  "vocation": "Knights",
+  "slots": "1",
+  "defense": "47",
+  "skillBonus": "Shielding +2",
+  "protection": "Physical +3%, Fire +5%",
+  "weight": "52.00",
+  "droppedBy": "Sugar Daddy."
+}

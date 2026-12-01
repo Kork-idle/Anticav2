@@ -1,0 +1,16 @@
+{
+  "id": "wild_growth_rune",
+  "name": "Wild Growth Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Wild_Growth_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f1/Wild_Growth_Rune.gif",
+  "spellWords": "adevo grav vita",
+  "vocation": "Elder Druids",
+  "premiumOnly": "",
+  "levelToMake": "27",
+  "levelToUse": "27",
+  "magicLevelToUse": "8",
+  "manaToMake": "600",
+  "soulPoints": "5",
+  "effect": "Cria uma parede viva de 1 sqm."
+}

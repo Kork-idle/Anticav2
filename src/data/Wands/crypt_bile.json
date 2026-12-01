@@ -1,0 +1,18 @@
+{
+  "id": "crypt_bile",
+  "name": "Crypt Bile",
+  "category": "wand",
+  "sprite": "assets/wands/Crypt_Bile.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/ae/Crypt_Bile.gif",
+  "levelReq": "450",
+  "vocation": "Sorcerers",
+  "damageType": "Physical",
+  "bonus": "Magic Level +4",
+  "protection": "Fire +6%",
+  "modifiers": "Nenhum",
+  "averageDamage": "",
+  "slots": "2",
+  "tier": "4",
+  "weight": "20.00",
+  "droppedBy": "Ninguém."
+}

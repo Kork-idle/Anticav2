@@ -1,0 +1,20 @@
+{
+  "id": "shimmer_sword",
+  "name": "Shimmer Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Shimmer_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8f/Shimmer_Sword.gif",
+  "levelReq": "40",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "42",
+  "elementalDamage": "Nenhum",
+  "defense": "20",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "0",
+  "weight": "52.00",
+  "droppedBy": "Ninguém."
+}

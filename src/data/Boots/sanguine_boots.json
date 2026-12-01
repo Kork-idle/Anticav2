@@ -1,0 +1,17 @@
+{
+  "id": "sanguine_boots",
+  "name": "Sanguine Boots",
+  "category": "boot",
+  "sprite": "assets/boots/Sanguine_Boots.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/92/Sanguine_Boots.gif",
+  "levelReq": "500",
+  "vocation": "Sorcerers",
+  "armor": "3",
+  "bonus": "Magic Level +2, Speed +10, Death Magic Level +1",
+  "protection": "Physical +2%, Ice +8%",
+  "augments": "Avatar of Storm -> -900s cooldown, Hell's Core -> +8% critical extra damage, Energy Wave -> +8% critical extra damage",
+  "slots": "1",
+  "tier": "4",
+  "weight": "19.00",
+  "droppedBy": "Bakragore, Chagorz, Ichgahal, Murcion e Vemiath, dentro de uma Bag You Covet."
+}

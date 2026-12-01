@@ -1,0 +1,17 @@
+{
+  "id": "magma_coat",
+  "name": "Magma Coat",
+  "category": "armor",
+  "sprite": "assets/armors/Magma_Coat.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/27/Magma_Coat.gif",
+  "levelReq": "50",
+  "vocation": "Sorcerers and Druids",
+  "armor": "11",
+  "bonus": "Nenhum",
+  "protection": "Fire +8%, Ice -8%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "22.50",
+  "droppedBy": "Afflicted Strider, Burning Book, Cinder Wyrmling, Court Warlock, Crape Man, Dawnfire Asura, Diabolic Imp, Fire Overlord, Gazer Spectre, Girtablilu Warrior, Gorerilla, Guardian Of Tales, Hellfire Fighter, Hellhound, Insane Siren, King Zelos, Lava Golem, Manticore, Mazoran, Scarlett Etzel, Shaburak Lord, Shaburak Prince, Stalking Stalk, The Baron from Below, The Flaming Orchid, The Sandking, True Dawnfire Asura, Urmahlullu the Weakened, Vulcongra, Wandering Pillar, Weeper.\nDurante Invasões:\nFuryosa, Gaz'Haragoth, Morgaroth, The Imperor.\nDurante Eventos:\nPercht."
+}

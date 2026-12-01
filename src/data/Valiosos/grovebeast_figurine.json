@@ -1,0 +1,11 @@
+{
+  "id": "grovebeast_figurine",
+  "name": "Grovebeast Figurine",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Grovebeast_Figurine.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/10/Grovebeast_Figurine.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "6.50",
+  "droppedBy": "Ninguém."
+}

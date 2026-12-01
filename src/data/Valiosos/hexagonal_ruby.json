@@ -1,0 +1,11 @@
+{
+  "id": "hexagonal_ruby",
+  "name": "Hexagonal Ruby",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Hexagonal_Ruby.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6f/Hexagonal_Ruby.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.25",
+  "droppedBy": "Burster Spectre, Faceless Bane, Gazer Spectre, Ripper Spectre."
+}

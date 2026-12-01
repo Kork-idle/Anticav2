@@ -1,0 +1,17 @@
+{
+  "id": "cape",
+  "name": "Cape",
+  "category": "armor",
+  "sprite": "assets/armors/Cape.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/64/Cape.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "32.00",
+  "droppedBy": "Ekatrix, Ghost, Lizard Snakecharmer, Quara Mantassin, Renegade Quara Mantassin, Tarnished Spirit, Two-Headed Turtle, Witch, Lizard Magician.\nDurante Invasões:\nYaga the Crone."
+}

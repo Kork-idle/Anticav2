@@ -1,0 +1,15 @@
+{
+  "id": "mastermind_shield",
+  "name": "Mastermind Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Mastermind_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/10/Mastermind_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "49",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "57.00",
+  "droppedBy": "Angry Demon, Annihilon, Brachiodemon, Demon, Falcon Knight, Falcon Paladin, Ferumbras Mortal Shell, Grand Canon Dominus, Hellflayer, Juggernaut, Latrivan, Preceptor Lazare, Rhindeer, Terofar, Vexclaw, Zavarash.\nDurante Invasões:\nFerumbras, Ghazbaran, Orshabaal, Zulazza the Corruptor."
+}

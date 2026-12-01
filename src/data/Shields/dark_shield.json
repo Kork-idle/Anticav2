@@ -1,0 +1,15 @@
+{
+  "id": "dark_shield",
+  "name": "Dark Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Dark_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/64/Dark_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "33",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "52.00",
+  "droppedBy": "Ancient Lion Knight, Grim Reaper, Michael the Stalwart, Pirate Corsair, Silencer, Thanatursus, Werelion.\nDurante Invasões:\nThe Handmaiden.\nDurante Eventos:\nHaunted Dragon."
+}

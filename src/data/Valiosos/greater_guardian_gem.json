@@ -1,0 +1,11 @@
+{
+  "id": "greater_guardian_gem",
+  "name": "Greater Guardian Gem",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Greater_Guardian_Gem.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/12/Greater_Guardian_Gem.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.20",
+  "droppedBy": "Criaturas Demoníacas e Bosses."
+}

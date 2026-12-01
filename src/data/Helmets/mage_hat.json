@@ -1,0 +1,17 @@
+{
+  "id": "mage_hat",
+  "name": "Mage Hat",
+  "category": "helmet",
+  "sprite": "assets/helmets/Mage_Hat.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d9/Mage_Hat.gif",
+  "levelReq": "0",
+  "vocation": "Sorcerers and Druids",
+  "armor": "3",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "1",
+  "weight": "9.00",
+  "droppedBy": "Muglex Clan Chief."
+}

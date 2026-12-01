@@ -1,0 +1,18 @@
+{
+  "id": "shimmer_rod",
+  "name": "Shimmer Rod",
+  "category": "rod",
+  "sprite": "assets/rods/Shimmer_Rod.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8a/Shimmer_Rod.gif",
+  "levelReq": "40",
+  "vocation": "Druids",
+  "damageType": "Ice",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "65",
+  "slots": "0",
+  "tier": "0",
+  "weight": "31.00",
+  "droppedBy": "Ninguém."
+}

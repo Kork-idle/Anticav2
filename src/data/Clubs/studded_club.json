@@ -1,0 +1,20 @@
+{
+  "id": "studded_club",
+  "name": "Studded Club",
+  "category": "club",
+  "sprite": "assets/clubs/Studded_Club.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/49/Studded_Club.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "9",
+  "elementalDamage": "Nenhum",
+  "defense": "8",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "35.00",
+  "droppedBy": "Big Boss Trolliver, Island Troll, Mountain Troll, Troll, Troll Champion, Troll Guard, Troll Marauder."
+}

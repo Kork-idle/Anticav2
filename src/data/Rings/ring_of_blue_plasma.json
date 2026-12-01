@@ -1,0 +1,17 @@
+{
+  "id": "ring_of_blue_plasma",
+  "name": "Ring of Blue Plasma",
+  "category": "ring",
+  "sprite": "assets/rings/Ring_of_Blue_Plasma.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fc/Ring_of_Blue_Plasma.gif",
+  "levelReq": "100",
+  "vocation": "Paladins",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "30",
+  "attributes": "Nenhum.",
+  "bonus": "Distance Fighting +3, Magic Level +1",
+  "protection": "Nenhuma.",
+  "weight": "0.90",
+  "droppedBy": "Adventurer Group, Ahau, Alptramun, Amenef The Burning, Anomaly, Arachnophobica, Brain Squid, Breach Brood, Burster, Cave Chimera, Count Vlarkorth, Crazed Summer Rearguard, Dread Intruder, Dreadful Disruptor, Duke Krule, Eradicator, Essence Of Malice, Freakish Lost Soul, Guard Captain Quaid, Izcandar Champion of Winter, King Zelos, Lord Azaram, Malofur Mangrinder, Maxxenius, Outburst, Pirat Bombardier, Plagueroot, Raubritter Marksman, Reality Reaver, Realityquake , Rupture, Sir Baeloc, Soul-Broken Harbinger, Sparkion, The Scourge of Oblivion, The Nightmare Beast, The Unarmored Voidborn, Venerable Girtablilu, Vok the Freakish, World Devourer.\nDurante Eventos:\nThe Percht Queen."
+}

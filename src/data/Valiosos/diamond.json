@@ -1,0 +1,11 @@
+{
+  "id": "diamond",
+  "name": "Diamond",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Diamond.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/03/Diamond.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.30",
+  "droppedBy": "Ahau, Brain Head, Cursed Prospector, Irgix the Flimsy, The Dread Maiden, The Fear Feaster, The Pale Worm, The Unwelcome, Unaz the Mean."
+}

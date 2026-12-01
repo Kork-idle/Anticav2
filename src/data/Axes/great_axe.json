@@ -1,0 +1,20 @@
+{
+  "id": "great_axe",
+  "name": "Great Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Great_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b8/Great_Axe.gif",
+  "levelReq": "95",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "52",
+  "elementalDamage": "Nenhum",
+  "defense": "22",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "3",
+  "weight": "90.00",
+  "droppedBy": "Ferumbras Mortal Shell, Hellgorak, Horadron.\nDurante Invasões:\nFerumbras."
+}

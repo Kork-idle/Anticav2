@@ -1,0 +1,17 @@
+{
+  "id": "ornate_legs",
+  "name": "Ornate Legs",
+  "category": "leg",
+  "sprite": "assets/legs/Ornate_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/44/Ornate_Legs.gif",
+  "levelReq": "185",
+  "vocation": "Knights",
+  "armor": "8",
+  "bonus": "Nenhum",
+  "protection": "Physical +5%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "77.00",
+  "droppedBy": "Jaul, Obujos, Reflection Of Obujos."
+}

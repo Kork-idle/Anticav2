@@ -1,0 +1,17 @@
+{
+  "id": "voltage_armor",
+  "name": "Voltage Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Voltage_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2d/Voltage_Armor.gif",
+  "levelReq": "60",
+  "vocation": "Knights and Paladins",
+  "armor": "13",
+  "bonus": "Nenhum",
+  "protection": "Energy +3%, Earth -3%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "84.50",
+  "droppedBy": "Energy Overlord, Hellgorak, Terofar, The Last Lore Keeper."
+}

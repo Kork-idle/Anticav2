@@ -1,0 +1,11 @@
+{
+  "id": "lesser_sage_gem",
+  "name": "Lesser Sage Gem",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Lesser_Sage_Gem.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2b/Lesser_Sage_Gem.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.20",
+  "droppedBy": "Criaturas Demoníacas e Bosses."
+}

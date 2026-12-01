@@ -1,0 +1,17 @@
+{
+  "id": "crest_of_the_deep_seas",
+  "name": "Crest of the Deep Seas",
+  "category": "helmet",
+  "sprite": "assets/helmets/Crest_of_the_Deep_Seas.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/03/Crest_of_the_Deep_Seas.gif",
+  "levelReq": "80",
+  "vocation": "Todas",
+  "armor": "7",
+  "bonus": "Speed +5",
+  "protection": "Ice +5%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "45.00",
+  "droppedBy": "Seacrest Serpent."
+}

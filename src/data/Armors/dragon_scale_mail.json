@@ -1,0 +1,17 @@
+{
+  "id": "dragon_scale_mail",
+  "name": "Dragon Scale Mail",
+  "category": "armor",
+  "sprite": "assets/armors/Dragon_Scale_Mail.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/16/Dragon_Scale_Mail.gif",
+  "levelReq": "0",
+  "vocation": "Knights and Paladins",
+  "armor": "15",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "2",
+  "weight": "114.00",
+  "droppedBy": "Demodras, Dragon Lord, Frost Dragon, Paiz the Pauperizer, Soul of Dragonking Zyrtarch, Albino Dragon.\nDurante Invasões:\nChizzoron the Distorter.\nDurante Eventos:\nGelidrazah the Frozen, Ice Dragon, Kalyassa, Tazhadur."
+}

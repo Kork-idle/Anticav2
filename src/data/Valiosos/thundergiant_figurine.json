@@ -1,0 +1,11 @@
+{
+  "id": "thundergiant_figurine",
+  "name": "Thundergiant Figurine",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Thundergiant_Figurine.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3c/Thundergiant_Figurine.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "6.50",
+  "droppedBy": "Ninguém."
+}

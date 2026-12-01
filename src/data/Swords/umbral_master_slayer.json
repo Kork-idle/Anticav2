@@ -1,0 +1,20 @@
+{
+  "id": "umbral_master_slayer",
+  "name": "Umbral Master Slayer",
+  "category": "sword",
+  "sprite": "assets/swords/Umbral_Master_Slayer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/42/Umbral_Master_Slayer.gif",
+  "levelReq": "250",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "54",
+  "elementalDamage": "Nenhum",
+  "defense": "35",
+  "defenseMod": "0",
+  "bonus": "Sword Fighting +3",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "4",
+  "weight": "90.00",
+  "droppedBy": "Durante Invasões:\nGaz'Haragoth."
+}

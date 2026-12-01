@@ -1,0 +1,11 @@
+{
+  "id": "blank_imbuement_scroll",
+  "name": "Blank Imbuement Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Blank_Imbuement_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a8/Blank_Imbuement_Scroll.gif",
+  "attributes": "Pode ser usado em uma Imbuing Shrine para criar Powerful Imbuement Scrolls ou Intricate Imbuement Scrolls.",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Headwalker, Inkwing, Shell Drake, Sir Leonard, Sir Leopold, Wrathful Archivist."
+}

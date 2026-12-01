@@ -1,0 +1,18 @@
+{
+  "id": "cobra_rod",
+  "name": "Cobra Rod",
+  "category": "rod",
+  "sprite": "assets/rods/Cobra_Rod.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/46/Cobra_Rod.gif",
+  "levelReq": "220",
+  "vocation": "Druids",
+  "damageType": "Earth",
+  "bonus": "Magic Level +2",
+  "protection": "Nenhum",
+  "modifiers": "Life Leech chance 100%, Life Leech amount +18%",
+  "averageDamage": "90",
+  "slots": "2",
+  "tier": "4",
+  "weight": "25.00",
+  "droppedBy": "Gaffir, Scarlett Etzel, Ugly Monster."
+}

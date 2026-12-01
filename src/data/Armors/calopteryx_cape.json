@@ -1,0 +1,17 @@
+{
+  "id": "calopteryx_cape",
+  "name": "Calopteryx Cape",
+  "category": "armor",
+  "sprite": "assets/armors/Calopteryx_Cape.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f2/Calopteryx_Cape.gif",
+  "levelReq": "80",
+  "vocation": "Sorcerers and Druids",
+  "armor": "12",
+  "bonus": "Magic Level +1",
+  "protection": "Ice +5%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "20.00",
+  "droppedBy": "Hive Overseer, Kollos, Spidris, Spidris Elite, Spitter, The Sandking, The Baron from Below."
+}

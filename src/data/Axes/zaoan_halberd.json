@@ -1,0 +1,20 @@
+{
+  "id": "zaoan_halberd",
+  "name": "Zaoan Halberd",
+  "category": "axe",
+  "sprite": "assets/axes/Zaoan_Halberd.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a8/Zaoan_Halberd.gif",
+  "levelReq": "25",
+  "vocation": "Todas",
+  "hands": "Duas",
+  "attack": "37",
+  "elementalDamage": "Nenhum",
+  "defense": "15",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "1",
+  "weight": "87.00",
+  "droppedBy": "Draken Warmaster, Eternal Guardian, Ethershreck, Ghastly Dragon, Hatebreeder, Lizard Legionnaire, Wailing Widow."
+}

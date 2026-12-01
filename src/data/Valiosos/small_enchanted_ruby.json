@@ -1,0 +1,11 @@
+{
+  "id": "small_enchanted_ruby",
+  "name": "Small Enchanted Ruby",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Small_Enchanted_Ruby.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/00/Small_Enchanted_Ruby.gif",
+  "attributes": "Pode-se dar \"Use\".",
+  "stackable": "",
+  "weight": "0.10",
+  "droppedBy": "Bloodback, Cave Devourer, Crazed Summer Rearguard, Floating Savant, Gazer Spectre, Infernalist, Lava Lurker, Menacing Carnivor, Pooka, Twisted Pooka, Tunnel Tyrant, Wereboar, Werelion."
+}

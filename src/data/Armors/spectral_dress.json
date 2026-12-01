@@ -1,0 +1,17 @@
+{
+  "id": "spectral_dress",
+  "name": "Spectral Dress",
+  "category": "armor",
+  "sprite": "assets/armors/Spectral_Dress.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/04/Spectral_Dress.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "10.00",
+  "droppedBy": "Ninguém"
+}

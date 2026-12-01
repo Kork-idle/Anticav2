@@ -1,0 +1,11 @@
+{
+  "id": "dark_bell_sino",
+  "name": "Dark Bell (Sino)",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Dark_Bell_(Sino).gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/99/Dark_Bell_%28Sino%29.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.95",
+  "droppedBy": "The Dread Maiden."
+}

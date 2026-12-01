@@ -1,0 +1,11 @@
+{
+  "id": "drome_cube",
+  "name": "Drome Cube",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Drome_Cube.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b3/Drome_Cube.gif",
+  "attributes": "Pode-se dar \"Use\".",
+  "stackable": "",
+  "weight": "45.00",
+  "droppedBy": "Ninguém."
+}

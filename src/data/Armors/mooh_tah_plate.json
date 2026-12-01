@@ -1,0 +1,17 @@
+{
+  "id": "mooh_tah_plate",
+  "name": "Mooh'tah Plate",
+  "category": "armor",
+  "sprite": "assets/armors/Mooh'tah_Plate.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/23/Mooh%27tah_Plate.gif",
+  "levelReq": "0",
+  "vocation": "Knights and Paladins",
+  "armor": "12",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "2",
+  "weight": "125.00",
+  "droppedBy": "Minotaur Hunter, Minotaur Invader, Mooh'Tah Warrior, Bullwark."
+}

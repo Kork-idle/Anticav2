@@ -1,0 +1,17 @@
+{
+  "id": "corrupted_moonsilver_footwraps",
+  "name": "Corrupted Moonsilver Footwraps",
+  "category": "boot",
+  "sprite": "assets/boots/Corrupted_Moonsilver_Footwraps.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7e/Corrupted_Moonsilver_Footwraps.gif",
+  "levelReq": "700",
+  "vocation": "Monks",
+  "armor": "3",
+  "bonus": "Speed + 20, Fist Fighting +4",
+  "protection": "Physical +4%, Holy +4%",
+  "augments": "Thousand Fist Blows -> +12% critical extra damage",
+  "slots": "1",
+  "tier": "4",
+  "weight": "15.70",
+  "droppedBy": "Banner's Nemesis."
+}

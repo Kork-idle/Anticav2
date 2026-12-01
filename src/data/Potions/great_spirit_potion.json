@@ -1,0 +1,11 @@
+{
+  "id": "great_spirit_potion",
+  "name": "Great Spirit Potion",
+  "category": "potion",
+  "sprite": "assets/potions/Great_Spirit_Potion.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/08/Great_Spirit_Potion.gif",
+  "attributes": "Regenera vida e mana quando usado.",
+  "stackable": "",
+  "weight": "3.10",
+  "droppedBy": "Adventurer Group, Ahau, Ancient Spawn of Morgathla, Angry Demon, Annihilon, Anomaly, Arachnophobica, Arbaziloth, Bashmu, Black Vixen, Bog Raider, Bone Overlord, Breach Brood, Bretzecutioner, Bullwark, Burster, Burster Spectre, Cave Chimera, Choking Fear, Court Warlock, Crazed Winter Rearguard, Cursed Prospector, Demon, Draken Abomination, Eldritch Dragon Lord, Emerald Tortoise, Eradicator, Essence Of Malice, Ethershreck, Falcon Paladin, Ghastly Dragon, Ghulosh, Glooth Bandit, Glooth Brigand, Glooth Bomb, Glooth Fairy, Gorzindel, Grimeleech, Harpy, Hatebreeder, Hellflayer, Hellgorak, Hellhound, Ice Horror, Instable Sparkion, Juvenile Bashmu, Lady Tenebris, Liodile, Lisa, Lokathmor, Madareth, Malvaroth, Mazoran, Melting Frozen Horror, Monk's Apparition, Night Harpy, Outburst, Paiz the Pauperizer, Phosphorus, Plagirath, Poisonous Carnisylvan, Prince Drazzak, Rage Squid, Ragiaz, Ravenous Hunger, Razzagorn, Reality Reaver, Realityquake, Ripper Spectre, Rotten Golem, Rupture, Shrieking Cry-Stal, Shulgrax, Soul of Dragonking Zyrtarch, Sparkion, Spirit Overlord, Stabilizing Dread Intruder, Tarbaz, Terofar, Thanatursus, The Baron from Below, The Count Of The Core, The Diamond Blossom, The Duke Of The Depths, The Enraged Thorn Knight, The False God, The Flaming Orchid, The Last Lore Keeper, The Lord of the Lice, The Sandking, The Shatterer, The Souldespoiler, The Source Of Corruption, The Time Guardian, The Unarmored Voidborn, Undertaker, Ushuriel, Vexclaw, Walker, Worker Golem, World Devourer, Zamulosh, Zanakeph, Zavarash, Zugurosh.\nDurante Invasões:\nFeroxa (Mortal), Furyosa, Gaz'Haragoth, Ghazbaran, Morgaroth, Orshabaal, Sight of Surrender, Weakened Shlorg, Zushuka (Mortal), Zulazza the Corruptor.\nDurante Eventos:\nZorvorax."
+}

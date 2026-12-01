@@ -1,0 +1,20 @@
+{
+  "id": "siphoning_inferniarch_greataxe",
+  "name": "Siphoning Inferniarch Greataxe",
+  "category": "axe",
+  "sprite": "assets/axes/Siphoning_Inferniarch_Greataxe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c1/Siphoning_Inferniarch_Greataxe.gif",
+  "levelReq": "300",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "8",
+  "elementalDamage": "48 Fire",
+  "defense": "33",
+  "defenseMod": "0",
+  "bonus": "Axe Fighting +4",
+  "modifiers": "Nenhum",
+  "slots": "1",
+  "tier": "4",
+  "weight": "85.00",
+  "droppedBy": "Ninguém."
+}

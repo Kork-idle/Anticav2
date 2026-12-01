@@ -1,0 +1,11 @@
+{
+  "id": "dragonfetish",
+  "name": "Dragonfetish",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Dragonfetish.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/40/Dragonfetish.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "4.90",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "gilded_eldritch_greataxe",
+  "name": "Gilded Eldritch Greataxe",
+  "category": "axe",
+  "sprite": "assets/axes/Gilded_Eldritch_Greataxe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/88/Gilded_Eldritch_Greataxe.gif",
+  "levelReq": "270",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "56",
+  "elementalDamage": "Nenhum",
+  "defense": "33",
+  "defenseMod": "0",
+  "bonus": "Axe Fighting +3",
+  "modifiers": "Cleave 3%",
+  "slots": "2",
+  "tier": "4",
+  "weight": "66.00",
+  "droppedBy": "The Brainstealer."
+}

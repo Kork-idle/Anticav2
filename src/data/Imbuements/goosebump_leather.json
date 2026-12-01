@@ -1,0 +1,11 @@
+{
+  "id": "goosebump_leather",
+  "name": "Goosebump Leather",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Goosebump_Leather.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/06/Goosebump_Leather.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.80",
+  "droppedBy": "Retching Horror, Shock Head."
+}

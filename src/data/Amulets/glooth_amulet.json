@@ -1,0 +1,17 @@
+{
+  "id": "glooth_amulet",
+  "name": "Glooth Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Glooth_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/78/Glooth_Amulet.gif",
+  "levelReq": "75",
+  "vocation": "Sorcerers and Druids",
+  "armor": "0",
+  "charges": "20",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Physical +10%, Fire +10%, Earth +10%, Energy +10%, Ice +10%, Holy +10%, e Death +10%",
+  "weight": "2.20",
+  "droppedBy": "Blood Beast, Devourer (Criatura), Glooth Anemone, Glooth Bandit, Glooth Blob, Glooth Brigand, Glooth Fairy, Glooth Golem, Lisa, Rot Elemental."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "warmaster_s_wristguards",
+  "name": "Warmaster's Wristguards",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Warmaster's_Wristguards.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/48/Warmaster%27s_Wristguards.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.20",
+  "droppedBy": "Draken Warmaster."
+}

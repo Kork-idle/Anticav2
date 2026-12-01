@@ -1,0 +1,15 @@
+{
+  "id": "medusa_shield",
+  "name": "Medusa Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Medusa_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fe/Medusa_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "43",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "58.00",
+  "droppedBy": "Gorgo, Hydra, Lion Hydra, Medusa, The Enraged Thorn Knight, The Many, The Souldespoiler.\nDurante Invasões:\nThe Welter."
+}

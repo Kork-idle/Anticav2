@@ -1,0 +1,20 @@
+{
+  "id": "lunar_staff",
+  "name": "Lunar Staff",
+  "category": "club",
+  "sprite": "assets/clubs/Lunar_Staff.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f6/Lunar_Staff.gif",
+  "levelReq": "30",
+  "vocation": "Todas",
+  "hands": "Duas",
+  "attack": "40",
+  "elementalDamage": "Nenhum",
+  "defense": "25",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "2",
+  "weight": "38.00",
+  "droppedBy": "Adept of the Cult, Lloyd, The Moonsnow Magnolia."
+}

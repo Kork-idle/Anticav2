@@ -1,0 +1,17 @@
+{
+  "id": "claw_of_the_noxious_spawn",
+  "name": "Claw of 'The Noxious Spawn'",
+  "category": "ring",
+  "sprite": "assets/rings/Claw_of_'The_Noxious_Spawn'.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e1/Claw_of_%27The_Noxious_Spawn%27.gif",
+  "levelReq": "100",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Tira veneno ao usá-lo.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "5.00",
+  "droppedBy": "The Noxious Spawn."
+}

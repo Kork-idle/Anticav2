@@ -1,0 +1,15 @@
+{
+  "id": "carapace_shield",
+  "name": "Carapace Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Carapace_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/54/Carapace_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "47",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "55.00",
+  "droppedBy": "Hive Overseer, Kollos, Spidris, Spidris Elite, Waspoid."
+}

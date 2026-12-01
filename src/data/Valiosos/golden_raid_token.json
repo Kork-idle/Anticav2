@@ -1,0 +1,11 @@
+{
+  "id": "golden_raid_token",
+  "name": "Golden Raid Token",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Golden_Raid_Token.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8b/Golden_Raid_Token.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.10",
+  "droppedBy": "Ninguém."
+}

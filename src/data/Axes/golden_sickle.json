@@ -1,0 +1,20 @@
+{
+  "id": "golden_sickle",
+  "name": "Golden Sickle",
+  "category": "axe",
+  "sprite": "assets/axes/Golden_Sickle.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/33/Golden_Sickle.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "13",
+  "elementalDamage": "Nenhum",
+  "defense": "6",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "19.50",
+  "droppedBy": "Angry Demon, Arbaziloth, Blightwalker, Boogy, Cunning Werepanther, Demon, Priestess Of The Wild Sun, Rotrender, Werepanther.\nDurante Invasões:\nOrshabaal."
+}

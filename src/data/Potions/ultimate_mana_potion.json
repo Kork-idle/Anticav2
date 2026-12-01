@@ -1,0 +1,11 @@
+{
+  "id": "ultimate_mana_potion",
+  "name": "Ultimate Mana Potion",
+  "category": "potion",
+  "sprite": "assets/potions/Ultimate_Mana_Potion.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b8/Ultimate_Mana_Potion.gif",
+  "attributes": "Regenera mana quando usado.",
+  "stackable": "",
+  "weight": "3.10",
+  "droppedBy": "Adventurer Group, Alptramun, Animated Feather, Arbaziloth, Black Vixen, Bone Overlord, Brain Squid, Chagorz, Converter, Count Vlarkorth, Court Warlock, Drume, Duke Krule, Eldritch Dragon Lord, Energetic Book, Energuardian Of Tales, Ghulosh, Gorerilla, Gorzindel, Goshnar's Malice, Ice Horror, Icecold Book, Ichgahal, Izcandar the Banished, Knowledge Elemental, Lokathmor, Malofur Mangrinder, Mantosaurus, Maxxenius, Mazzinor, Megasylvan Yselda, Menacing Carnivor, Murcion, Plagueroot, Ratmiral Blackwhiskers, Scarlett Etzel, Sopping Corpus, Sharpclaw, Squid Warden, Sopping Carcass, Sulphider, Tentugly's Head, The Brainstealer, The Dread Maiden, The Gravedigger, The Monster, The Nightmare Beast, The Scourge of Oblivion, Timira the Many-Headed.\nDurante Eventos:\nMorshabaal, The Percht Queen."
+}

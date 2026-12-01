@@ -1,0 +1,17 @@
+{
+  "id": "prismatic_helmet",
+  "name": "Prismatic Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Prismatic_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/68/Prismatic_Helmet.gif",
+  "levelReq": "150",
+  "vocation": "Knights",
+  "armor": "9",
+  "bonus": "Shielding +1",
+  "protection": "Physical +5%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "56.00",
+  "droppedBy": "Ninguém."
+}

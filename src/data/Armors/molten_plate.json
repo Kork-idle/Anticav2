@@ -1,0 +1,17 @@
+{
+  "id": "molten_plate",
+  "name": "Molten Plate",
+  "category": "armor",
+  "sprite": "assets/armors/Molten_Plate.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6a/Molten_Plate.gif",
+  "levelReq": "75",
+  "vocation": "Paladins",
+  "armor": "13",
+  "bonus": "Nenhum",
+  "protection": "Fire +7%, Ice -7%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "4",
+  "weight": "75.00",
+  "droppedBy": "Durante Invasões:\nMorgaroth."
+}

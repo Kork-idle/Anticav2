@@ -1,0 +1,16 @@
+{
+  "id": "poison_wall_rune",
+  "name": "Poison Wall Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Poison_Wall_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/44/Poison_Wall_Rune.gif",
+  "spellWords": "adevo mas grav pox",
+  "vocation": "Druids, Sorcerers.",
+  "premiumOnly": "",
+  "levelToMake": "29",
+  "levelToUse": "29",
+  "magicLevelToUse": "5",
+  "manaToMake": "640",
+  "soulPoints": "3",
+  "effect": "Cria uma barreira 1x5 de Poison Gases."
+}

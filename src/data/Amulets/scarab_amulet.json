@@ -1,0 +1,17 @@
+{
+  "id": "scarab_amulet",
+  "name": "Scarab Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Scarab_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c6/Scarab_Amulet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "7.70",
+  "droppedBy": "Ancient Scarab, Ancient Spawn of Morgathla, Fleshcrawler."
+}

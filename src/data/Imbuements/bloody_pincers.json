@@ -1,0 +1,11 @@
+{
+  "id": "bloody_pincers",
+  "name": "Bloody Pincers",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Bloody_Pincers.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1d/Bloody_Pincers.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.20",
+  "droppedBy": "Blood Crab, Deepsea Blood Crab, Thanatursus."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "golden_scorpion_pendant",
+  "name": "Golden Scorpion Pendant",
+  "category": "amulet",
+  "sprite": "assets/amulets/Golden_Scorpion_Pendant.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3f/Golden_Scorpion_Pendant.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "3.00",
+  "droppedBy": "Desconhecido."
+}

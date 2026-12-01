@@ -1,0 +1,20 @@
+{
+  "id": "assassin_star",
+  "name": "Assassin Star",
+  "category": "crossbow",
+  "sprite": "assets/crossbows/Assassin_Star.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/99/Assassin_Star.gif",
+  "levelReq": "80",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "range": "4",
+  "attack": "65",
+  "hitPercent": "0",
+  "bonus": "Nenhum",
+  "elementalDamage": "Nenhum",
+  "protection": "Nenhum",
+  "slots": "0",
+  "tier": "0",
+  "weight": "2.00",
+  "droppedBy": "Adlerauge, Angry Demon, Askarak Demon, Askarak Lord, Behemoth, Betrayed Wraith, Black Vixen, Blightwalker, Bretzecutioner, Dark Torturer, Demon, Demon Outcast, Enfeebled Silencer, Falcon Knight, Falcon Paladin, Flameborn, Fury, Golgordan, Grand Canon Dominus, Hand of Cursed Fate, Hellhound, Hellspawn, Juggernaut, Kroazur, Latrivan, Mad Mage, Midnight Asura, Minotaur Amazon, Morguthis, Preceptor Lazare, Quara Predator, Raging Mage, Reflection Of A Mage, Renegade Quara Constrictor, Renegade Quara Predator, Silencer, Stonecracker, The Diamond Blossom, The Flaming Orchid, The Noxious Spawn, True Midnight Asura, Undead Dragon, Warlock, Werefox.\nDurante Invasões:\nGaz'Haragoth, Morgaroth, Mr. Punish, Furyosa, Ghazbaran, Orshabaal, Tyrn, Zarabustor.\nDurante Eventos:\nHaunted Dragon."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "piece_of_swampling_wood",
+  "name": "Piece of Swampling Wood",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Piece_of_Swampling_Wood.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f6/Piece_of_Swampling_Wood.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "3.50",
+  "droppedBy": "Swampling, Woodling."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "old_cape",
+  "name": "Old Cape",
+  "category": "armor",
+  "sprite": "assets/armors/Old_Cape.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/11/Old_Cape.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "3",
+  "weight": "35.00",
+  "droppedBy": "Ninguém"
+}

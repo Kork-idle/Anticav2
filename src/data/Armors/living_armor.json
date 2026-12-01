@@ -1,0 +1,17 @@
+{
+  "id": "living_armor",
+  "name": "Living Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Living_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c4/Living_Armor.gif",
+  "levelReq": "180",
+  "vocation": "Sorcerers and Druids",
+  "armor": "13",
+  "bonus": "Magic Level +2",
+  "protection": "Earth +12%, Fire -5%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "3",
+  "weight": "48.00",
+  "droppedBy": "Plagueroot."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "basic_snake_skin_scroll",
+  "name": "Basic Snake Skin Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Basic_Snake_Skin_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d4/Basic_Snake_Skin_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Basic de Snake Skin (Proteção de Terra).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Criaturas Echo Wardens."
+}

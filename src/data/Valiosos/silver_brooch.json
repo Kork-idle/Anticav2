@@ -1,0 +1,11 @@
+{
+  "id": "silver_brooch",
+  "name": "Silver Brooch",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Silver_Brooch.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2e/Silver_Brooch.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.16",
+  "droppedBy": "Adult Goanna, Ashmunrah, Banshee, Dawnfire Asura, Elder Mummy, Horestis, Hulking Prehemoth, Lion Hydra, Mantosaurus, Mercurial Menace, Midnight Asura, Mummy, Naga Archer, Plaguesmith, Ripper Spectre, Spectre, Swan Maiden, The Ravager, True Midnight Asura, Two-Headed Turtle, Usurper Archer, Werelion, Zugurosh."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "vial_of_hatred",
+  "name": "Vial of Hatred",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Vial_of_Hatred.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2a/Vial_of_Hatred.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.10",
+  "droppedBy": "Goshnar's Hatred."
+}

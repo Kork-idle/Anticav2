@@ -1,0 +1,11 @@
+{
+  "id": "fiery_heart",
+  "name": "Fiery Heart",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Fiery_Heart.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7d/Fiery_Heart.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.15",
+  "droppedBy": "Blazing Fire Elemental, Blistering Fire Elemental, Hellfire Fighter, Hellhound, Fire Overlord, Lava Golem, Magma Crawler, Thornfire Wolf, Vulcongra, Weeper."
+}

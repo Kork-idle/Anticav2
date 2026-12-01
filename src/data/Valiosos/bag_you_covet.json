@@ -1,0 +1,11 @@
+{
+  "id": "bag_you_covet",
+  "name": "Bag You Covet",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Bag_You_Covet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fb/Bag_You_Covet.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.00",
+  "droppedBy": "Bakragore, Chagorz, Ichgahal, Murcion, Vemiath."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "daramian_waraxe",
+  "name": "Daramian Waraxe",
+  "category": "axe",
+  "sprite": "assets/axes/Daramian_Waraxe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2d/Daramian_Waraxe.gif",
+  "levelReq": "25",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "39",
+  "elementalDamage": "Nenhum",
+  "defense": "15",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "52.50",
+  "droppedBy": "Ancient Scarab, Ancient Spawn of Morgathla, Grave Guard, The Ravager."
+}

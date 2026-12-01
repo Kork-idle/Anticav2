@@ -1,0 +1,11 @@
+{
+  "id": "sun_brooch",
+  "name": "Sun Brooch",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Sun_Brooch.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1c/Sun_Brooch.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.80",
+  "droppedBy": "Feral Werecrocodile.\nDurante Invasões:\nAyana the Crimson Curse."
+}

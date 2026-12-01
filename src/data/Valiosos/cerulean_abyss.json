@@ -1,0 +1,11 @@
+{
+  "id": "cerulean_abyss",
+  "name": "Cerulean Abyss",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Cerulean_Abyss.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b1/Cerulean_Abyss.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.75",
+  "droppedBy": "Desconhecido."
+}

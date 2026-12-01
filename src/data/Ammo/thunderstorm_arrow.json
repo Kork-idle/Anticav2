@@ -1,0 +1,12 @@
+{
+  "id": "thunderstorm_arrow",
+  "name": "Thunderstorm Arrow",
+  "category": "ammo",
+  "sprite": "assets/ammo/Thunderstorm_Arrow.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f9/Thunderstorm_Arrow.gif",
+  "levelReq": "125",
+  "attack": "21",
+  "elementalDamage": "Energy",
+  "weight": "0.80",
+  "droppedBy": "Ninguém."
+}

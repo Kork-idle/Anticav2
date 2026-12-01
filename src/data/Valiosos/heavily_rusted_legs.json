@@ -1,0 +1,11 @@
+{
+  "id": "heavily_rusted_legs",
+  "name": "Heavily Rusted Legs",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Heavily_Rusted_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/92/Heavily_Rusted_Legs.gif",
+  "attributes": "Pode-se desenferrujar.",
+  "stackable": "",
+  "weight": "70.00",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "royal_draken_mail",
+  "name": "Royal Draken Mail",
+  "category": "armor",
+  "sprite": "assets/armors/Royal_Draken_Mail.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/28/Royal_Draken_Mail.gif",
+  "levelReq": "100",
+  "vocation": "Knights",
+  "armor": "16",
+  "bonus": "Shielding +3",
+  "protection": "Physical +5%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "3",
+  "weight": "130.00",
+  "droppedBy": "Ninguém."
+}

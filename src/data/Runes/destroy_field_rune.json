@@ -1,0 +1,16 @@
+{
+  "id": "destroy_field_rune",
+  "name": "Destroy Field Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Destroy_Field_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7a/Destroy_Field_Rune.gif",
+  "spellWords": "adito grav",
+  "vocation": "Druids, Sorcerers, Paladins e Monks",
+  "premiumOnly": "",
+  "levelToMake": "17",
+  "levelToUse": "17",
+  "magicLevelToUse": "3",
+  "manaToMake": "120",
+  "soulPoints": "2",
+  "effect": "Destrói campos de fogo, veneno e energia, a qualquer distância, desde que não exista nada bloqueando o caminho."
+}

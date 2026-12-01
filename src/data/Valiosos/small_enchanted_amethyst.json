@@ -1,0 +1,11 @@
+{
+  "id": "small_enchanted_amethyst",
+  "name": "Small Enchanted Amethyst",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Small_Enchanted_Amethyst.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/23/Small_Enchanted_Amethyst.gif",
+  "attributes": "Pode-se dar \"Use\".",
+  "stackable": "",
+  "weight": "0.10",
+  "droppedBy": "Chasm Spawn, Dark Magician, Deepworm, Grand Commander Soeren, Grand Chaplain Gaunder, Kroazur, Mad Scientist, Nymph, Pixie, Sharpclaw, Werebadger, Werehyaena."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "alicorn_ring",
+  "name": "Alicorn Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Alicorn_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2d/Alicorn_Ring.gif",
+  "levelReq": "400",
+  "vocation": "Paladins",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Holy Magic Level +1",
+  "protection": "Fire +4%, Earth +4%, Energy +4%, Ice +4%",
+  "weight": "0.85",
+  "droppedBy": "Magma Bubble."
+}

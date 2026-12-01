@@ -1,0 +1,11 @@
+{
+  "id": "broken_shamanic_staff",
+  "name": "Broken Shamanic Staff",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Broken_Shamanic_Staff.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/29/Broken_Shamanic_Staff.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.28",
+  "droppedBy": "Ogre Sage, Ogre Shaman, Orc Cult Priest, Orc Shaman, Scar Tribe Shaman."
+}

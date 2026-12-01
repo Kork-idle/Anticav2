@@ -1,0 +1,17 @@
+{
+  "id": "leather_legs",
+  "name": "Leather Legs",
+  "category": "leg",
+  "sprite": "assets/legs/Leather_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/07/Leather_Legs.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "18.00",
+  "droppedBy": "Bandit, Crazed Dwarf, Dwarf, Dwarf Miner, Gang Member, Minotaur Mage, Poacher, Smuggler, Usurper Knight.\nDurante Invasões:\nApprentice Sheng, Arthom the Hunter."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "izcandar_s_sundial",
+  "name": "Izcandar's Sundial",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Izcandar's_Sundial.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c5/Izcandar%27s_Sundial.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.70",
+  "droppedBy": "Izcandar the Banished."
+}

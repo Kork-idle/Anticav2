@@ -1,0 +1,20 @@
+{
+  "id": "umbral_hammer",
+  "name": "Umbral Hammer",
+  "category": "club",
+  "sprite": "assets/clubs/Umbral_Hammer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4a/Umbral_Hammer.gif",
+  "levelReq": "120",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "53",
+  "elementalDamage": "Nenhum",
+  "defense": "30",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "1",
+  "tier": "3",
+  "weight": "165.00",
+  "droppedBy": "The Last Lore Keeper.\nDurante Invasões:\nGaz'Haragoth."
+}

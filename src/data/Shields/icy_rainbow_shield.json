@@ -1,0 +1,15 @@
+{
+  "id": "icy_rainbow_shield",
+  "name": "Icy Rainbow Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Icy_Rainbow_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/5f/Icy_Rainbow_Shield.gif",
+  "levelReq": "100",
+  "vocation": "Knights",
+  "slots": "0",
+  "defense": "51",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "69.00",
+  "droppedBy": "Ninguém."
+}

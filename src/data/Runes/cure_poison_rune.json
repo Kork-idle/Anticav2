@@ -1,0 +1,16 @@
+{
+  "id": "cure_poison_rune",
+  "name": "Cure Poison Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Cure_Poison_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f7/Cure_Poison_Rune.gif",
+  "spellWords": "adana pox",
+  "vocation": "Druids",
+  "premiumOnly": "",
+  "levelToMake": "15",
+  "levelToUse": "15",
+  "magicLevelToUse": "0",
+  "manaToMake": "200",
+  "soulPoints": "1",
+  "effect": "Cura envenenamento."
+}

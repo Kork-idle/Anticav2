@@ -1,0 +1,11 @@
+{
+  "id": "holy_resilience",
+  "name": "Holy Resilience",
+  "category": "potion",
+  "sprite": "assets/potions/Holy_Resilience.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ea/Holy_Resilience.gif",
+  "attributes": "Aumenta a proteção em 8% por uma hora.",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém"
+}

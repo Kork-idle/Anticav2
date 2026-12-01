@@ -1,0 +1,17 @@
+{
+  "id": "enchanted_turtle_amulet",
+  "name": "Enchanted Turtle Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Enchanted_Turtle_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ef/Enchanted_Turtle_Amulet.gif",
+  "levelReq": "200",
+  "vocation": "Knights",
+  "armor": "3",
+  "charges": "-",
+  "durationMin": "120",
+  "attributes": "Nenhum.",
+  "bonus": "Sword Fighting +3, Club Fighting +3, Axe Fighting +3",
+  "protection": "Physical +7%, Ice +15%",
+  "weight": "4.80",
+  "droppedBy": "Timira the Many-Headed."
+}

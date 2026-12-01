@@ -1,0 +1,11 @@
+{
+  "id": "tibia_coins",
+  "name": "Tibia Coins",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Tibia_Coins.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1a/Tibia_Coins.gif",
+  "attributes": "Pode ser usado para comprar itens na Store.",
+  "stackable": "",
+  "weight": "0.00",
+  "droppedBy": "Ninguém."
+}

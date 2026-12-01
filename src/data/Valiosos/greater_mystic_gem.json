@@ -1,0 +1,11 @@
+{
+  "id": "greater_mystic_gem",
+  "name": "Greater Mystic Gem",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Greater_Mystic_Gem.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/06/Greater_Mystic_Gem.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.20",
+  "droppedBy": "Criaturas Demoníacas e Bosses."
+}

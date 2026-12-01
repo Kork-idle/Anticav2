@@ -1,0 +1,11 @@
+{
+  "id": "piece_of_dead_brain",
+  "name": "Piece of Dead Brain",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Piece_of_Dead_Brain.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/85/Piece_of_Dead_Brain.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.32",
+  "droppedBy": "Braindeath, Brain Squid, Rage Squid, Squid Warden."
+}

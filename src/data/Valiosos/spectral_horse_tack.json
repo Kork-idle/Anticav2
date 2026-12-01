@@ -1,0 +1,11 @@
+{
+  "id": "spectral_horse_tack",
+  "name": "Spectral Horse Tack",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Spectral_Horse_Tack.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6f/Spectral_Horse_Tack.gif",
+  "attributes": "Doma uma criatura específica.",
+  "stackable": "",
+  "weight": "0.80",
+  "droppedBy": "Goshnar's Cruelty, Goshnar's Greed, Goshnar's Hatred, Goshnar's Malice, Goshnar's Megalomania, Goshnar's Spite."
+}

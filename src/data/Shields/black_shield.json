@@ -1,0 +1,15 @@
+{
+  "id": "black_shield",
+  "name": "Black Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Black_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e7/Black_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "24",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "42.00",
+  "droppedBy": "Bruise Payne, Candy Horror, Gloom Maw, Lost Basher, Lost Berserker, Magma Crawler, Mummy, Mutated Bat, Priestess, Sandstone Scorpion, Thanatursus, Werehyaena Shaman, Wiggler."
+}

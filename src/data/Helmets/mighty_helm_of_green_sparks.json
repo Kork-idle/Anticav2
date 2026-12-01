@@ -1,0 +1,17 @@
+{
+  "id": "mighty_helm_of_green_sparks",
+  "name": "Mighty Helm of Green Sparks",
+  "category": "helmet",
+  "sprite": "assets/helmets/Mighty_Helm_of_Green_Sparks.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e8/Mighty_Helm_of_Green_Sparks.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "6",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "46.00",
+  "droppedBy": "Doctor Perhaps."
+}

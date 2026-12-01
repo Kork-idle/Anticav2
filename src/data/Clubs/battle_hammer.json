@@ -1,0 +1,20 @@
+{
+  "id": "battle_hammer",
+  "name": "Battle Hammer",
+  "category": "club",
+  "sprite": "assets/clubs/Battle_Hammer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b1/Battle_Hammer.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "24",
+  "elementalDamage": "Nenhum",
+  "defense": "14",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "68.00",
+  "droppedBy": "Black Knight, Cyclops Smith, Demon Skeleton, Dwarf Guard, Plaguesmith, Tortoise, Young Sea Serpent, Zombie, Herald of Fire."
+}

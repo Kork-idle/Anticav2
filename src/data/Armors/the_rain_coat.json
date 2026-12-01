@@ -1,0 +1,17 @@
+{
+  "id": "the_rain_coat",
+  "name": "The Rain Coat",
+  "category": "armor",
+  "sprite": "assets/armors/The_Rain_Coat.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e2/The_Rain_Coat.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "32.00",
+  "droppedBy": "Mephiles."
+}

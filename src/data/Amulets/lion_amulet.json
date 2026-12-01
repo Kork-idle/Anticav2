@@ -1,0 +1,17 @@
+{
+  "id": "lion_amulet",
+  "name": "Lion Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Lion_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/21/Lion_Amulet.gif",
+  "levelReq": "230",
+  "vocation": "Todas",
+  "armor": "3",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Physical +3%, Ice +7%",
+  "weight": "5.20",
+  "droppedBy": "Ancient Lion Knight, Drume."
+}

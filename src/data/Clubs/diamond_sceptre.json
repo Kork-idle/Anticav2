@@ -1,0 +1,20 @@
+{
+  "id": "diamond_sceptre",
+  "name": "Diamond Sceptre",
+  "category": "club",
+  "sprite": "assets/clubs/Diamond_Sceptre.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/02/Diamond_Sceptre.gif",
+  "levelReq": "25",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "34",
+  "elementalDamage": "Nenhum",
+  "defense": "18",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "15.00",
+  "droppedBy": "Animated Feather, Annihilon, Blemished Spawn, Cursed Book, Enfeebled Silencer, Girtablilu Warrior, Gore Horn, Hulking Carnisylvan, Icecold Book, Ice Witch, Juvenile Bashmu, Massive Earth Elemental, Nightmare Scion, Ogre Ruffian, Poisonous Carnisylvan, Silencer, Squid Warden, Swan Maiden, Varnished Diremaw, Zavarash."
+}

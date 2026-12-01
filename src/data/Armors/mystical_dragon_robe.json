@@ -1,0 +1,17 @@
+{
+  "id": "mystical_dragon_robe",
+  "name": "Mystical Dragon Robe",
+  "category": "armor",
+  "sprite": "assets/armors/Mystical_Dragon_Robe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d0/Mystical_Dragon_Robe.gif",
+  "levelReq": "300",
+  "vocation": "Druids",
+  "armor": "15",
+  "bonus": "Magic Level +3, Earth Magic Level +1",
+  "protection": "Fire +12%, Ice -6%",
+  "augments": "Terra Wave -> +3% Life Leech",
+  "slots": "1",
+  "tier": "4",
+  "weight": "38.00",
+  "droppedBy": "Dragon Hoard."
+}

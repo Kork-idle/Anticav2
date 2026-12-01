@@ -1,0 +1,20 @@
+{
+  "id": "scythe_of_the_reaper",
+  "name": "Scythe of the Reaper",
+  "category": "axe",
+  "sprite": "assets/axes/Scythe_of_the_Reaper.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cd/Scythe_of_the_Reaper.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Duas",
+  "attack": "16",
+  "elementalDamage": "Nenhum",
+  "defense": "6",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "30.00",
+  "droppedBy": "Boogey."
+}

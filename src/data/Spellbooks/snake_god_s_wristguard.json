@@ -1,0 +1,15 @@
+{
+  "id": "snake_god_s_wristguard",
+  "name": "Snake God's Wristguard",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Snake_God's_Wristguard.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/62/Snake_God%27s_Wristguard.gif",
+  "levelReq": "100",
+  "vocation": "Sorcerers and Druids",
+  "defense": "23",
+  "bonus": "Magic Level +3",
+  "protection": "Nenhuma.",
+  "slots": "0",
+  "weight": "28.00",
+  "droppedBy": "Draken Abomination, Draken Elite, Hatebreeder."
+}

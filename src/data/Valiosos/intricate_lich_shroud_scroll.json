@@ -1,0 +1,11 @@
+{
+  "id": "intricate_lich_shroud_scroll",
+  "name": "Intricate Lich Shroud Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Intricate_Lich_Shroud_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2a/Intricate_Lich_Shroud_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Intricate de Lich Shroud (Proteção de Morte).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

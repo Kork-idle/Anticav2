@@ -1,0 +1,12 @@
+{
+  "id": "simple_arrow",
+  "name": "Simple Arrow",
+  "category": "ammo",
+  "sprite": "assets/ammo/Simple_Arrow.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2d/Simple_Arrow.gif",
+  "levelReq": "0",
+  "attack": "20",
+  "elementalDamage": "Nenhum",
+  "weight": "0.60",
+  "droppedBy": "Dawnfly, Troll-Trained Salamander."
+}

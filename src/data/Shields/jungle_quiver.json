@@ -1,0 +1,15 @@
+{
+  "id": "jungle_quiver",
+  "name": "Jungle Quiver",
+  "category": "shield",
+  "sprite": "assets/shields/Jungle_Quiver.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c9/Jungle_Quiver.gif",
+  "levelReq": "150",
+  "vocation": "Paladins",
+  "slots": "0",
+  "defense": "",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "18.00",
+  "droppedBy": "Ratmiral Blackwhiskers."
+}

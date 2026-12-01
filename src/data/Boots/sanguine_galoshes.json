@@ -1,0 +1,17 @@
+{
+  "id": "sanguine_galoshes",
+  "name": "Sanguine Galoshes",
+  "category": "boot",
+  "sprite": "assets/boots/Sanguine_Galoshes.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/55/Sanguine_Galoshes.gif",
+  "levelReq": "500",
+  "vocation": "Druids",
+  "armor": "3",
+  "bonus": "Magic Level +2, Speed +10, Healing Magic Level +1",
+  "protection": "Protection Physical +2%, Fire +8%",
+  "augments": "Avatar of Nature -> -900s cooldown, Terra Wave -> +8% critical extra damage, Eternal Winter -> +8% critical extra damage",
+  "slots": "1",
+  "tier": "4",
+  "weight": "17.00",
+  "droppedBy": "Bakragore, Chagorz, Ichgahal, Murcion e Vemiath, dentro de uma Bag You Covet."
+}

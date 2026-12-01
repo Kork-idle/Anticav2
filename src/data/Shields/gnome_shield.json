@@ -1,0 +1,15 @@
+{
+  "id": "gnome_shield",
+  "name": "Gnome Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Gnome_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1c/Gnome_Shield.gif",
+  "levelReq": "200",
+  "vocation": "Knights and Paladins",
+  "slots": "1",
+  "defense": "50",
+  "skillBonus": "Shielding +2",
+  "protection": "Physical +6%, Energy +8%, Ice -2%",
+  "weight": "60.00",
+  "droppedBy": "The Count Of The Core, The Duke Of The Depths, The Baron from Below."
+}

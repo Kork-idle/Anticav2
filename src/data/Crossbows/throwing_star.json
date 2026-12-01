@@ -1,0 +1,20 @@
+{
+  "id": "throwing_star",
+  "name": "Throwing Star",
+  "category": "crossbow",
+  "sprite": "assets/crossbows/Throwing_Star.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/0a/Throwing_Star.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "range": "4",
+  "attack": "30",
+  "hitPercent": "0",
+  "bonus": "Nenhum",
+  "elementalDamage": "Nenhum",
+  "protection": "Nenhum",
+  "slots": "0",
+  "tier": "0",
+  "weight": "2.00",
+  "droppedBy": "Assassin, Bibby Bloodbath, Crypt Shambler, Demon Skeleton, Energy Elemental, Guard Captain Quaid, Knowledge Elemental, Orc Warlord, Pirate Corsair, Troll Legionnaire, Undead Elite Gladiator, Undead Gladiator.\nDurante Invasões:\nRukor Zad, Warlord Ruzad."
+}

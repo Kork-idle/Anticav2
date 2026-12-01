@@ -1,0 +1,20 @@
+{
+  "id": "dragon_hammer",
+  "name": "Dragon Hammer",
+  "category": "club",
+  "sprite": "assets/clubs/Dragon_Hammer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1f/Dragon_Hammer.gif",
+  "levelReq": "25",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "32",
+  "elementalDamage": "Nenhum",
+  "defense": "20",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "97.00",
+  "droppedBy": "Bulltaur Brute, Dragon, Orc Warlord.\nDurante Invasões:\nGrand Mother Foulscale, Orshabaal.\nDurante Eventos:\nTazhadur."
+}

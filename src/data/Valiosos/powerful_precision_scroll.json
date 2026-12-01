@@ -1,0 +1,11 @@
+{
+  "id": "powerful_precision_scroll",
+  "name": "Powerful Precision Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Powerful_Precision_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8c/Powerful_Precision_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Powerful de Precision (Skillboost de Distância).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

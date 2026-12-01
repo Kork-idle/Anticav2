@@ -1,0 +1,20 @@
+{
+  "id": "mean_knight_sword",
+  "name": "Mean Knight Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Mean_Knight_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/84/Mean_Knight_Sword.gif",
+  "levelReq": "0",
+  "vocation": "players without vocation",
+  "hands": "Uma",
+  "attack": "14",
+  "elementalDamage": "Nenhum",
+  "defense": "7",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "0",
+  "weight": "20.00",
+  "droppedBy": "Ninguém."
+}

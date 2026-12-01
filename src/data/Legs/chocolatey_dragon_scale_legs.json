@@ -1,0 +1,17 @@
+{
+  "id": "chocolatey_dragon_scale_legs",
+  "name": "Chocolatey Dragon Scale Legs",
+  "category": "leg",
+  "sprite": "assets/legs/Chocolatey_Dragon_Scale_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/56/Chocolatey_Dragon_Scale_Legs.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "2",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "18.00",
+  "droppedBy": "Durante Eventos:\nMirade (Criatura), Piñata Dragon."
+}

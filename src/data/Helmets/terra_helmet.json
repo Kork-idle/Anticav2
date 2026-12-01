@@ -1,0 +1,17 @@
+{
+  "id": "terra_helmet",
+  "name": "Terra Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Terra_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/af/Terra_Helmet.gif",
+  "levelReq": "230",
+  "vocation": "Knights",
+  "armor": "9",
+  "bonus": "Sword Fighting +2, Club Fighting +2, Axe Fighting +2",
+  "protection": "Physical +5%, Earth +5%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "3",
+  "weight": "31.00",
+  "droppedBy": "Count Vlarkorth, Duke Krule, Earl Osam, Lord Azaram, Sir Baeloc."
+}

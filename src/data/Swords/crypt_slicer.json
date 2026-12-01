@@ -1,0 +1,20 @@
+{
+  "id": "crypt_slicer",
+  "name": "Crypt Slicer",
+  "category": "sword",
+  "sprite": "assets/swords/Crypt_Slicer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a1/Crypt_Slicer.gif",
+  "levelReq": "450",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "58",
+  "elementalDamage": "Nenhum",
+  "defense": "33",
+  "defenseMod": "0",
+  "bonus": "Sword Fighting +4",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "4",
+  "weight": "80.00",
+  "droppedBy": "Ninguém."
+}

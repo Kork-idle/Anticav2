@@ -1,0 +1,16 @@
+{
+  "id": "stalagmite_rune",
+  "name": "Stalagmite Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Stalagmite_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/60/Stalagmite_Rune.gif",
+  "spellWords": "adori tera",
+  "vocation": "Druids, Sorcerers.",
+  "premiumOnly": "",
+  "levelToMake": "24",
+  "levelToUse": "24",
+  "magicLevelToUse": "3",
+  "manaToMake": "350",
+  "soulPoints": "2",
+  "effect": "Dano terra em um alvo."
+}

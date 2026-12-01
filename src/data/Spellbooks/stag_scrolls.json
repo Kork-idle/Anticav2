@@ -1,0 +1,15 @@
+{
+  "id": "stag_scrolls",
+  "name": "Stag Scrolls",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Stag_Scrolls.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/06/Stag_Scrolls.gif",
+  "levelReq": "350",
+  "vocation": "Druids",
+  "defense": "34",
+  "bonus": "Magic Level +5",
+  "protection": "Physical +2%, Death +5%",
+  "slots": "1",
+  "weight": "20.00",
+  "droppedBy": "Court Warlock."
+}

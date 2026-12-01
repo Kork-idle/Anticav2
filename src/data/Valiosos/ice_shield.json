@@ -1,0 +1,11 @@
+{
+  "id": "ice_shield",
+  "name": "Ice Shield",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Ice_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/37/Ice_Shield.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "35.00",
+  "droppedBy": "Izcandar the Banished, The Nightmare Beast."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "ferumbras_candy_hat",
+  "name": "Ferumbras' Candy Hat",
+  "category": "helmet",
+  "sprite": "assets/helmets/Ferumbras'_Candy_Hat.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b6/Ferumbras%27_Candy_Hat.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "8.50",
+  "droppedBy": "Durante Eventos:\nPiñata Dragon."
+}

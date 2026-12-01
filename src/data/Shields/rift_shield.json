@@ -1,0 +1,15 @@
+{
+  "id": "rift_shield",
+  "name": "Rift Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Rift_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/12/Rift_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "49",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "65.00",
+  "droppedBy": "Ferumbras Mortal Shell, Grimeleech, Hellflayer, Mazoran, Shulgrax, The Scourge of Oblivion, Vexclaw."
+}

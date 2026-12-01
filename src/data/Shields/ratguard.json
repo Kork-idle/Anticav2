@@ -1,0 +1,15 @@
+{
+  "id": "ratguard",
+  "name": "Ratguard",
+  "category": "shield",
+  "sprite": "assets/shields/Ratguard.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/85/Ratguard.gif",
+  "levelReq": "150",
+  "vocation": "Knights",
+  "slots": "1",
+  "defense": "50",
+  "skillBonus": "Nenhum.",
+  "protection": "Physical +3%, Death +3%",
+  "weight": "62.00",
+  "droppedBy": "The Greedking."
+}

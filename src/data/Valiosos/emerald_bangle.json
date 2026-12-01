@@ -1,0 +1,11 @@
+{
+  "id": "emerald_bangle",
+  "name": "Emerald Bangle",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Emerald_Bangle.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/38/Emerald_Bangle.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.79",
+  "droppedBy": "Adult Goanna, Annihilon, Chopper, Cursed Prospector, Ferumbras Mortal Shell, Freakish Lost Soul, Hand of Cursed Fate, Hellfire Fighter, Hulking Prehemoth, Naga Archer, Nightfiend, Nymph, Plaguesmith, Poisonous Carnisylvan, Ripper Spectre, Sopping Corpus, The Scourge of Oblivion, Two-Headed Turtle, Usurper Archer, Utua Stone Sting, Vampire, Vampire Bride, Varnished Diremaw, Waspoid, Werefox, Wyvern.\nDurante Invasões:\nFerumbras, Vicious Manbat, Zulazza the Corruptor."
+}

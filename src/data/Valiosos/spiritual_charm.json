@@ -1,0 +1,11 @@
+{
+  "id": "spiritual_charm",
+  "name": "Spiritual Charm",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Spiritual_Charm.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cf/Spiritual_Charm.gif",
+  "attributes": "Pode-se dar \"Use\".",
+  "stackable": "",
+  "weight": "10.00",
+  "droppedBy": "Durante Invasões:\nGaz'Haragoth."
+}

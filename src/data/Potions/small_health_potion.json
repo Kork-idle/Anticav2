@@ -1,0 +1,11 @@
+{
+  "id": "small_health_potion",
+  "name": "Small Health Potion",
+  "category": "potion",
+  "sprite": "assets/potions/Small_Health_Potion.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/56/Small_Health_Potion.gif",
+  "attributes": "Recupera HP quando usado.",
+  "stackable": "",
+  "weight": "2.65",
+  "droppedBy": "Ninguém."
+}

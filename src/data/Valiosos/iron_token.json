@@ -1,0 +1,11 @@
+{
+  "id": "iron_token",
+  "name": "Iron Token",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Iron_Token.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bc/Iron_Token.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.20",
+  "droppedBy": "Ninguém."
+}

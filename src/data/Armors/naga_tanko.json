@@ -1,0 +1,17 @@
+{
+  "id": "naga_tanko",
+  "name": "Naga Tanko",
+  "category": "armor",
+  "sprite": "assets/armors/Naga_Tanko.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bb/Naga_Tanko.gif",
+  "levelReq": "270",
+  "vocation": "Monks",
+  "armor": "10",
+  "bonus": "Fist Fighting +3, Magic Level +2",
+  "protection": "Physical +2%, Fire +6%",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "4",
+  "weight": "90.00",
+  "droppedBy": "Timira the Many-Headed"
+}

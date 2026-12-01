@@ -1,0 +1,17 @@
+{
+  "id": "flower_wreath",
+  "name": "Flower Wreath",
+  "category": "helmet",
+  "sprite": "assets/helmets/Flower_Wreath.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6e/Flower_Wreath.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "5.00",
+  "droppedBy": "Dryad, Nymph, Swan Maiden."
+}

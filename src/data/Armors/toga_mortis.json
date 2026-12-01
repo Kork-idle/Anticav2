@@ -1,0 +1,17 @@
+{
+  "id": "toga_mortis",
+  "name": "Toga Mortis",
+  "category": "armor",
+  "sprite": "assets/armors/Toga_Mortis.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4a/Toga_Mortis.gif",
+  "levelReq": "220",
+  "vocation": "Sorcerers",
+  "armor": "16",
+  "bonus": "Magic Level +4",
+  "protection": "Death +6%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "3",
+  "weight": "52.00",
+  "droppedBy": "King Zelos."
+}

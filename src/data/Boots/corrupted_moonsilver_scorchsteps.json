@@ -1,0 +1,17 @@
+{
+  "id": "corrupted_moonsilver_scorchsteps",
+  "name": "Corrupted Moonsilver Scorchsteps",
+  "category": "boot",
+  "sprite": "assets/boots/Corrupted_Moonsilver_Scorchsteps.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/09/Corrupted_Moonsilver_Scorchsteps.gif",
+  "levelReq": "700",
+  "vocation": "Paladins",
+  "armor": "4",
+  "bonus": "Speed + 20, Distance Fighting +2",
+  "protection": "Physical +5%, Holy +4%",
+  "augments": "Ethereal Barrage —> Critical Extra Damage +8%",
+  "slots": "1",
+  "tier": "4",
+  "weight": "16.40",
+  "droppedBy": "Banner's Nemesis."
+}

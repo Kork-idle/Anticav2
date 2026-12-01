@@ -1,0 +1,17 @@
+{
+  "id": "terra_hood",
+  "name": "Terra Hood",
+  "category": "helmet",
+  "sprite": "assets/helmets/Terra_Hood.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/30/Terra_Hood.gif",
+  "levelReq": "0",
+  "vocation": "Sorcerers and Druids",
+  "armor": "5",
+  "bonus": "Nenhum",
+  "protection": "Earth +4%, Fire -5%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "10.00",
+  "droppedBy": "Adult Goanna, Ancient Scarab, Ancient Spawn of Morgathla, Bramble Wyrmling, Clavius, Cobra Vizier, Court Warlock, Crazed Winter Vanguard, Cursed Book, Draken Abomination, Drume, Duke Krule, Glooth Bandit, Glooth Brigand, Hide, Hulking Carnisylvan, Ink Blob, Ink Splash, Lamassu, Scarlett Etzel, Thanatursus, The Unarmored Voidborn, Usurper Warlock, Young Goanna.\nDurante Invasões:\nArthom the Hunter."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "etcher",
+  "name": "Etcher",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Etcher.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c9/Etcher.gif",
+  "attributes": "Pode ser usado para remover todos os imbuements de um equipamento.",
+  "stackable": "",
+  "weight": "1.50",
+  "droppedBy": "Blight Mariner, Bluebeak, Hawk Hopper, Sir Leopold, Tropical Desolator."
+}

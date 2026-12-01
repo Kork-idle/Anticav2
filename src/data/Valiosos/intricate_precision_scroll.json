@@ -1,0 +1,11 @@
+{
+  "id": "intricate_precision_scroll",
+  "name": "Intricate Precision Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Intricate_Precision_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/30/Intricate_Precision_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Intricate de Precision (Skillboost de Distância).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "intricate_strike_scroll",
+  "name": "Intricate Strike Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Intricate_Strike_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f1/Intricate_Strike_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Intricate de Strike (Dano Crítico).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

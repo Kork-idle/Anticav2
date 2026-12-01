@@ -1,0 +1,11 @@
+{
+  "id": "maxxenius_head",
+  "name": "Maxxenius Head",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Maxxenius_Head.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/53/Maxxenius_Head.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.10",
+  "droppedBy": "Maxxenius."
+}

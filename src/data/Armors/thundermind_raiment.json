@@ -1,0 +1,17 @@
+{
+  "id": "thundermind_raiment",
+  "name": "Thundermind Raiment",
+  "category": "armor",
+  "sprite": "assets/armors/Thundermind_Raiment.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/35/Thundermind_Raiment.gif",
+  "levelReq": "200",
+  "vocation": "Sorcerers and Druids",
+  "armor": "15",
+  "bonus": "Magic Level +4",
+  "protection": "Energy +8%, Earth -8%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "55.00",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "sanguine_legs",
+  "name": "Sanguine Legs",
+  "category": "leg",
+  "sprite": "assets/legs/Sanguine_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/43/Sanguine_Legs.gif",
+  "levelReq": "500",
+  "vocation": "Knights",
+  "armor": "12",
+  "bonus": "Sword Fighting +4, Axe Fighting +4, Club Fighting +4",
+  "protection": "Physical +9%, Death +6%",
+  "augments": "Avatar of Steel -> -900s cooldown, Fierce Berserk -> +8% critical extra damage",
+  "slots": "0",
+  "tier": "4",
+  "weight": "38.00",
+  "droppedBy": "Bakragore, Chagorz, Ichgahal, Murcion e Vemiath, dentro de uma Bag You Covet."
+}

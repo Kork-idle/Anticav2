@@ -1,0 +1,18 @@
+{
+  "id": "siphoning_inferniarch_rod",
+  "name": "Siphoning Inferniarch Rod",
+  "category": "rod",
+  "sprite": "assets/rods/Siphoning_Inferniarch_Rod.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/08/Siphoning_Inferniarch_Rod.gif",
+  "levelReq": "300",
+  "vocation": "Druids",
+  "damageType": "Earth",
+  "bonus": "Magic Level +3, Earth Magic Level +1",
+  "protection": "Death +5%",
+  "modifiers": "Nenhum",
+  "averageDamage": "90-110",
+  "slots": "1",
+  "tier": "4",
+  "weight": "22.00",
+  "droppedBy": "Ninguém."
+}

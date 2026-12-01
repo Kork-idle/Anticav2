@@ -1,0 +1,11 @@
+{
+  "id": "energy_resilience",
+  "name": "Energy Resilience",
+  "category": "potion",
+  "sprite": "assets/potions/Energy_Resilience.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/86/Energy_Resilience.gif",
+  "attributes": "Aumenta a proteção em 8% por uma hora.",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém"
+}

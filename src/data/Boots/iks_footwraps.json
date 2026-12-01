@@ -1,0 +1,17 @@
+{
+  "id": "iks_footwraps",
+  "name": "Iks Footwraps",
+  "category": "boot",
+  "sprite": "assets/boots/Iks_Footwraps.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f8/Iks_Footwraps.gif",
+  "levelReq": "250",
+  "vocation": "Monks",
+  "armor": "2",
+  "bonus": "Fist Fighting +2",
+  "protection": "Fire +4%",
+  "augments": "Greater Flurry of Blows -> +8% base damage",
+  "slots": "1",
+  "tier": "4",
+  "weight": "8.00",
+  "droppedBy": "Mitmah Vanguard."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "eldritch_hood",
+  "name": "Eldritch Hood",
+  "category": "helmet",
+  "sprite": "assets/helmets/Eldritch_Hood.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/75/Eldritch_Hood.gif",
+  "levelReq": "250",
+  "vocation": "Druids",
+  "armor": "7",
+  "bonus": "Magic Level +2",
+  "protection": "Earth +7%",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "4",
+  "weight": "27.00",
+  "droppedBy": "The Brainstealer."
+}

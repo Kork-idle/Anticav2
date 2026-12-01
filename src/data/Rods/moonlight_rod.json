@@ -1,0 +1,18 @@
+{
+  "id": "moonlight_rod",
+  "name": "Moonlight Rod",
+  "category": "rod",
+  "sprite": "assets/rods/Moonlight_Rod.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b4/Moonlight_Rod.gif",
+  "levelReq": "13",
+  "vocation": "Druids",
+  "damageType": "Ice",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "19",
+  "slots": "0",
+  "tier": "1",
+  "weight": "21.00",
+  "droppedBy": "Animated Snowman, Black Vixen, Crazed Winter Rearguard, Golgordan, Herald of Fire, Latrivan, Minotaur Cult Prophet, Necropharus, Psychic Spirit Elemental, The Blazing Rose, The Flaming Orchid, The Lily Of Night, Vampire Bride, Werefox.\nDurante Invasões:\nFeroxa (Mortal)."
+}

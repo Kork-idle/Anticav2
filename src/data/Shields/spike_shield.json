@@ -1,0 +1,15 @@
+{
+  "id": "spike_shield",
+  "name": "Spike Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Spike_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6b/Spike_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "37",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "59.00",
+  "droppedBy": "Corym Charlatan, Corym Skirmisher, Corym Vanguard."
+}

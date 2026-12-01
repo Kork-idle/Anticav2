@@ -1,0 +1,17 @@
+{
+  "id": "ancient_amulet",
+  "name": "Ancient Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Ancient_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c6/Ancient_Amulet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "8.40",
+  "droppedBy": "Ancient Scarab, Fleshcrawler, The Ravager.\nDurante Invasões:\nOrshabaal."
+}

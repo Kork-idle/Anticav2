@@ -1,0 +1,15 @@
+{
+  "id": "amazon_shield",
+  "name": "Amazon Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Amazon_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/ff/Amazon_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "42",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "62.00",
+  "droppedBy": "Durante Invasões:\nOrc Warlord."
+}

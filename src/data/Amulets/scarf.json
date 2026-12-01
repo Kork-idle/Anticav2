@@ -1,0 +1,17 @@
+{
+  "id": "scarf",
+  "name": "Scarf",
+  "category": "amulet",
+  "sprite": "assets/amulets/Scarf.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bc/Scarf.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "2.00",
+  "droppedBy": "Cult Believer, Cult Enforcer, Cult Scholar, Hero, Novice of the Cult, Vicious Squire.\nDurante Eventos:\nGrynch Clan Goblin."
+}

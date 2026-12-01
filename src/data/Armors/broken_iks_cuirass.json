@@ -1,0 +1,17 @@
+{
+  "id": "broken_iks_cuirass",
+  "name": "Broken Iks Cuirass",
+  "category": "armor",
+  "sprite": "assets/armors/Broken_Iks_Cuirass.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c4/Broken_Iks_Cuirass.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "19.00",
+  "droppedBy": "Ahau, Iks Aucar."
+}

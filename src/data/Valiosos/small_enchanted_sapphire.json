@@ -1,0 +1,11 @@
+{
+  "id": "small_enchanted_sapphire",
+  "name": "Small Enchanted Sapphire",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Small_Enchanted_Sapphire.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d3/Small_Enchanted_Sapphire.gif",
+  "attributes": "Pode-se dar \"Use\".",
+  "stackable": "",
+  "weight": "0.10",
+  "droppedBy": "Cave Devourer, Crazed Summer Rearguard, Dark Faun, Darkfang, Deathling Scout, Deathling Spellsinger, Faun, Goggle Cake, Iks Aucar, Iks Churrascan, Shadowpelt, True Frost Flower Asura, Tunnel Tyrant, Werebear, Werelioness."
+}

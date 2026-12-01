@@ -1,0 +1,15 @@
+{
+  "id": "eldritch_shield",
+  "name": "Eldritch Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Eldritch_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/5b/Eldritch_Shield.gif",
+  "levelReq": "270",
+  "vocation": "Knights",
+  "slots": "1",
+  "defense": "51",
+  "skillBonus": "Nenhum.",
+  "protection": "Physical +4%",
+  "weight": "69.00",
+  "droppedBy": "The Brainstealer."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "flower_dress",
+  "name": "Flower Dress",
+  "category": "armor",
+  "sprite": "assets/armors/Flower_Dress.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/50/Flower_Dress.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "19.00",
+  "droppedBy": "Dryad."
+}

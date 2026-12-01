@@ -1,0 +1,17 @@
+{
+  "id": "plate_legs",
+  "name": "Plate Legs",
+  "category": "leg",
+  "sprite": "assets/legs/Plate_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6f/Plate_Legs.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "7",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "50.00",
+  "droppedBy": "Bibby Bloodbath, Bog Raider, Dragon, Giant Spider, Ghastly Dragon, Orc Cult Fanatic, Orc Leader, Orc Warlord, Renegade Orc, Sea Serpent, The Snapper, Undead Elite Gladiator, Undead Gladiator.\nDurante Invasões:\nCountess Sorrow, Grand Mother Foulscale, Warlord Ruzad."
+}

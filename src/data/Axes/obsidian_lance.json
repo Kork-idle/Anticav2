@@ -1,0 +1,20 @@
+{
+  "id": "obsidian_lance",
+  "name": "Obsidian Lance",
+  "category": "axe",
+  "sprite": "assets/axes/Obsidian_Lance.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/ff/Obsidian_Lance.gif",
+  "levelReq": "20",
+  "vocation": "Todas",
+  "hands": "Duas",
+  "attack": "34",
+  "elementalDamage": "Nenhum",
+  "defense": "10",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "80.00",
+  "droppedBy": "Energy Elemental, High Voltage Elemental, Killer Caiman, Lizard Sentinel, Mutated Bat, Orc Rider, Orc Marauder, Quara Hydromancer Scout, Rorc, Stalker, Thanatursus."
+}

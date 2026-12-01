@@ -1,0 +1,17 @@
+{
+  "id": "charmer_s_tiara",
+  "name": "Charmer's Tiara",
+  "category": "helmet",
+  "sprite": "assets/helmets/Charmer's_Tiara.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6c/Charmer%27s_Tiara.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "2",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "22.00",
+  "droppedBy": "Lizard Snakecharmer, Serpent Spawn, Lizard Magician."
+}

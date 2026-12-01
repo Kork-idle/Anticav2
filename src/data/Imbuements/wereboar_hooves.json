@@ -1,0 +1,11 @@
+{
+  "id": "wereboar_hooves",
+  "name": "Wereboar Hooves",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Wereboar_Hooves.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/0d/Wereboar_Hooves.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Bloodback, Wereboar.\nDurante Invasões:\nOwin (Criatura)."
+}

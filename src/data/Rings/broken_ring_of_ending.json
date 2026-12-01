@@ -1,0 +1,17 @@
+{
+  "id": "broken_ring_of_ending",
+  "name": "Broken Ring of Ending",
+  "category": "ring",
+  "sprite": "assets/rings/Broken_Ring_of_Ending.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/31/Broken_Ring_of_Ending.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Pode ser combinado a outro item.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "0.60",
+  "droppedBy": "Yielothax.\nDurante Eventos:\nLionet."
+}

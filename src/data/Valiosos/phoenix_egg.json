@@ -1,0 +1,11 @@
+{
+  "id": "phoenix_egg",
+  "name": "Phoenix Egg",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Phoenix_Egg.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/64/Phoenix_Egg.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.30",
+  "droppedBy": "Ninguém."
+}

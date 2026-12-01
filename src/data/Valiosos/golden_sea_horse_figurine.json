@@ -1,0 +1,11 @@
+{
+  "id": "golden_sea_horse_figurine",
+  "name": "Golden Sea Horse Figurine",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Golden_Sea_Horse_Figurine.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/60/Golden_Sea_Horse_Figurine.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "10.50",
+  "droppedBy": "Ninguém."
+}

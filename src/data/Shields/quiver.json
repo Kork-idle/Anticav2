@@ -1,0 +1,15 @@
+{
+  "id": "quiver",
+  "name": "Quiver",
+  "category": "shield",
+  "sprite": "assets/shields/Quiver.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2e/Quiver.gif",
+  "levelReq": "0",
+  "vocation": "Paladins",
+  "slots": "0",
+  "defense": "",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "17.00",
+  "droppedBy": "Ninguém."
+}

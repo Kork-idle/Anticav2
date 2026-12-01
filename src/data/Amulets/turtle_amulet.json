@@ -1,0 +1,17 @@
+{
+  "id": "turtle_amulet",
+  "name": "Turtle Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Turtle_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cb/Turtle_Amulet.gif",
+  "levelReq": "200",
+  "vocation": "Knights",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "4.80",
+  "droppedBy": "Timira the Many-Headed."
+}

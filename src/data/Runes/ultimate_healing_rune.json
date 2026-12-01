@@ -1,0 +1,16 @@
+{
+  "id": "ultimate_healing_rune",
+  "name": "Ultimate Healing Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Ultimate_Healing_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e7/Ultimate_Healing_Rune.gif",
+  "spellWords": "adura vita",
+  "vocation": "Druids",
+  "premiumOnly": "",
+  "levelToMake": "24",
+  "levelToUse": "24",
+  "magicLevelToUse": "4",
+  "manaToMake": "400",
+  "soulPoints": "3",
+  "effect": "Cura o próprio jogador. Não pode ser utilizada em outros personagens."
+}

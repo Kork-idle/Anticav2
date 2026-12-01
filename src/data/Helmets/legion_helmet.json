@@ -1,0 +1,17 @@
+{
+  "id": "legion_helmet",
+  "name": "Legion Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Legion_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c7/Legion_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "4",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "31.00",
+  "droppedBy": "Durante Invasões:\nRottie the Rotworm, Rotworm Queen."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "skullfrost_figurine",
+  "name": "Skullfrost Figurine",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Skullfrost_Figurine.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/82/Skullfrost_Figurine.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "6.50",
+  "droppedBy": "Ninguém."
+}

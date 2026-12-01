@@ -1,0 +1,11 @@
+{
+  "id": "spectral_horseshoe",
+  "name": "Spectral Horseshoe",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Spectral_Horseshoe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fe/Spectral_Horseshoe.gif",
+  "attributes": "Doma uma criatura específica.",
+  "stackable": "",
+  "weight": "1.20",
+  "droppedBy": "Goshnar's Cruelty, Goshnar's Greed, Goshnar's Hatred, Goshnar's Malice, Goshnar's Megalomania, Goshnar's Spite."
+}

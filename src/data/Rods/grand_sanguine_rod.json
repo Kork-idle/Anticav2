@@ -1,0 +1,18 @@
+{
+  "id": "grand_sanguine_rod",
+  "name": "Grand Sanguine Rod",
+  "category": "rod",
+  "sprite": "assets/rods/Grand_Sanguine_Rod.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c9/Grand_Sanguine_Rod.gif",
+  "levelReq": "600",
+  "vocation": "Druids",
+  "damageType": "Earth",
+  "bonus": "Magic Level +4, Ice Magic Level +1, Earth Magic Level +1",
+  "protection": "Death +7%",
+  "modifiers": "Critical extra damage +5%, Life Leech +6%, Mana Leech +3%",
+  "averageDamage": "112",
+  "slots": "2",
+  "tier": "4",
+  "weight": "24.00",
+  "droppedBy": "Bakragore dentro de uma Bag You Covet."
+}

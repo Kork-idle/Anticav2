@@ -1,0 +1,20 @@
+{
+  "id": "obsidian_truncheon",
+  "name": "Obsidian Truncheon",
+  "category": "club",
+  "sprite": "assets/clubs/Obsidian_Truncheon.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/86/Obsidian_Truncheon.gif",
+  "levelReq": "100",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "50",
+  "elementalDamage": "Nenhum",
+  "defense": "30",
+  "defenseMod": "+2",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "1",
+  "tier": "3",
+  "weight": "65.00",
+  "droppedBy": "Annihilon, Ferumbras Mortal Shell.\nDurante Invasões:\nFerumbras, Morgaroth."
+}

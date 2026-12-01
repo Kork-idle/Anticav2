@@ -1,0 +1,17 @@
+{
+  "id": "glacier_shoes",
+  "name": "Glacier Shoes",
+  "category": "boot",
+  "sprite": "assets/boots/Glacier_Shoes.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f3/Glacier_Shoes.gif",
+  "levelReq": "35",
+  "vocation": "Sorcerers and Druids",
+  "armor": "2",
+  "bonus": "Nenhum",
+  "protection": "Ice +5%, Energy -5%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "2",
+  "weight": "7.50",
+  "droppedBy": "Bluebeak, Foam Stalker, Icecold Book, Ice Witch, Seacrest Serpent, Soul-Broken Harbinger, Two-Headed Turtle, Usurper Archer, Varnished Diremaw.\nDurante Invasões:\nHirintror, Zushuka (Mortal)."
+}

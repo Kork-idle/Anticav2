@@ -1,0 +1,11 @@
+{
+  "id": "talon",
+  "name": "Talon",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Talon.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/eb/Talon.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.20",
+  "droppedBy": "Angry Demon, Anmothra, Defiler, Demon, Devourer (Criatura), Irahsae, Priestess, Rage Squid, Spiky Carnivor, Teneshpar, Vexclaw, Warlock, Yielothax, Zugurosh.\nDurante Invasões:\nGhazbaran, Morgaroth, Orshabaal, Arthom the Hunter."
+}

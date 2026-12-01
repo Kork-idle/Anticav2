@@ -1,0 +1,11 @@
+{
+  "id": "giant_emerald",
+  "name": "Giant Emerald",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Giant_Emerald.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/71/Giant_Emerald.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.50",
+  "droppedBy": "Arbaziloth, Count Vlarkorth, Court Warlock, Ghulosh, Rotrender, Urmahlullu the Weakened, Megasylvan Yselda, The Monster, Timira the Many-Headed.\nDurante Invasões:\nMorshabaal."
+}

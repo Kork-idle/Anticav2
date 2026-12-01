@@ -1,0 +1,11 @@
+{
+  "id": "eldritch_crystal",
+  "name": "Eldritch Crystal",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Eldritch_Crystal.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1e/Eldritch_Crystal.gif",
+  "attributes": "Doma uma criatura específica.",
+  "stackable": "",
+  "weight": "1.75",
+  "droppedBy": "The Brainstealer."
+}

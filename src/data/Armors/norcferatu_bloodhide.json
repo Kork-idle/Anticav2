@@ -1,0 +1,17 @@
+{
+  "id": "norcferatu_bloodhide",
+  "name": "Norcferatu Bloodhide",
+  "category": "armor",
+  "sprite": "assets/armors/Norcferatu_Bloodhide.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/86/Norcferatu_Bloodhide.gif",
+  "levelReq": "270",
+  "vocation": "Sorcerers",
+  "armor": "16",
+  "bonus": "Energy Magic Level +6, Fire Magic Level +3",
+  "protection": "Earth +8%",
+  "augments": "Ultimate Energy Strike -> +14% critical extra damage, Ultimate Energy Strike -> +5% critical hit chance",
+  "slots": "1",
+  "tier": "4",
+  "weight": "39.00",
+  "droppedBy": "Vladrukh."
+}

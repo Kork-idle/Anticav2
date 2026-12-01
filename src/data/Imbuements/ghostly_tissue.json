@@ -1,0 +1,11 @@
+{
+  "id": "ghostly_tissue",
+  "name": "Ghostly Tissue",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Ghostly_Tissue.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c9/Ghostly_Tissue.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.50",
+  "droppedBy": "Enraged Soul, Ghost, Tarnished Spirit."
+}

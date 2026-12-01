@@ -1,0 +1,20 @@
+{
+  "id": "sabre",
+  "name": "Sabre",
+  "category": "sword",
+  "sprite": "assets/swords/Sabre.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/66/Sabre.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "12",
+  "elementalDamage": "Nenhum",
+  "defense": "10",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "25.00",
+  "droppedBy": "Amazon, Crazed Summer Vanguard, Gozzler, Orc, Pirate Buccaneer, Pirate Corsair, Pirate Gunner, Sea Captain.\nDurante Invasões:\nXenia."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "pirate_knee_breeches",
+  "name": "Pirate Knee Breeches",
+  "category": "leg",
+  "sprite": "assets/legs/Pirate_Knee_Breeches.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/20/Pirate_Knee_Breeches.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "12.00",
+  "droppedBy": "Pirate Cook, Pirate Cutthroat, Pirate Quartermaster."
+}

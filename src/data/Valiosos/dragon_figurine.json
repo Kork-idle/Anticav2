@@ -1,0 +1,11 @@
+{
+  "id": "dragon_figurine",
+  "name": "Dragon Figurine",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Dragon_Figurine.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b5/Dragon_Figurine.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "6.50",
+  "droppedBy": "Izcandar the Banished, Phosphorus, The Nightmare Beast."
+}

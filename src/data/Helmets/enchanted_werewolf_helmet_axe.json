@@ -1,0 +1,17 @@
+{
+  "id": "enchanted_werewolf_helmet_axe",
+  "name": "Enchanted Werewolf Helmet (Axe)",
+  "category": "helmet",
+  "sprite": "assets/helmets/Enchanted_Werewolf_Helmet_(Axe).gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/77/Enchanted_Werewolf_Helmet_%28Axe%29.gif",
+  "levelReq": "100",
+  "vocation": "Knights",
+  "armor": "9",
+  "bonus": "Axe Fighting +1",
+  "protection": "Physical +4%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "25.00",
+  "droppedBy": "Ninguém."
+}

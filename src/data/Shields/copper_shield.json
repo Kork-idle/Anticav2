@@ -1,0 +1,15 @@
+{
+  "id": "copper_shield",
+  "name": "Copper Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Copper_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cc/Copper_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "25",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "63.00",
+  "droppedBy": "Dwarf, Orc Warrior.\nDurante Invasões:\nRottie the Rotworm."
+}

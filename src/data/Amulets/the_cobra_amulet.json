@@ -1,0 +1,17 @@
+{
+  "id": "the_cobra_amulet",
+  "name": "The Cobra Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/The_Cobra_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/57/The_Cobra_Amulet.gif",
+  "levelReq": "250",
+  "vocation": "Todas",
+  "armor": "4",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Death +9%",
+  "weight": "5.30",
+  "droppedBy": "Scarlett Etzel."
+}

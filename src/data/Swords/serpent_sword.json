@@ -1,0 +1,20 @@
+{
+  "id": "serpent_sword",
+  "name": "Serpent Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Serpent_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/79/Serpent_Sword.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "18",
+  "elementalDamage": "8 Earth",
+  "defense": "15",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "41.00",
+  "droppedBy": "Adult Goanna, Afflicted Strider, Cobra Vizier, Dragon, Gozzler, Menacing Carnivor, Naga Warrior, Noxious Ripptor, Omnivora, Ripper Spectre, Sea Serpent, Thalas, Werelioness, Wiggler, Young Goanna.\nDurante Invasões:\nWeakened Shlorg."
+}

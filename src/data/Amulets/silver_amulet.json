@@ -1,0 +1,17 @@
+{
+  "id": "silver_amulet",
+  "name": "Silver Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Silver_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/18/Silver_Amulet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "200",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Earth +10%",
+  "weight": "5.00",
+  "droppedBy": "Adept of the Cult, Arachnophobica, Arbaziloth, Banshee, Big Boss Trolliver, Candy Floss Elemental, Energy Elemental, Exotic Cave Spider, Golgordan, Island Troll, Latrivan, Midnight Asura, Mummy, Mutated Human, Sir Leonard, Sir Leopold, Troll, Troll Champion, Troll Guard, True Midnight Asura, Young Goanna.\nDurante Invasões:\nGhazbaran, Orshabaal, Willi Wasp."
+}

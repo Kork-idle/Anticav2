@@ -1,0 +1,17 @@
+{
+  "id": "prismatic_ring",
+  "name": "Prismatic Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Prismatic_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cb/Prismatic_Ring.gif",
+  "levelReq": "120",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "60",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Physical +10%, Energy +8%",
+  "weight": "1.05",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "twin_sun_charm",
+  "name": "Twin Sun Charm",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Twin_Sun_Charm.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c7/Twin_Sun_Charm.gif",
+  "attributes": "Pode-se dar \"Use\".",
+  "stackable": "",
+  "weight": "10.00",
+  "droppedBy": "Durante Invasões:\nGaz'Haragoth."
+}

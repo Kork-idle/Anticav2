@@ -1,0 +1,11 @@
+{
+  "id": "draken_sulphur",
+  "name": "Draken Sulphur",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Draken_Sulphur.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/51/Draken_Sulphur.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.68",
+  "droppedBy": "Draken Elite, Draken Spellweaver, Paiz the Pauperizer."
+}

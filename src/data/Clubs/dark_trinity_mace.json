@@ -1,0 +1,20 @@
+{
+  "id": "dark_trinity_mace",
+  "name": "Dark Trinity Mace",
+  "category": "club",
+  "sprite": "assets/clubs/Dark_Trinity_Mace.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e4/Dark_Trinity_Mace.gif",
+  "levelReq": "120",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "51",
+  "elementalDamage": "Nenhum",
+  "defense": "32",
+  "defenseMod": "-1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "4",
+  "weight": "99.00",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "wolf_tooth_chain_quest",
+  "name": "Wolf Tooth Chain (Quest)",
+  "category": "amulet",
+  "sprite": "assets/amulets/Wolf_Tooth_Chain_(Quest).gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/18/Wolf_Tooth_Chain_%28Quest%29.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "3.30",
+  "droppedBy": "Ninguém."
+}

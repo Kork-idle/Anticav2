@@ -1,0 +1,11 @@
+{
+  "id": "waspoid_wing",
+  "name": "Waspoid Wing",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Waspoid_Wing.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/69/Waspoid_Wing.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.90",
+  "droppedBy": "Chopper, Waspoid."
+}

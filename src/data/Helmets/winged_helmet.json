@@ -1,0 +1,17 @@
+{
+  "id": "winged_helmet",
+  "name": "Winged Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Winged_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bc/Winged_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "10",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "4",
+  "weight": "12.00",
+  "droppedBy": "Ninguém"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "spiked_squelcher",
+  "name": "Spiked Squelcher",
+  "category": "club",
+  "sprite": "assets/clubs/Spiked_Squelcher.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/81/Spiked_Squelcher.gif",
+  "levelReq": "30",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "41",
+  "elementalDamage": "Nenhum",
+  "defense": "21",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "2",
+  "weight": "68.00",
+  "droppedBy": "Bloodback, Braindeath, Bretzecutioner, Cliff Strider, Cyclops Smith, Drillworm, Falcon Knight, Flameborn, Grand Chaplain Gaunder, Hellspawn, Iks Yapunac, Juggernaut, Lost Basher, Lost Berserker, Lost Exile, Lost Husher, Moohtant, Orclops Doomhauler, Orclops Ravager, Retching Horror, Rustheap Golem, Shadowpelt, Stampor, Stone Devourer, The Souldespoiler, Tromphonyte, Werebear, Werelion, Worker Golem."
+}

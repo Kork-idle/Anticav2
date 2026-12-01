@@ -1,0 +1,20 @@
+{
+  "id": "executioner",
+  "name": "Executioner",
+  "category": "axe",
+  "sprite": "assets/axes/Executioner.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cb/Executioner.gif",
+  "levelReq": "85",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "51",
+  "elementalDamage": "Nenhum",
+  "defense": "20",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "3",
+  "weight": "99.00",
+  "droppedBy": "Hellgorak, Horadron, Kerberos, The Enraged Thorn Knight, Prince Drazzak, World Devourer."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "tiara_of_power",
+  "name": "Tiara of Power",
+  "category": "helmet",
+  "sprite": "assets/helmets/Tiara_of_Power.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e8/Tiara_of_Power.gif",
+  "levelReq": "100",
+  "vocation": "Sorcerers and Druids",
+  "armor": "7",
+  "bonus": "Speed +20",
+  "protection": "Energy +8%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "11.50",
+  "droppedBy": "Anomaly, Outburst, Rupture, World Devourer."
+}

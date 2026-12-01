@@ -1,0 +1,11 @@
+{
+  "id": "strike_enhancement",
+  "name": "Strike Enhancement",
+  "category": "potion",
+  "sprite": "assets/potions/Strike_Enhancement.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d5/Strike_Enhancement.gif",
+  "attributes": "Aumenta a chance de causar dano crítico em 5% por uma hora.",
+  "stackable": "",
+  "weight": "2.10",
+  "droppedBy": "Ninguém"
+}

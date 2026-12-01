@@ -1,0 +1,17 @@
+{
+  "id": "bridal_wreath",
+  "name": "Bridal Wreath",
+  "category": "helmet",
+  "sprite": "assets/helmets/Bridal_Wreath.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cb/Bridal_Wreath.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "18.00",
+  "droppedBy": "Ninguém."
+}

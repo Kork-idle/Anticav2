@@ -1,0 +1,11 @@
+{
+  "id": "figurine_of_spite",
+  "name": "Figurine of Spite",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Figurine_of_Spite.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/9c/Figurine_of_Spite.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.10",
+  "droppedBy": "Goshnar's Spite."
+}

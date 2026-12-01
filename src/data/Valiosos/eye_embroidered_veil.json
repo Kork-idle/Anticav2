@@ -1,0 +1,11 @@
+{
+  "id": "eye_embroidered_veil",
+  "name": "Eye-Embroidered Veil",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Eye-Embroidered_Veil.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/23/Eye-Embroidered_Veil.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "25.00",
+  "droppedBy": "Amenef The Burning, Neferi The Spy, Sister Hetai."
+}

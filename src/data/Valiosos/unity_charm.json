@@ -1,0 +1,11 @@
+{
+  "id": "unity_charm",
+  "name": "Unity Charm",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Unity_Charm.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ec/Unity_Charm.gif",
+  "attributes": "Pode-se dar \"Use\".",
+  "stackable": "",
+  "weight": "10.00",
+  "droppedBy": "Durante Invasões:\nGaz'Haragoth."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "ball_gown",
+  "name": "Ball Gown",
+  "category": "armor",
+  "sprite": "assets/armors/Ball_Gown.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7e/Ball_Gown.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "25.00",
+  "droppedBy": "Ninguém"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "heavy_machete",
+  "name": "Heavy Machete",
+  "category": "sword",
+  "sprite": "assets/swords/Heavy_Machete.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/87/Heavy_Machete.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "16",
+  "elementalDamage": "Nenhum",
+  "defense": "10",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "18.40",
+  "droppedBy": "Cobra Assassin, Cyclops Smith, Efreet, Marid, Menacing Carnivor, Merikh the Slaughterer."
+}

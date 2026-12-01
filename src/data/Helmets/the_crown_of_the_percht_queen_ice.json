@@ -1,0 +1,17 @@
+{
+  "id": "the_crown_of_the_percht_queen_ice",
+  "name": "The Crown of the Percht Queen (Ice)",
+  "category": "helmet",
+  "sprite": "assets/helmets/The_Crown_of_the_Percht_Queen_(Ice).gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e5/The_Crown_of_the_Percht_Queen_%28Ice%29.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "19.00",
+  "droppedBy": "Durante Eventos:\nThe Percht Queen."
+}

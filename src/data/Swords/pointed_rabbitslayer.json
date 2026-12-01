@@ -1,0 +1,20 @@
+{
+  "id": "pointed_rabbitslayer",
+  "name": "Pointed Rabbitslayer",
+  "category": "sword",
+  "sprite": "assets/swords/Pointed_Rabbitslayer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fb/Pointed_Rabbitslayer.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "16",
+  "elementalDamage": "Nenhum",
+  "defense": "8",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "1.60",
+  "droppedBy": "Dirtbeard."
+}

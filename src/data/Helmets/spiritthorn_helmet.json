@@ -1,0 +1,17 @@
+{
+  "id": "spiritthorn_helmet",
+  "name": "Spiritthorn Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Spiritthorn_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3e/Spiritthorn_Helmet.gif",
+  "levelReq": "400",
+  "vocation": "Knights",
+  "armor": "12",
+  "bonus": "Sword Fighting +3, Club Fighting +3, Axe Fighting +3",
+  "protection": "Physical +6%, Energy +10%",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "4",
+  "weight": "44.00",
+  "droppedBy": "Magma Bubble."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "spellbook",
+  "name": "Spellbook",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Spellbook.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7e/Spellbook.gif",
+  "levelReq": "0",
+  "vocation": "Sorcerers and Druids",
+  "defense": "23",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "slots": "1",
+  "weight": "18.00",
+  "droppedBy": "Banshee, Bonelord, Braindeath, Clavius, Dark Carnisylvan, Death Priest, Dwarf Geomancer, Elder Bonelord, Lich.\nDurante Invasões:\nGravelord Oshuran, The Evil Eye."
+}

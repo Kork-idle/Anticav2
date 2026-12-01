@@ -1,0 +1,15 @@
+{
+  "id": "arcane_ratbook",
+  "name": "Arcane Ratbook",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Arcane_Ratbook.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d0/Arcane_Ratbook.gif",
+  "levelReq": "150",
+  "vocation": "Sorcerers",
+  "defense": "30",
+  "bonus": "Magic Level +3, Death Magic Level +1",
+  "protection": "Physical +2%",
+  "slots": "1",
+  "weight": "18.00",
+  "droppedBy": "The Greedking."
+}

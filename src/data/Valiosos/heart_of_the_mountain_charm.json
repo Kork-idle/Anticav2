@@ -1,0 +1,11 @@
+{
+  "id": "heart_of_the_mountain_charm",
+  "name": "Heart of the Mountain Charm",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Heart_of_the_Mountain_Charm.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/64/Heart_of_the_Mountain_Charm.gif",
+  "attributes": "Pode-se dar \"Use\".",
+  "stackable": "",
+  "weight": "10.00",
+  "droppedBy": "The Sandking, The Source Of Corruption."
+}

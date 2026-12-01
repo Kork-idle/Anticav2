@@ -1,0 +1,20 @@
+{
+  "id": "katana",
+  "name": "Katana",
+  "category": "sword",
+  "sprite": "assets/swords/Katana.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d0/Katana.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "16",
+  "elementalDamage": "Nenhum",
+  "defense": "12",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "31.00",
+  "droppedBy": "Naga Warrior, Stalker, Vampire.\nDurante Invasões:\nRottie the Rotworm."
+}

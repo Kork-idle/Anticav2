@@ -1,0 +1,11 @@
+{
+  "id": "proficiency_catalyst",
+  "name": "Proficiency Catalyst",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Proficiency_Catalyst.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4e/Proficiency_Catalyst.gif",
+  "attributes": "Fornece 25.000 pontos de experiência em uma arma no Sistema de Proficiência de Armas.",
+  "stackable": "",
+  "weight": "5.00",
+  "droppedBy": "Blight Mariner, Criaturas Echo Warden, Herald of Fire, Inkwing, Sir Leonard, Sir Leopold, Tropical Desolator, Wrathful Archivist."
+}

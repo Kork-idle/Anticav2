@@ -1,0 +1,17 @@
+{
+  "id": "crown",
+  "name": "Crown",
+  "category": "helmet",
+  "sprite": "assets/helmets/Crown.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d5/Crown.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "19.00",
+  "droppedBy": "Ninguém"
+}

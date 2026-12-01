@@ -1,0 +1,11 @@
+{
+  "id": "powerful_vibrancy_scroll",
+  "name": "Powerful Vibrancy Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Powerful_Vibrancy_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/ca/Powerful_Vibrancy_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Powerful de Vibrancy (Remoção de Paralisia).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

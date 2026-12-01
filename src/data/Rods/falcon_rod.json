@@ -1,0 +1,18 @@
+{
+  "id": "falcon_rod",
+  "name": "Falcon Rod",
+  "category": "rod",
+  "sprite": "assets/rods/Falcon_Rod.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/61/Falcon_Rod.gif",
+  "levelReq": "300",
+  "vocation": "Druids",
+  "damageType": "Earth",
+  "bonus": "Magic Level +3",
+  "protection": "Energy +8%",
+  "modifiers": "Nenhum",
+  "averageDamage": "90",
+  "slots": "2",
+  "tier": "4",
+  "weight": "37.00",
+  "droppedBy": "Grand Master Oberon, Preceptor Lazare."
+}

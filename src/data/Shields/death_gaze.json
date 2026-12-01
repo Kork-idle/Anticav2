@@ -1,0 +1,15 @@
+{
+  "id": "death_gaze",
+  "name": "Death Gaze",
+  "category": "shield",
+  "sprite": "assets/shields/Death_Gaze.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2c/Death_Gaze.gif",
+  "levelReq": "200",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "50",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "79.00",
+  "droppedBy": "Ferumbras Mortal Shell, Ragiaz."
+}

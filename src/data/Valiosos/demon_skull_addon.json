@@ -1,0 +1,11 @@
+{
+  "id": "demon_skull_addon",
+  "name": "Demon Skull Addon",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Demon_Skull_Addon.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cf/Demon_Skull_%28Addon%29.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "3.20",
+  "droppedBy": "Demon Skull (Addon)\nDurante Invasões:\nDemon Skull (Addon)\nDurante Eventos:\nDemon Skull (Addon)"
+}

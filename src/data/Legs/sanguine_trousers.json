@@ -1,0 +1,17 @@
+{
+  "id": "sanguine_trousers",
+  "name": "Sanguine Trousers",
+  "category": "leg",
+  "sprite": "assets/legs/Sanguine_Trousers.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6a/Sanguine_Trousers.gif",
+  "levelReq": "500",
+  "vocation": "Monks",
+  "armor": "6",
+  "bonus": "Fist Fighting +4, Magic Level +2",
+  "protection": "Physical +4%, Energy +8%",
+  "augments": "Avatar of Balance -> -900s cooldown, Chained Penance -> +8% critical extra damage",
+  "slots": "0",
+  "tier": "4",
+  "weight": "35.00",
+  "droppedBy": "Ninguém."
+}

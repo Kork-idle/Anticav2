@@ -1,0 +1,11 @@
+{
+  "id": "powerful_blockade_scroll",
+  "name": "Powerful Blockade Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Powerful_Blockade_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/0a/Powerful_Blockade_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Powerful de Blockade (Skillboost de Escudo).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "wailing_widow_s_necklace",
+  "name": "Wailing Widow's Necklace",
+  "category": "amulet",
+  "sprite": "assets/amulets/Wailing_Widow's_Necklace.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c3/Wailing_Widow%27s_Necklace.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Fornece uma pequena quantidade de luz verde.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "5.40",
+  "droppedBy": "Wailing Widow."
+}

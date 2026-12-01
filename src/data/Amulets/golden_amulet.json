@@ -1,0 +1,17 @@
+{
+  "id": "golden_amulet",
+  "name": "Golden Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Golden_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/84/Golden_Amulet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "8.30",
+  "droppedBy": "Hellgorak.\nDurante Invasões:\nGhazbaran."
+}

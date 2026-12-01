@@ -1,0 +1,11 @@
+{
+  "id": "small_enchanted_emerald",
+  "name": "Small Enchanted Emerald",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Small_Enchanted_Emerald.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/83/Small_Enchanted_Emerald.gif",
+  "attributes": "Pode-se dar \"Use\".",
+  "stackable": "",
+  "weight": "0.10",
+  "droppedBy": "Adult Goanna, Black Vixen, Boogy, Chasm Spawn, Diremaw, Feral Sphinx, Gazer Spectre, Swan Maiden, Werefox, Werehyaena Shaman, Young Goanna."
+}

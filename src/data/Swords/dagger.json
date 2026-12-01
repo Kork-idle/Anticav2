@@ -1,0 +1,20 @@
+{
+  "id": "dagger",
+  "name": "Dagger",
+  "category": "sword",
+  "sprite": "assets/swords/Dagger.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3a/Dagger.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "8",
+  "elementalDamage": "Nenhum",
+  "defense": "6",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "9.50",
+  "droppedBy": "Amazon, Amenef The Burning, Brutus Bloodbeard, Crazed Summer Vanguard, Deadeye Devious, Faceless Bane, Goblin, Goblin Assassin, Goblin Leader, Goblin Scavenger, Muglex Clan Assassin, Muglex Clan Footman, Muglex Clan Scavenger, Naga Warrior, Ron The Ripper."
+}

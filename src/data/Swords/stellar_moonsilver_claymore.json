@@ -1,0 +1,20 @@
+{
+  "id": "stellar_moonsilver_claymore",
+  "name": "Stellar Moonsilver Claymore",
+  "category": "sword",
+  "sprite": "assets/swords/Stellar_Moonsilver_Claymore.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/56/Stellar_Moonsilver_Claymore.gif",
+  "levelReq": "1000",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "6",
+  "elementalDamage": "54 Fire",
+  "defense": "36",
+  "defenseMod": "0",
+  "bonus": "Sword Fighting +6",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "4",
+  "weight": "89.00",
+  "droppedBy": "Ninguém."
+}

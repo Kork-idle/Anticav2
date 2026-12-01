@@ -1,0 +1,20 @@
+{
+  "id": "sulphurous_demonbone",
+  "name": "Sulphurous Demonbone",
+  "category": "club",
+  "sprite": "assets/clubs/Sulphurous_Demonbone.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c0/Sulphurous_Demonbone.gif",
+  "levelReq": "80",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "46",
+  "elementalDamage": "Nenhum",
+  "defense": "40",
+  "defenseMod": "-1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "3",
+  "weight": "180.00",
+  "droppedBy": "Gorzindel."
+}

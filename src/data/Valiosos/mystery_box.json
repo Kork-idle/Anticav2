@@ -1,0 +1,11 @@
+{
+  "id": "mystery_box",
+  "name": "Mystery Box",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Mystery_Box.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cc/Mystery_Box.gif",
+  "attributes": "Pode-se dar \"use\".",
+  "stackable": "",
+  "weight": "15.00",
+  "droppedBy": "Ninguém"
+}

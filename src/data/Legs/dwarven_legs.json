@@ -1,0 +1,17 @@
+{
+  "id": "dwarven_legs",
+  "name": "Dwarven Legs",
+  "category": "leg",
+  "sprite": "assets/legs/Dwarven_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/34/Dwarven_Legs.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "7",
+  "bonus": "Nenhum",
+  "protection": "Physical +3%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "3",
+  "weight": "49.00",
+  "droppedBy": "Ninguém."
+}

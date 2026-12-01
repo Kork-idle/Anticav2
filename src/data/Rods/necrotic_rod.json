@@ -1,0 +1,18 @@
+{
+  "id": "necrotic_rod",
+  "name": "Necrotic Rod",
+  "category": "rod",
+  "sprite": "assets/rods/Necrotic_Rod.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d8/Necrotic_Rod.gif",
+  "levelReq": "19",
+  "vocation": "Druids",
+  "damageType": "Death",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "30",
+  "slots": "0",
+  "tier": "1",
+  "weight": "23.00",
+  "droppedBy": "Blood Hand, Burning Book, Dark Magician, Death Priest Shargon, Diabolic Imp, Faceless Bane, Fire Devil, Golgordan, Latrivan, Midnight Asura, Ogre Shaman, Omnivora, Shaper Matriarch, Souleater, The Flaming Orchid, The Gravedigger, True Midnight Asura, Undertaker, Venerable Girtablilu, Witch.\nDurante Invasões:\nYaga the Crone."
+}

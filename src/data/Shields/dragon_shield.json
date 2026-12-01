@@ -1,0 +1,15 @@
+{
+  "id": "dragon_shield",
+  "name": "Dragon Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Dragon_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/13/Dragon_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "41",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "60.00",
+  "droppedBy": "Bramble Wyrmling, Cinder Wyrmling, Dragon, Inkwing.\nDurante Invasões:\nGrand Mother Foulscale.\nDurante Eventos:\nTazhadur."
+}

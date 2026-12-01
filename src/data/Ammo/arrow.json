@@ -1,0 +1,12 @@
+{
+  "id": "arrow",
+  "name": "Arrow",
+  "category": "ammo",
+  "sprite": "assets/ammo/Arrow.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/69/Arrow.gif",
+  "levelReq": "0",
+  "attack": "25",
+  "elementalDamage": "Nenhum",
+  "weight": "0.70",
+  "droppedBy": "Dawnfly, Elf, Elf Arcanist, Elf Scout, Emerald Damselfly, Hero, Hunter, Omruc, Pirate Navigator, Poacher, Salamander, Troll Champion, Troll Marauder, Woodling, Infernoid Hound, Lizard Henchman, Lizard Swordmaster.\nDurante Invasões:\nArthom the Hunter."
+}

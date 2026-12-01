@@ -1,0 +1,11 @@
+{
+  "id": "tagralt_inlaid_scabbard",
+  "name": "Tagralt-Inlaid Scabbard",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Tagralt-Inlaid_Scabbard.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b5/Tagralt-Inlaid_Scabbard.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.00",
+  "droppedBy": "Amenef The Burning, Neferi The Spy, Sister Hetai."
+}

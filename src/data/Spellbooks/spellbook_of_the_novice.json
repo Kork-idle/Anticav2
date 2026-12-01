@@ -1,0 +1,15 @@
+{
+  "id": "spellbook_of_the_novice",
+  "name": "Spellbook of the Novice",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Spellbook_of_the_Novice.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bb/Spellbook_of_the_Novice.gif",
+  "levelReq": "0",
+  "vocation": "Sorcerers and Druids",
+  "defense": "13",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "slots": "0",
+  "weight": "14.00",
+  "droppedBy": "Ninguém."
+}

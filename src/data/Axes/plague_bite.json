@@ -1,0 +1,20 @@
+{
+  "id": "plague_bite",
+  "name": "Plague Bite",
+  "category": "axe",
+  "sprite": "assets/axes/Plague_Bite.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f7/Plague_Bite.gif",
+  "levelReq": "150",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "26",
+  "elementalDamage": "26 Earth",
+  "defense": "31",
+  "defenseMod": "+3",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "4",
+  "weight": "99.00",
+  "droppedBy": "Plagirath."
+}

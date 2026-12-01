@@ -1,0 +1,20 @@
+{
+  "id": "mallet_handle",
+  "name": "Mallet Handle",
+  "category": "club",
+  "sprite": "assets/clubs/Mallet_Handle.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cf/Mallet_Handle.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "24",
+  "elementalDamage": "Nenhum",
+  "defense": "14",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "0",
+  "weight": "15.00",
+  "droppedBy": "The Count Of The Core."
+}

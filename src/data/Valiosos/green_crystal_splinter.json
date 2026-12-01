@@ -1,0 +1,11 @@
+{
+  "id": "green_crystal_splinter",
+  "name": "Green Crystal Splinter",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Green_Crystal_Splinter.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/24/Green_Crystal_Splinter.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.10",
+  "droppedBy": "Adult Goanna, Armadile, Crystalcrusher, Drillworm, Enslaved Dwarf, Iks Aucar, Iks Chuka, Iks Yapunac, Instable Breach Brood, Instable Sparkion, Lava Golem, Malvaroth, Norcferatu Heartless, Omnivora, Reflection Of Mawhawk, Stone Devourer, Varnished Diremaw, Werehyaena Shaman, Wiggler, Zamulosh.\nDurante Invasões:\nFeroxa (Mortal), Gaz'Haragoth, Mawhawk, Sight of Surrender."
+}

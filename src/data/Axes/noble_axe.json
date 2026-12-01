@@ -1,0 +1,20 @@
+{
+  "id": "noble_axe",
+  "name": "Noble Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Noble_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/17/Noble_Axe.gif",
+  "levelReq": "35",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "39",
+  "elementalDamage": "Nenhum",
+  "defense": "22",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "38.00",
+  "droppedBy": "Amenef The Burning, Blood Hand, Blood Priest, Brachiodemon, Crape Man, Essence Of Malice, Eyeless Devourer, Fury, Hellgorak, Horadron, Necromancer, Prince Drazzak, Serpent Spawn, Streaked Devourer, Tamru the Black, The Noxious Spawn, Utua Stone Sting, Werelion."
+}

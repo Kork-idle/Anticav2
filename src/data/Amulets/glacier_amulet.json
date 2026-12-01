@@ -1,0 +1,17 @@
+{
+  "id": "glacier_amulet",
+  "name": "Glacier Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Glacier_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d6/Glacier_Amulet.gif",
+  "levelReq": "60",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "200",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Ice +20%, Energy -10%",
+  "weight": "5.00",
+  "droppedBy": "Animated Feather, Bashmu, Bluebeak, Burster Spectre, Cave Chimera, Crazed Winter Rearguard, Crazed Winter Vanguard, Eyeless Devourer, Goggle Cake, Monk's Apparition, Sea Serpent, Seacrest Serpent, Spiky Carnivor, Tarbaz, Turbulent Elemental.\nDurante Invasões:\nZushuka (Mortal).\nDurante Eventos:\nAnimated Snowman, Gelidrazah the Frozen, Ice Dragon."
+}

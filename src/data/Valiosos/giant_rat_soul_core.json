@@ -1,0 +1,11 @@
+{
+  "id": "giant_rat_soul_core",
+  "name": "Giant Rat Soul Core",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Giant_Rat_Soul_Core.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/50/Giant_Rat_Soul_Core.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "10.00",
+  "droppedBy": "Giant Rat em sua forma Demoníaca."
+}

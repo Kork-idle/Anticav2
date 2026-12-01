@@ -1,0 +1,20 @@
+{
+  "id": "draining_inferniarch_slayer",
+  "name": "Draining Inferniarch Slayer",
+  "category": "sword",
+  "sprite": "assets/swords/Draining_Inferniarch_Slayer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f3/Draining_Inferniarch_Slayer.gif",
+  "levelReq": "300",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "8",
+  "elementalDamage": "48 Energy",
+  "defense": "33",
+  "defenseMod": "0",
+  "bonus": "Sword Fighting +4",
+  "modifiers": "Nenhum",
+  "slots": "1",
+  "tier": "4",
+  "weight": "86.00",
+  "droppedBy": "Ninguém."
+}

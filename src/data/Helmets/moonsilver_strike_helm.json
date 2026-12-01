@@ -1,0 +1,17 @@
+{
+  "id": "moonsilver_strike_helm",
+  "name": "Moonsilver Strike Helm",
+  "category": "helmet",
+  "sprite": "assets/helmets/Moonsilver_Strike_Helm.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bf/Moonsilver_Strike_Helm.gif",
+  "levelReq": "800",
+  "vocation": "Monks",
+  "armor": "8",
+  "bonus": "Fist Fighting +4, Magic Level +3",
+  "protection": "Physical +5%, Earth +8%",
+  "augments": "Thousand Fist Blows -> +12% critical extra damage, Restore Balance -> +10% base healing",
+  "slots": "2",
+  "tier": "4",
+  "weight": "41.00",
+  "droppedBy": "Maior Domus, Mimar Haffar."
+}

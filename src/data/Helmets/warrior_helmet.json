@@ -1,0 +1,17 @@
+{
+  "id": "warrior_helmet",
+  "name": "Warrior Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Warrior_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/de/Warrior_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "8",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "2",
+  "weight": "68.00",
+  "droppedBy": "Black Knight, Crusader, Cult Enforcer, Enslaved Dwarf, Flameborn, Hellspawn, Hydra, Minotaur Amazon, Minotaur Cult Follower, Minotaur Invader, Monk's Apparition, Orc Cult Fanatic, Orc Leader, Quara Pincher, Renegade Orc, Renegade Quara Pincher, Serpent Spawn, Sir Leonard, Sir Leopold, Spiky Carnivor, Terrorsleep, The Many, Ushuriel, Usurper Archer, Vicious Squire.\nDurante Invasões:\nThe Welter."
+}

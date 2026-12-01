@@ -1,0 +1,11 @@
+{
+  "id": "transcendence_potion",
+  "name": "Transcendence Potion",
+  "category": "potion",
+  "sprite": "assets/potions/Transcendence_Potion.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f1/Transcendence_Potion.gif",
+  "attributes": "Concede um bônus de +4 em Fist Fighting por 10 minutos após o uso.",
+  "stackable": "",
+  "weight": "2.90",
+  "droppedBy": "Adventurer Group, Chagorz, Count Vlarkorth, Drume, Earl Osam, Ghulosh, Goshnar's Greed, Goshnar's Malice, Ichgahal, King Zelos, Magma Bubble, Maxxenius, Megasylvan Yselda, Murcion, Phosphorus, Ratmiral Blackwhiskers, Scarlett Etzel, Tentugly's Head, The Abomination, The Brainstealer, The Dread Maiden, The Fear Feaster, The Monster, The Nightmare Beast, The Pale Worm, The Unwelcome, Timira the Many-Headed, Vemiath, Zushuka (Mortal)."
+}

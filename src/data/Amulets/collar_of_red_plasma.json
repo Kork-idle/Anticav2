@@ -1,0 +1,17 @@
+{
+  "id": "collar_of_red_plasma",
+  "name": "Collar of Red Plasma",
+  "category": "amulet",
+  "sprite": "assets/amulets/Collar_of_Red_Plasma.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/ae/Collar_of_Red_Plasma.gif",
+  "levelReq": "150",
+  "vocation": "Knights",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "30",
+  "attributes": "Nenhum.",
+  "bonus": "Sword Fighting +4, Club Fighting +4, Axe Fighting +4",
+  "protection": "Physical +5%",
+  "weight": "5.00",
+  "droppedBy": "Adventurer Group, Ahau, Alptramun, Arachnophobica, Breach Brood, Burster, Count Vlarkorth, Darklight Matter, Dread Intruder, Eradicator, Izcandar the Banished, King Zelos, Malofur Mangrinder, Maxxenius, Outburst, Plagueroot, Reality Reaver, Rupture, Sparkion, The Nightmare Beast, World Devourer.\nDurante Eventos:\nThe Percht Queen."
+}

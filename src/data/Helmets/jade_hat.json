@@ -1,0 +1,17 @@
+{
+  "id": "jade_hat",
+  "name": "Jade Hat",
+  "category": "helmet",
+  "sprite": "assets/helmets/Jade_Hat.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/52/Jade_Hat.gif",
+  "levelReq": "60",
+  "vocation": "Sorcerers and Druids",
+  "armor": "4",
+  "bonus": "Magic Level +1",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "2",
+  "weight": "9.00",
+  "droppedBy": "Ethershreck, Ghastly Dragon, Hatebreeder, Ironblight, Ravenous Hunger, Zanakeph."
+}

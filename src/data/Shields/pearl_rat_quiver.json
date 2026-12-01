@@ -1,0 +1,15 @@
+{
+  "id": "pearl_rat_quiver",
+  "name": "Pearl Rat Quiver",
+  "category": "shield",
+  "sprite": "assets/shields/Pearl_Rat_Quiver.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b0/Pearl_Rat_Quiver.gif",
+  "levelReq": "150",
+  "vocation": "Paladins",
+  "slots": "0",
+  "defense": "",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "17.50",
+  "droppedBy": "The Greedking."
+}

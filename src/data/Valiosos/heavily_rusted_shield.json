@@ -1,0 +1,11 @@
+{
+  "id": "heavily_rusted_shield",
+  "name": "Heavily Rusted Shield",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Heavily_Rusted_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/ca/Heavily_Rusted_Shield.gif",
+  "attributes": "Pode-se desenferrujar.",
+  "stackable": "",
+  "weight": "65.00",
+  "droppedBy": "Ninguém."
+}

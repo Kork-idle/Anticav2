@@ -1,0 +1,11 @@
+{
+  "id": "strand_of_medusa_hair",
+  "name": "Strand of Medusa Hair",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Strand_of_Medusa_Hair.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/57/Strand_of_Medusa_Hair.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.30",
+  "droppedBy": "Medusa, Gorgo."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "painted_gourd_rattle",
+  "name": "Painted Gourd Rattle",
+  "category": "shield",
+  "sprite": "assets/shields/Painted_Gourd_Rattle.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7e/Painted_Gourd_Rattle.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "3.90",
+  "droppedBy": "Ninguém."
+}

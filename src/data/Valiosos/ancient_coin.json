@@ -1,0 +1,11 @@
+{
+  "id": "ancient_coin",
+  "name": "Ancient Coin",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Ancient_Coin.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d2/Ancient_Coin.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.30",
+  "droppedBy": "Boogy, Broken Shaper, Kroazur, Shaper Matriarch, Twisted Shaper.\nDurante Eventos:\nHaunted Dragon."
+}

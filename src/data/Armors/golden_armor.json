@@ -1,0 +1,17 @@
+{
+  "id": "golden_armor",
+  "name": "Golden Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Golden_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d0/Golden_Armor.gif",
+  "levelReq": "0",
+  "vocation": "Knights and Paladins",
+  "armor": "14",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "2",
+  "weight": "80.00",
+  "droppedBy": "Falcon Knight, Falcon Paladin, Ferumbras Mortal Shell, Golden Servant, Golden Servant Replica, Grand Canon Dominus, Grand Commander Soeren, Hellflayer, Hellgorak, Horadron, Horestis, Juggernaut, Katex Blood Tongue, Kerberos, Phosphorus, Preceptor Lazare, The Last Lore Keeper, Undead Dragon, Warlock, Zanakeph.\nDurante Invasões:\nFerumbras, Ghazbaran, Massacre."
+}

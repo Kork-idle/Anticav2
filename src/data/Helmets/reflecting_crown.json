@@ -1,0 +1,17 @@
+{
+  "id": "reflecting_crown",
+  "name": "Reflecting Crown",
+  "category": "helmet",
+  "sprite": "assets/helmets/Reflecting_Crown.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/14/Reflecting_Crown.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "5.00",
+  "droppedBy": "Ninguém"
+}

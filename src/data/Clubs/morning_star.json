@@ -1,0 +1,20 @@
+{
+  "id": "morning_star",
+  "name": "Morning Star",
+  "category": "club",
+  "sprite": "assets/clubs/Morning_Star.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b3/Morning_Star.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "25",
+  "elementalDamage": "Nenhum",
+  "defense": "11",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "54.00",
+  "droppedBy": "Acolyte of the Cult, Bonelord, Enraged Soul, Gargoyle, Ghost, Gozzler, Hellspawn, Lizard Templar, Menacing Carnivor, Plaguesmith, Tarnished Spirit, War Golem, Young Sea Serpent.\nDurante Invasões:\nThe Evil Eye."
+}

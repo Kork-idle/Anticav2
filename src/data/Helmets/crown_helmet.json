@@ -1,0 +1,17 @@
+{
+  "id": "crown_helmet",
+  "name": "Crown Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Crown_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cc/Crown_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "7",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "2",
+  "weight": "29.50",
+  "droppedBy": "Hero, Nightmare Scion, Orewalker, Renegade Knight, Roaring Lion, Ushuriel, Vile Grandmaster, Werelioness, Zanakeph."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "plate_armor",
+  "name": "Plate Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Plate_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2e/Plate_Armor.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "10",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "120.00",
+  "droppedBy": "Ancient Lion Knight, Ancient Scarab, Behemoth, Black Knight, Bonebeast, Brutus Bloodbeard, Crystal Spider, Cursed Ape, Deadeye Devious, Destroyer, Dreadbeast, Giant Spider, High Templar Cobrass, Kongra, Lethal Lissy, Lizard Templar, Naga Warrior, Orc Cult Fanatic, Orc Leader, Orc Warlord, Pirate Buccaneer, Quara Pincher Scout, Ron The Ripper, Sacred Spider, The Snapper, Undead Elite Gladiator, Undead Gladiator, Valkyrie.\nDurante Invasões:\nWarlord Ruzad."
+}

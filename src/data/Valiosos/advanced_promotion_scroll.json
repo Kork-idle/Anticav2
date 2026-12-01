@@ -1,0 +1,11 @@
+{
+  "id": "advanced_promotion_scroll",
+  "name": "Advanced Promotion Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Advanced_Promotion_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/53/Advanced_Promotion_Scroll.gif",
+  "attributes": "Pode-se dar \"Use\".",
+  "stackable": "",
+  "weight": "1.20",
+  "droppedBy": "Bakragore."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "springsprout_rod",
+  "name": "Springsprout Rod",
+  "category": "rod",
+  "sprite": "assets/rods/Springsprout_Rod.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3a/Springsprout_Rod.gif",
+  "levelReq": "37",
+  "vocation": "Druids",
+  "damageType": "Earth",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "65",
+  "slots": "0",
+  "tier": "1",
+  "weight": "27.00",
+  "droppedBy": "Amenef The Burning, Ancient Scarab, Ancient Spawn of Morgathla, Askarak Demon, Askarak Lord, Askarak Prince, Blemished Spawn, Bog Raider, Choking Fear, Crawler, Cursed Book, Dark Carnisylvan, Deathbine, Deepworm, Devourer (Criatura), Fleshcrawler, Infernal Phantom, Ink Blob, Ironblight, Irgix the Flimsy, Liodile, Madareth, Ripper Spectre, Turbulent Elemental, Usurper Commander, Usurper Warlock, Varnished Diremaw, Venerable Girtablilu, Young Goanna.\nDurante Invasões:\nWeakened Shlorg."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "omega_cinderflayer_soul_core",
+  "name": "Omega Cinderflayer Soul Core",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Omega_Cinderflayer_Soul_Core.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/27/Omega_Cinderflayer_Soul_Core.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "10.00",
+  "droppedBy": "Omega Cinderflayer em sua forma Demoníaca."
+}

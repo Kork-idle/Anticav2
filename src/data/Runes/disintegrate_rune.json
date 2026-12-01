@@ -1,0 +1,16 @@
+{
+  "id": "disintegrate_rune",
+  "name": "Disintegrate Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Disintegrate_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b4/Disintegrate_Rune.gif",
+  "spellWords": "adito tera",
+  "vocation": "Druids, Sorcerers, Paladins e Monks",
+  "premiumOnly": "",
+  "levelToMake": "21",
+  "levelToUse": "21",
+  "magicLevelToUse": "4",
+  "manaToMake": "200",
+  "soulPoints": "3",
+  "effect": "Desintegra objetos e corpos de criaturas que podem ser movimentados."
+}

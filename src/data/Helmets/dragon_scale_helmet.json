@@ -1,0 +1,17 @@
+{
+  "id": "dragon_scale_helmet",
+  "name": "Dragon Scale Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Dragon_Scale_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f8/Dragon_Scale_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "9",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "3",
+  "weight": "32.50",
+  "droppedBy": "Soul of Dragonking Zyrtarch."
+}

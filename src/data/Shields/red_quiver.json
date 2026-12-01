@@ -1,0 +1,15 @@
+{
+  "id": "red_quiver",
+  "name": "Red Quiver",
+  "category": "shield",
+  "sprite": "assets/shields/Red_Quiver.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f8/Red_Quiver.gif",
+  "levelReq": "0",
+  "vocation": "Paladins",
+  "slots": "0",
+  "defense": "",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "17.00",
+  "droppedBy": "Adlerauge."
+}

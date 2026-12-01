@@ -1,0 +1,17 @@
+{
+  "id": "boots_of_haste",
+  "name": "Boots of Haste",
+  "category": "boot",
+  "sprite": "assets/boots/Boots_of_Haste.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1a/Boots_of_Haste.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Speed +20",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "2",
+  "weight": "7.50",
+  "droppedBy": "Black Knight, Blood Hand, Blood Priest, Broken Shaper, Carnivostrich, Enfeebled Silencer, Golgordan, Hand of Cursed Fate, Hydra, King Zelos, Latrivan, Lloyd, Lokathmor, Mad Mage, Necromancer, Necromancer Servant, Necropharus, Nightmare, Nightstalker, Nymph, Omruc, Ravenous Hunger, Shadow Pupil, Silencer, Swan Maiden, Terofar, Tormentor, Vampire Bride, Zugurosh.\nDurante Invasões:\nFeroxa (Mortal), Gaz'Haragoth, Orshabaal, The Welter, Yakchal, Zushuka (Mortal)."
+}

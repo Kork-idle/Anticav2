@@ -1,0 +1,11 @@
+{
+  "id": "slightly_rusted_armor",
+  "name": "Slightly Rusted Armor",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Slightly_Rusted_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1a/Slightly_Rusted_Armor.gif",
+  "attributes": "Pode-se desenferrujar.",
+  "stackable": "",
+  "weight": "120.00",
+  "droppedBy": "Annihilon, Amenef The Burning, Deep Terror, Ghastly Dragon, Grim Reaper, Hellgorak, Hellspawn, Lloyd, Lost Soul, Madareth, Medusa, Metal Gargoyle, Plaguesmith, Professor Maxxen, Rustheap Golem, Ushuriel, Zanakeph, Zugurosh.\nDurante Invasões:\nZulazza the Corruptor.\nDurante Eventos:\nZorvorax."
+}

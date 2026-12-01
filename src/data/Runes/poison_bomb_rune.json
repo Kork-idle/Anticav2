@@ -1,0 +1,16 @@
+{
+  "id": "poison_bomb_rune",
+  "name": "Poison Bomb Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Poison_Bomb_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2f/Poison_Bomb_Rune.gif",
+  "spellWords": "adevo mas pox",
+  "vocation": "Druids",
+  "premiumOnly": "",
+  "levelToMake": "25",
+  "levelToUse": "25",
+  "magicLevelToUse": "4",
+  "manaToMake": "520",
+  "soulPoints": "2",
+  "effect": "Cria uma barreira 3x3 de Poison Gases."
+}

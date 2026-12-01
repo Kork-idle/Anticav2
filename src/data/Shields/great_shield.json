@@ -1,0 +1,15 @@
+{
+  "id": "great_shield",
+  "name": "Great Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Great_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/43/Great_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "50",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "84.00",
+  "droppedBy": "Ferumbras Mortal Shell,Razzagorn, Soul of Dragonking Zyrtarch.\nDurante Invasões:\nFerumbras, Massacre, Morgaroth, Ghazbaran."
+}

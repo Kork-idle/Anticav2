@@ -1,0 +1,17 @@
+{
+  "id": "spooky_hood",
+  "name": "Spooky Hood",
+  "category": "helmet",
+  "sprite": "assets/helmets/Spooky_Hood.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1c/Spooky_Hood.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "12.50",
+  "droppedBy": "Unaz the Mean, Brain Head, The Dread Maiden."
+}

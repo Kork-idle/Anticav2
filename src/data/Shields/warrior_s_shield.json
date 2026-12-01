@@ -1,0 +1,15 @@
+{
+  "id": "warrior_s_shield",
+  "name": "Warrior's Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Warrior's_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/51/Warrior%27s_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "43",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "75.00",
+  "droppedBy": "Ancient Spawn of Morgathla, Crape Man, Deathling Scout, Deathling Spellsinger, Deepling Elite, Deepling Warrior, Thanatursus, The Sandking, Tremendous Tyrant."
+}

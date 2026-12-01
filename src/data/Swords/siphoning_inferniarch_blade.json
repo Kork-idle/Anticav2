@@ -1,0 +1,20 @@
+{
+  "id": "siphoning_inferniarch_blade",
+  "name": "Siphoning Inferniarch Blade",
+  "category": "sword",
+  "sprite": "assets/swords/Siphoning_Inferniarch_Blade.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2a/Siphoning_Inferniarch_Blade.gif",
+  "levelReq": "300",
+  "vocation": "Knights",
+  "hands": "Uma",
+  "attack": "8",
+  "elementalDamage": "44 Fire",
+  "defense": "31",
+  "defenseMod": "+3",
+  "bonus": "Sword Fighting +3",
+  "modifiers": "Nenhum",
+  "slots": "1",
+  "tier": "4",
+  "weight": "64.00",
+  "droppedBy": "Ninguém."
+}

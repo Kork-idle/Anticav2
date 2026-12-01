@@ -1,0 +1,11 @@
+{
+  "id": "raw_eye_of_the_chasm",
+  "name": "Raw Eye of the Chasm",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Raw_Eye_of_the_Chasm.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/38/Raw_Eye_of_the_Chasm.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

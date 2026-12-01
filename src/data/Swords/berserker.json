@@ -1,0 +1,20 @@
+{
+  "id": "berserker",
+  "name": "Berserker",
+  "category": "sword",
+  "sprite": "assets/swords/Berserker.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/0a/Berserker.gif",
+  "levelReq": "65",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "48",
+  "elementalDamage": "Nenhum",
+  "defense": "21",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "2",
+  "weight": "130.00",
+  "droppedBy": "Ferumbras Mortal Shell, Mazoran, Rupture, The Unarmored Voidborn, War Golem.\nDurante Invasões:\nFerumbras, Massacre."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "shockwave_amulet",
+  "name": "Shockwave Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Shockwave_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/41/Shockwave_Amulet.gif",
+  "levelReq": "80",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "5",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Physical +60%, Energy +40%",
+  "weight": "7.00",
+  "droppedBy": "Burster Spectre, Clavius, Cursed Prospector, Diamond Servant, Elder Wyrm, Essence Of Malice, Harpy, High Voltage Elemental, Massive Energy Elemental, Raubritter Chastener, Spiky Carnivor, Wyrm, Yielothax.\nDurante Invasões:\nTyrn."
+}

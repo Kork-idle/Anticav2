@@ -1,0 +1,15 @@
+{
+  "id": "mino_shield",
+  "name": "Mino Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Mino_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bb/Mino_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "41",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "65.00",
+  "droppedBy": "Bulltaur Brute, Minotaur Amazon, Minotaur Cult Follower, Minotaur Hunter, Thanatursus, The False God, Usurper Archer."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "spellbook_of_enlightenment",
+  "name": "Spellbook of Enlightenment",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Spellbook_of_Enlightenment.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f3/Spellbook_of_Enlightenment.gif",
+  "levelReq": "30",
+  "vocation": "Sorcerers and Druids",
+  "defense": "29",
+  "bonus": "Magic Level +1",
+  "protection": "Nenhuma.",
+  "slots": "1",
+  "weight": "19.50",
+  "droppedBy": "Blood Hand, Frost Dragon Hatchling, Golden Servant, Golden Servant Replica, Iks Ahpututu, Iks Pututu, Jungle Moa, Lloyd, Mutated Rat, Omnivora, Phosphorus, Shadow Pupil, Two-Headed Turtle."
+}

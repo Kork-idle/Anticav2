@@ -1,0 +1,20 @@
+{
+  "id": "onyx_flail",
+  "name": "Onyx Flail",
+  "category": "club",
+  "sprite": "assets/clubs/Onyx_Flail.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/95/Onyx_Flail.gif",
+  "levelReq": "65",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "45",
+  "elementalDamage": "Nenhum",
+  "defense": "18",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "26.00",
+  "droppedBy": "Annihilon, Flameborn, Hellspawn, Hellhound, Retching Horror, Walking Dread, Zavarash.\nDurante Invasões:\nMorgaroth, Sight of Surrender."
+}

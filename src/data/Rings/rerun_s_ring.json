@@ -1,0 +1,17 @@
+{
+  "id": "rerun_s_ring",
+  "name": "Rerun's Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Rerun's_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/92/Rerun%27s_Ring.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "0.90",
+  "droppedBy": "Ninguém."
+}

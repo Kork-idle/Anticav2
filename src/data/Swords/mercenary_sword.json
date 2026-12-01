@@ -1,0 +1,20 @@
+{
+  "id": "mercenary_sword",
+  "name": "Mercenary Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Mercenary_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/03/Mercenary_Sword.gif",
+  "levelReq": "40",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "43",
+  "elementalDamage": "Nenhum",
+  "defense": "27",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "68.00",
+  "droppedBy": "Adventurer Group, Afflicted Strider, Amenef The Burning, Betrayed Wraith, Blight Mariner, Bruise Payne, Eyeless Devourer, Ghulosh, Glooth Brigand, Madareth, Mean Lost Soul, Michael the Stalwart, Mutated Bat, Plagirath, Raubritter Skirmisher, Retching Horror, Serpent Spawn, Streaked Devourer, The Noxious Spawn, Unaz the Mean, Utua Stone Sting, Rotten Golem.\nDurante Invasões:\nMan In The Cave."
+}

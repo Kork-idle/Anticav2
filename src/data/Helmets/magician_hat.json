@@ -1,0 +1,17 @@
+{
+  "id": "magician_hat",
+  "name": "Magician Hat",
+  "category": "helmet",
+  "sprite": "assets/helmets/Magician_Hat.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6a/Magician_Hat.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "3",
+  "weight": "7.50",
+  "droppedBy": "Rahemos."
+}

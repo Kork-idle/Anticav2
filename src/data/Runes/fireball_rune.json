@@ -1,0 +1,16 @@
+{
+  "id": "fireball_rune",
+  "name": "Fireball Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Fireball_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b4/Fireball_Rune.gif",
+  "spellWords": "adori flam",
+  "vocation": "Sorcerers",
+  "premiumOnly": "",
+  "levelToMake": "27",
+  "levelToUse": "27",
+  "magicLevelToUse": "4",
+  "manaToMake": "460",
+  "soulPoints": "3",
+  "effect": "Dano fogo em um alvo."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "coned_hat_of_enlightenment",
+  "name": "Coned Hat of Enlightenment",
+  "category": "helmet",
+  "sprite": "assets/helmets/Coned_Hat_of_Enlightenment.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/39/Coned_Hat_of_Enlightenment.gif",
+  "levelReq": "70",
+  "vocation": "Monks",
+  "armor": "4",
+  "bonus": "Fist Fighting +1",
+  "protection": "Nenhuma",
+  "augments": "Chained Penance -> +6% base damage",
+  "slots": "1",
+  "tier": "1",
+  "weight": "10.00",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "signet_ring_valioso",
+  "name": "Signet Ring (Valioso)",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Signet_Ring_(Valioso).gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/03/Signet_Ring_%28Valioso%29.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.70",
+  "droppedBy": "Sir Baeloc."
+}

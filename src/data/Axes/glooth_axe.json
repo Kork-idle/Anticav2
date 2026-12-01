@@ -1,0 +1,20 @@
+{
+  "id": "glooth_axe",
+  "name": "Glooth Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Glooth_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2d/Glooth_Axe.gif",
+  "levelReq": "75",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "39",
+  "elementalDamage": "26 Earth",
+  "defense": "1",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "0",
+  "weight": "19.00",
+  "droppedBy": "Blood Beast, Devourer (Criatura), Glooth Anemone, Glooth Bandit, Glooth Blob, Glooth Brigand, Glooth Golem, Glooth Fairy, Lisa, Rot Elemental."
+}

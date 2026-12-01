@@ -1,0 +1,20 @@
+{
+  "id": "ratana",
+  "name": "Ratana",
+  "category": "sword",
+  "sprite": "assets/swords/Ratana.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d9/Ratana.gif",
+  "levelReq": "15",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "27",
+  "elementalDamage": "Nenhum",
+  "defense": "19",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "33.00",
+  "droppedBy": "Corym Charlatan,Corym Skirmisher, Corym Vanguard, Werehyaena, Herald of Fire."
+}

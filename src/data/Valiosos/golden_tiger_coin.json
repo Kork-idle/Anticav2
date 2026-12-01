@@ -1,0 +1,11 @@
+{
+  "id": "golden_tiger_coin",
+  "name": "Golden Tiger Coin",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Golden_Tiger_Coin.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a8/Golden_Tiger_Coin.gif",
+  "attributes": "Pode-se dar \"Use\".",
+  "stackable": "",
+  "weight": "2.80",
+  "droppedBy": "Desconhecido."
+}

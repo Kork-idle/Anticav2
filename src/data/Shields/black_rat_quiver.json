@@ -1,0 +1,15 @@
+{
+  "id": "black_rat_quiver",
+  "name": "Black Rat Quiver",
+  "category": "shield",
+  "sprite": "assets/shields/Black_Rat_Quiver.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d4/Black_Rat_Quiver.gif",
+  "levelReq": "150",
+  "vocation": "Paladins",
+  "slots": "0",
+  "defense": "",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "17.50",
+  "droppedBy": "The Greedking."
+}

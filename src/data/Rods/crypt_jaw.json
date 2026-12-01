@@ -1,0 +1,18 @@
+{
+  "id": "crypt_jaw",
+  "name": "Crypt Jaw",
+  "category": "rod",
+  "sprite": "assets/rods/Crypt_Jaw.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ea/Crypt_Jaw.gif",
+  "levelReq": "450",
+  "vocation": "Druids",
+  "damageType": "Physical",
+  "bonus": "Magic Level +4",
+  "protection": "Energy +6%",
+  "modifiers": "Nenhum",
+  "averageDamage": "",
+  "slots": "2",
+  "tier": "4",
+  "weight": "20.00",
+  "droppedBy": "Ninguém."
+}

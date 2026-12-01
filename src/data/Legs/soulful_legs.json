@@ -1,0 +1,17 @@
+{
+  "id": "soulful_legs",
+  "name": "Soulful Legs",
+  "category": "leg",
+  "sprite": "assets/legs/Soulful_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d4/Soulful_Legs.gif",
+  "levelReq": "180",
+  "vocation": "Sorcerers and Druids",
+  "armor": "8",
+  "bonus": "Magic Level +1",
+  "protection": "Holy +8%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "3",
+  "weight": "38.00",
+  "droppedBy": "The Unwelcome, The Pale Worm."
+}

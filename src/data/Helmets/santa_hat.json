@@ -1,0 +1,17 @@
+{
+  "id": "santa_hat",
+  "name": "Santa Hat",
+  "category": "helmet",
+  "sprite": "assets/helmets/Santa_Hat.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e4/Santa_Hat.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "7.50",
+  "droppedBy": "Ninguém"
+}

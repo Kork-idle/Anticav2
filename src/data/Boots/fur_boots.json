@@ -1,0 +1,17 @@
+{
+  "id": "fur_boots",
+  "name": "Fur Boots",
+  "category": "boot",
+  "sprite": "assets/boots/Fur_Boots.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/34/Fur_Boots.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "2",
+  "bonus": "Speed -6",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "2",
+  "weight": "12.00",
+  "droppedBy": "Barbarian Brutetamer, Barbarian Bloodwalker, Barbarian Headsplitter, Barbarian Skullhunter, Bloodback."
+}

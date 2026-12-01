@@ -1,0 +1,17 @@
+{
+  "id": "dark_vision_bandana",
+  "name": "Dark Vision Bandana",
+  "category": "helmet",
+  "sprite": "assets/helmets/Dark_Vision_Bandana.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ea/Dark_Vision_Bandana.gif",
+  "levelReq": "180",
+  "vocation": "Monks",
+  "armor": "5",
+  "bonus": "Fist Fighting +2",
+  "protection": "Energy +4%",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "3",
+  "weight": "11.00",
+  "droppedBy": "The Nightmare Beast."
+}

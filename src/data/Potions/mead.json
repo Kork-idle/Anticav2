@@ -1,0 +1,11 @@
+{
+  "id": "mead",
+  "name": "Mead",
+  "category": "potion",
+  "sprite": "assets/potions/Mead.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c1/Mead.gif",
+  "attributes": "Te deixa bêbado.",
+  "stackable": "",
+  "weight": "1.80",
+  "droppedBy": "Ninguém."
+}

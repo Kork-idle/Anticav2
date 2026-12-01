@@ -1,0 +1,11 @@
+{
+  "id": "primal_bag",
+  "name": "Primal Bag",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Primal_Bag.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/43/Primal_Bag.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "160.00",
+  "droppedBy": "Plunder Patriarch."
+}

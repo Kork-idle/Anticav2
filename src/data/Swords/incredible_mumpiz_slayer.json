@@ -1,0 +1,20 @@
+{
+  "id": "incredible_mumpiz_slayer",
+  "name": "Incredible Mumpiz Slayer",
+  "category": "sword",
+  "sprite": "assets/swords/Incredible_Mumpiz_Slayer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/13/Incredible_Mumpiz_Slayer.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "17",
+  "elementalDamage": "Nenhum",
+  "defense": "14",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "42.00",
+  "droppedBy": "Monstor."
+}

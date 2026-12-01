@@ -1,0 +1,15 @@
+{
+  "id": "crown_shield",
+  "name": "Crown Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Crown_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/41/Crown_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "42",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "62.00",
+  "droppedBy": "Annihilon, Demon Outcast, Flameborn, Hero, Lava Golem, Michael the Stalwart, Raubritter Skirmisher, Renegade Knight, Retching Horror, Soul-Broken Harbinger, Sulphider, Terofar, Varnished Diremaw, Vile Grandmaster."
+}

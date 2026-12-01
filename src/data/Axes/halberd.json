@@ -1,0 +1,20 @@
+{
+  "id": "halberd",
+  "name": "Halberd",
+  "category": "axe",
+  "sprite": "assets/axes/Halberd.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d9/Halberd.gif",
+  "levelReq": "25",
+  "vocation": "Todas",
+  "hands": "Duas",
+  "attack": "35",
+  "elementalDamage": "Nenhum",
+  "defense": "14",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "90.00",
+  "droppedBy": "Annihilon, Barbarian Bloodwalker, Black Knight, Cyclops, Cyclops Drone, Esmeralda, Foam Stalker, Frost Giant, Golden Servant, Golden Servant Replica, Iron Servant, Lizard Sentinel, Mutated Rat, Orc Berserker, Orc Cult Inquisitor, Quara Mantassin, Quara Pincher, Quara Pincher Scout, Renegade Knight, Thanatursus, Vicious Squire, Vile Grandmaster, Wailing Widow, Werehyaena, Werewolf, Zombie.\nDurante Eventos:\nHacker (Criatura)."
+}

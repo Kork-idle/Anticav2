@@ -1,0 +1,11 @@
+{
+  "id": "powerful_featherweight_scroll",
+  "name": "Powerful Featherweight Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Powerful_Featherweight_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/50/Powerful_Featherweight_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Powerful de Featherweight (Aumento de Capacidade).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

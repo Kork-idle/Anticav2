@@ -1,0 +1,20 @@
+{
+  "id": "metal_bat",
+  "name": "Metal Bat",
+  "category": "club",
+  "sprite": "assets/clubs/Metal_Bat.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/48/Metal_Bat.gif",
+  "levelReq": "55",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "44",
+  "elementalDamage": "Nenhum",
+  "defense": "20",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "51.00",
+  "droppedBy": "Brachiodemon, Eyeless Devourer, Metal Gargoyle, Rustheap Golem, The Unarmored Voidborn."
+}

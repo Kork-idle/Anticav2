@@ -1,0 +1,11 @@
+{
+  "id": "fire_amplification",
+  "name": "Fire Amplification",
+  "category": "potion",
+  "sprite": "assets/potions/Fire_Amplification.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/80/Fire_Amplification.gif",
+  "attributes": "Aumenta o dano, fazendo com que seus ataques e magias tratem as sensibilidades do alvo como se fossem 8% maiores, por uma hora.",
+  "stackable": "",
+  "weight": "2.30",
+  "droppedBy": "Ninguém"
+}

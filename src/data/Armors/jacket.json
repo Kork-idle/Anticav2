@@ -1,0 +1,17 @@
+{
+  "id": "jacket",
+  "name": "Jacket",
+  "category": "armor",
+  "sprite": "assets/armors/Jacket.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c9/Jacket.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "24.00",
+  "droppedBy": "Ninguém."
+}

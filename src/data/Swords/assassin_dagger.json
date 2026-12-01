@@ -1,0 +1,20 @@
+{
+  "id": "assassin_dagger",
+  "name": "Assassin Dagger",
+  "category": "sword",
+  "sprite": "assets/swords/Assassin_Dagger.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/76/Assassin_Dagger.gif",
+  "levelReq": "40",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "40",
+  "elementalDamage": "Nenhum",
+  "defense": "12",
+  "defenseMod": "-2",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "17.00",
+  "droppedBy": "Adlerauge, Amenef The Burning, Brachiodemon, Draken Elite, Frazzlemaw, Fury, Guzzlemaw, Katex Blood Tongue, Liodile, Madareth, Mazzinor, Midnight Asura, Nibblemaw, Ripper Spectre, The Blazing Rose, The Diamond Blossom, The Flaming Orchid, True Midnight Asura, Usurper Archer.\nDurante Invasões:\nMawhawk."
+}

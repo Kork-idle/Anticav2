@@ -1,0 +1,11 @@
+{
+  "id": "gooey_mass",
+  "name": "Gooey Mass",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Gooey_Mass.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/03/Gooey_Mass.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "55.00",
+  "droppedBy": "Hive Overseer, Maw, The Mean Masher."
+}

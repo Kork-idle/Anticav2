@@ -1,0 +1,17 @@
+{
+  "id": "stealth_ring",
+  "name": "Stealth Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Stealth_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/07/Stealth_Ring.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "10",
+  "attributes": "Quando equipado, deixa o usuário invisível.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "1.00",
+  "droppedBy": "Angry Demon, Askarak Prince, Bibby Bloodbath, Black Vixen, Brimstone Bug, Burning Book, Cave Devourer, Demon, Demon Outcast, Diabolic Imp, Ekatrix, Enfeebled Silencer, Ghost, Golden Servant, Golden Servant Replica, Golgordan, Latrivan, Mad Mage, Minotaur Hunter, Mutated Rat, Omruc, Orc Warlord, Phantasm, Pirate Ghost, Pooka, Quara Mantassin Scout, Quara Mantassin, Raging Mage, Renegade Quara Mantassin, Sea Serpent, Shaburak Prince, Silencer, Spectre, Sulphur Scuttler, Tarnished Spirit, Thalas, The Horned Fox, The Old Widow, Troll Legionnaire, Twisted Pooka, Undead Elite Gladiator, Undead Gladiator, Young Sea Serpent, Zamulosh.\nDurante Invasões:\nCaptain Jones, Ghazbaran, Morgaroth, Countess Sorrow, Mamma Longlegs, The Pale Count, The Handmaiden."
+}

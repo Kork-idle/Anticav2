@@ -1,0 +1,11 @@
+{
+  "id": "seacrest_hair",
+  "name": "Seacrest Hair",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Seacrest_Hair.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6e/Seacrest_Hair.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.80",
+  "droppedBy": "Seacrest Serpent."
+}

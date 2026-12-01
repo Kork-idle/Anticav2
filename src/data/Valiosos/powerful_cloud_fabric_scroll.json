@@ -1,0 +1,11 @@
+{
+  "id": "powerful_cloud_fabric_scroll",
+  "name": "Powerful Cloud Fabric Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Powerful_Cloud_Fabric_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f3/Powerful_Cloud_Fabric_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Powerful de Cloud Fabric (Proteção de Energia).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

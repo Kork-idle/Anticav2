@@ -1,0 +1,17 @@
+{
+  "id": "bonelord_helmet",
+  "name": "Bonelord Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Bonelord_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b0/Bonelord_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "7",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "2",
+  "weight": "46.00",
+  "droppedBy": "Braindeath, Elder Bonelord, The Evil Eye, The Last Lore Keeper."
+}

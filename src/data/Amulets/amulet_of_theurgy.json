@@ -1,0 +1,17 @@
+{
+  "id": "amulet_of_theurgy",
+  "name": "Amulet of Theurgy",
+  "category": "amulet",
+  "sprite": "assets/amulets/Amulet_of_Theurgy.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/45/Amulet_of_Theurgy.gif",
+  "levelReq": "220",
+  "vocation": "Sorcerers and Druids",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "5.00",
+  "droppedBy": "Ninguém."
+}

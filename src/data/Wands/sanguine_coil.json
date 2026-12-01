@@ -1,0 +1,18 @@
+{
+  "id": "sanguine_coil",
+  "name": "Sanguine Coil",
+  "category": "wand",
+  "sprite": "assets/wands/Sanguine_Coil.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7a/Sanguine_Coil.gif",
+  "levelReq": "600",
+  "vocation": "Sorcerers",
+  "damageType": "Fire",
+  "bonus": "Magic Level +4, Fire Magic Level +1, Energy Magic Level +1",
+  "protection": "Earth +7%",
+  "modifiers": "Critical extra damage +5%, Life Leech +2%, Mana Leech +1%",
+  "averageDamage": "114",
+  "slots": "2",
+  "tier": "4",
+  "weight": "22.00",
+  "droppedBy": "Bakragore, Chagorz, Ichgahal, Murcion e Vemiath, dentro de uma Bag You Covet."
+}

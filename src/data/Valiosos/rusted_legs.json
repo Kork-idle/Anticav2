@@ -1,0 +1,11 @@
+{
+  "id": "rusted_legs",
+  "name": "Rusted Legs",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Rusted_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ef/Rusted_Legs.gif",
+  "attributes": "Pode-se desenferrujar.",
+  "stackable": "",
+  "weight": "70.00",
+  "droppedBy": "Horestis, Leviathan, Madareth, Worker Golem."
+}

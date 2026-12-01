@@ -1,0 +1,15 @@
+{
+  "id": "tortoise_shield",
+  "name": "Tortoise Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Tortoise_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bc/Tortoise_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "34",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "52.00",
+  "droppedBy": "Tortoise."
+}

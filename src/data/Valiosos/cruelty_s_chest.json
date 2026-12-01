@@ -1,0 +1,11 @@
+{
+  "id": "cruelty_s_chest",
+  "name": "Cruelty's Chest",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Cruelty's_Chest.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/36/Cruelty%27s_Chest.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.40",
+  "droppedBy": "Goshnar's Cruelty."
+}

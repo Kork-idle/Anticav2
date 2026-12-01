@@ -1,0 +1,17 @@
+{
+  "id": "norcferatu_bloodstrider",
+  "name": "Norcferatu Bloodstrider",
+  "category": "leg",
+  "sprite": "assets/legs/Norcferatu_Bloodstrider.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6c/Norcferatu_Bloodstrider.gif",
+  "levelReq": "270",
+  "vocation": "Druids",
+  "armor": "8",
+  "bonus": "Magic Level +2",
+  "protection": "Death +4%",
+  "augments": "Ultimate Terra Strike -> +33% base damage",
+  "slots": "0",
+  "tier": "4",
+  "weight": "11.50",
+  "droppedBy": "Vladrukh."
+}

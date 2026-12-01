@@ -1,0 +1,11 @@
+{
+  "id": "powerful_electrify_scroll",
+  "name": "Powerful Electrify Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Powerful_Electrify_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d4/Powerful_Electrify_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Powerful de Electrify (Dano de Energia).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

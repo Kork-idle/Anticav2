@@ -1,0 +1,20 @@
+{
+  "id": "grand_sanguine_blade",
+  "name": "Grand Sanguine Blade",
+  "category": "sword",
+  "sprite": "assets/swords/Grand_Sanguine_Blade.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b7/Grand_Sanguine_Blade.gif",
+  "levelReq": "600",
+  "vocation": "Knights",
+  "hands": "Uma",
+  "attack": "8",
+  "elementalDamage": "46 Fire",
+  "defense": "32",
+  "defenseMod": "+3",
+  "bonus": "Sword Fighting +4",
+  "modifiers": "Life Leech +3%, Mana Leech +1%",
+  "slots": "2",
+  "tier": "4",
+  "weight": "60.00",
+  "droppedBy": "Bakragore dentro de uma Bag You Covet."
+}

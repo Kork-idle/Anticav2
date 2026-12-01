@@ -1,0 +1,11 @@
+{
+  "id": "little_bowl_of_myrrh",
+  "name": "Little Bowl of Myrrh",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Little_Bowl_of_Myrrh.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/38/Little_Bowl_of_Myrrh.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.60",
+  "droppedBy": "Putrid Mummy."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ron_the_ripper_s_sabre",
+  "name": "Ron the Ripper's Sabre",
+  "category": "sword",
+  "sprite": "assets/swords/Ron_the_Ripper's_Sabre.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ee/Ron_the_Ripper%27s_Sabre.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "12",
+  "elementalDamage": "Nenhum",
+  "defense": "10",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "3",
+  "weight": "25.00",
+  "droppedBy": "Ron The Ripper."
+}

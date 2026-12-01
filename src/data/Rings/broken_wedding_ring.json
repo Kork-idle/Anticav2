@@ -1,0 +1,17 @@
+{
+  "id": "broken_wedding_ring",
+  "name": "Broken Wedding Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Broken_Wedding_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/27/Broken_Wedding_Ring.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "0.40",
+  "droppedBy": "Ninguém."
+}

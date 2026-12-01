@@ -1,0 +1,17 @@
+{
+  "id": "broken_amulet",
+  "name": "Broken Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Broken_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c6/Broken_Amulet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "4.20",
+  "droppedBy": "Ninguém."
+}

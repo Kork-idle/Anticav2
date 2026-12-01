@@ -1,0 +1,17 @@
+{
+  "id": "dark_whispers",
+  "name": "Dark Whispers",
+  "category": "helmet",
+  "sprite": "assets/helmets/Dark_Whispers.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/04/Dark_Whispers.gif",
+  "levelReq": "180",
+  "vocation": "Paladins",
+  "armor": "7",
+  "bonus": "Distance Fighting +2",
+  "protection": "Ice +3%",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "3",
+  "weight": "34.00",
+  "droppedBy": "The Nightmare Beast."
+}

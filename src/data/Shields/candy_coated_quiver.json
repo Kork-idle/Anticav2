@@ -1,0 +1,15 @@
+{
+  "id": "candy_coated_quiver",
+  "name": "Candy-Coated Quiver",
+  "category": "shield",
+  "sprite": "assets/shields/Candy-Coated_Quiver.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/92/Candy-Coated_Quiver.gif",
+  "levelReq": "200",
+  "vocation": "Paladins",
+  "slots": "0",
+  "defense": "",
+  "skillBonus": "Nenhum.",
+  "protection": "Fire +2%",
+  "weight": "18.00",
+  "droppedBy": "Sugar Daddy."
+}

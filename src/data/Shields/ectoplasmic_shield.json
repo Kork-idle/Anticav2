@@ -1,0 +1,15 @@
+{
+  "id": "ectoplasmic_shield",
+  "name": "Ectoplasmic Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Ectoplasmic_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/78/Ectoplasmic_Shield.gif",
+  "levelReq": "180",
+  "vocation": "Knights",
+  "slots": "1",
+  "defense": "49",
+  "skillBonus": "Axe Fighting +3, Club Fighting +3",
+  "protection": "Ice +7%, Fire -3%",
+  "weight": "58.00",
+  "droppedBy": "Faceless Bane."
+}

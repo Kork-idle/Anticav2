@@ -1,0 +1,15 @@
+{
+  "id": "spellbook_of_mind_control",
+  "name": "Spellbook of Mind Control",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Spellbook_of_Mind_Control.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/78/Spellbook_of_Mind_Control.gif",
+  "levelReq": "50",
+  "vocation": "Sorcerers and Druids",
+  "defense": "26",
+  "bonus": "Magic Level +2",
+  "protection": "Nenhuma.",
+  "slots": "0",
+  "weight": "24.50",
+  "droppedBy": "Blood Priest, Brachiodemon, Bulltaur Forgepriest, Carnivostrich, Choking Fear, Crypt Mage, Dawnfire Asura, Ferumbras Mortal Shell, Frost Flower Asura, Hellflayer, Hellgorak, Horadron, Infernalist, Lava Golem, Midnight Asura, Nighthunter, Phosphorus, Raging Mage, Serpent Spawn, Soul-Broken Harbinger, Soul of Dragonking Zyrtarch, The Noxious Spawn, True Dawnfire Asura, True Midnight Asura, Wrathful Archivist, Yirkas Blue Scales.\nDurante Invasões:\nFerumbras, Ghazbaran, Yaga the Crone."
+}

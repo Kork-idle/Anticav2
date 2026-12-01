@@ -1,0 +1,17 @@
+{
+  "id": "stoic_iks_chestplate",
+  "name": "Stoic Iks Chestplate",
+  "category": "armor",
+  "sprite": "assets/armors/Stoic_Iks_Chestplate.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2d/Stoic_Iks_Chestplate.gif",
+  "levelReq": "250",
+  "vocation": "Knights",
+  "armor": "16",
+  "bonus": "Shielding +3",
+  "protection": "Physical +8%",
+  "augments": "Intense Wound Cleansing -> -24s cooldown",
+  "slots": "2",
+  "tier": "4",
+  "weight": "142.00",
+  "droppedBy": "Mitmah Vanguard."
+}

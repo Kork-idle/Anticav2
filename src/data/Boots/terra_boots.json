@@ -1,0 +1,17 @@
+{
+  "id": "terra_boots",
+  "name": "Terra Boots",
+  "category": "boot",
+  "sprite": "assets/boots/Terra_Boots.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/af/Terra_Boots.gif",
+  "levelReq": "35",
+  "vocation": "Sorcerers and Druids",
+  "armor": "2",
+  "bonus": "Nenhum",
+  "protection": "Earth +5%, Fire -5%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "2",
+  "weight": "7.50",
+  "droppedBy": "Armadile, Blight Mariner, Choking Fear, Cobra Vizier, Crazed Winter Vanguard, Cursed Book, Deathbine, Dwarf Geomancer, Enfeebled Silencer, Exotic Cave Spider, Foam Stalker, Ghastly Dragon, Glooth Bandit, Glooth Brigand, Hideous Fungus, Hulking Carnisylvan, Humongous Fungus, Ink Blob, Lost Basher, Lost Berserker, Lost Exile, Lost Husher, Mercurial Menace, Ogre Sage, Omnivora, Oozing Corpus, Pirat Bombardier, Ravenous Hunger, Shrieking Cry-Stal, Silencer, Terofar, Thanatursus, Undertaker."
+}

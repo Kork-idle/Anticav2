@@ -1,0 +1,20 @@
+{
+  "id": "viper_star",
+  "name": "Viper Star",
+  "category": "crossbow",
+  "sprite": "assets/crossbows/Viper_Star.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/aa/Viper_Star.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "range": "4",
+  "attack": "28",
+  "hitPercent": "0",
+  "bonus": "Nenhum",
+  "elementalDamage": "Nenhum",
+  "protection": "Nenhum",
+  "slots": "0",
+  "tier": "0",
+  "weight": "2.00",
+  "droppedBy": "Annihilon, Assassin, Blood Beast, Crazed Summer Rearguard.\nDurante Invasões:\nRukor Zad, Zulazza the Corruptor."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "the_crown_of_the_percht_queen_fire",
+  "name": "The Crown of the Percht Queen (Fire)",
+  "category": "helmet",
+  "sprite": "assets/helmets/The_Crown_of_the_Percht_Queen_(Fire).gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/0f/The_Crown_of_the_Percht_Queen_%28Fire%29.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "19.00",
+  "droppedBy": "Durante Eventos:\nThe Percht Queen."
+}

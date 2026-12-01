@@ -1,0 +1,17 @@
+{
+  "id": "gnomish_footwraps",
+  "name": "Gnomish Footwraps",
+  "category": "boot",
+  "sprite": "assets/boots/Gnomish_Footwraps.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/75/Gnomish_Footwraps.gif",
+  "levelReq": "150",
+  "vocation": "Monks",
+  "armor": "1",
+  "bonus": "Fist Fighting +2",
+  "protection": "Physical +2%, Earth +3%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "3",
+  "weight": "11.00",
+  "droppedBy": "The Baron from Below, The Duke Of The Depths, The Count Of The Core"
+}

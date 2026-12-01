@@ -1,0 +1,17 @@
+{
+  "id": "hibiscus_dress",
+  "name": "Hibiscus Dress",
+  "category": "armor",
+  "sprite": "assets/armors/Hibiscus_Dress.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6c/Hibiscus_Dress.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "19.00",
+  "droppedBy": "Angry Sugar Fairy, Boreth, Nymph, Vampire Bride, Wyrm."
+}

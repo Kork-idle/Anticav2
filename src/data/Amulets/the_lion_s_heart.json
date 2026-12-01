@@ -1,0 +1,17 @@
+{
+  "id": "the_lion_s_heart",
+  "name": "The Lion's Heart",
+  "category": "amulet",
+  "sprite": "assets/amulets/The_Lion's_Heart.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c9/The_Lion%27s_Heart.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Doma uma criatura específica.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "2.00",
+  "droppedBy": "Ninguém."
+}

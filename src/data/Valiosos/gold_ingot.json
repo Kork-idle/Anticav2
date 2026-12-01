@@ -1,0 +1,11 @@
+{
+  "id": "gold_ingot",
+  "name": "Gold Ingot",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Gold_Ingot.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1a/Gold_Ingot.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "18.00",
+  "droppedBy": "Adlerauge, Alptramun, Amenef The Burning, Annihilon, Blight Mariner, Blightwalker, Brokul, Bulltaur Forgepriest, Cave Chimera, Chagorz, Clavius, Count Vlarkorth, Crypt Warden, Dark Torturer, Diremaw, Death Priest Shargon, Drume, Duke Krule, Execowtioner, Faceless Bane, Frazzlemaw, Ferumbras Mortal Shell, Frost Flower Asura, Girtablilu Warrior, Goldhanded Cultist Bride, Glooth Bomb, Golgordan, Goldhanded Cultist, Guard Captain Quaid, Hand of Cursed Fate, Headpecker, Hellflayer, Hellhound, Hive Overseer, Ichgahal, Iks Ahpututu, Iks Chuka, Iks Pututu, Infernalist, Izcandar the Banished, Juggernaut, Katex Blood Tongue, Kerberos, King Zelos, Kollos, Kroazur, Kusuma, Latrivan, Lion Hydra, Lord of the Elements, Malofur Mangrinder, Maw, Mazoran, Michael the Stalwart, Midnight Asura, Minotaur Amazon, Minotaur Cult Follower, Minotaur Cult Prophet, Misguided Bully, Moohtant, Moohtant Wallbreaker, Murcion, Plagueroot, Professor Maxxen, Raubritter Skirmisher, Razzagorn, Sacred Spider, Scarlett Etzel, Soul of Dragonking Zyrtarch, Srezz Yellow Eyes, Streaked Devourer, Terofar, Thawing Dragon Lord, The Baron from Below, The Flaming Orchid, The Last Lore Keeper, The Many, The Mean Masher, The Nightmare Beast, The Scourge of Oblivion, The Source Of Corruption, The Unarmored Voidborn, The Voice of Ruin, Tremendous Tyrant, Tropical Desolator, True Midnight Asura, Turbulent Elemental, Undead Dragon, Urmahlullu the Weakened, Ushuriel, Usurper Commander, Usurper Knight, Usurper Warlock, Utua Stone Sting, Vemiath, Venerable Girtablilu, Yirkas Blue Scales, Zanakeph, Zavarash, Zugurosh.\nDurante Invasões:\nChizzoron the Distorter, Dreadmaw, Ferumbras, Furyosa, Ghazbaran, Mr. Punish, Orshabaal, The Welter, Zulazza the Corruptor, Zushuka (Mortal), Yakchal.\nDurante Eventos:\nHaunted Dragon, The Percht Queen, Zorvorax."
+}

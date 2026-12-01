@@ -1,0 +1,11 @@
+{
+  "id": "powerful_scorch_scroll",
+  "name": "Powerful Scorch Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Powerful_Scorch_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/76/Powerful_Scorch_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Powerful de Scorch (Dano de Fogo).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

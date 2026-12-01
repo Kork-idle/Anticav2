@@ -1,0 +1,11 @@
+{
+  "id": "beer_mug",
+  "name": "Beer Mug",
+  "category": "potion",
+  "sprite": "assets/potions/Beer_Mug.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cb/Beer_Mug.gif",
+  "attributes": "Use para beber.",
+  "stackable": "",
+  "weight": "8.00",
+  "droppedBy": "Ninguém"
+}

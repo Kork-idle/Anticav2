@@ -1,0 +1,11 @@
+{
+  "id": "malice_s_horn",
+  "name": "Malice's Horn",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Malice's_Horn.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/84/Malice%27s_Horn.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.50",
+  "droppedBy": "Goshnar's Malice."
+}

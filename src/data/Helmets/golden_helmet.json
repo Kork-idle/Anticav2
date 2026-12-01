@@ -1,0 +1,17 @@
+{
+  "id": "golden_helmet",
+  "name": "Golden Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Golden_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/60/Golden_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "12",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "4",
+  "weight": "32.00",
+  "droppedBy": "Ninguém"
+}

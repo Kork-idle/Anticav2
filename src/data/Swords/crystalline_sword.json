@@ -1,0 +1,20 @@
+{
+  "id": "crystalline_sword",
+  "name": "Crystalline Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Crystalline_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/06/Crystalline_Sword.gif",
+  "levelReq": "62",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "47",
+  "elementalDamage": "Nenhum",
+  "defense": "34",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "48.00",
+  "droppedBy": "Abyssador, Anomaly, Brachiodemon, Branchy Crawler, Cliff Strider, Deathstrike, Gorzindel, Gnomevil, Harpy, Melting Frozen Horror, Outburst, The Source Of Corruption."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "string_of_mending",
+  "name": "String of Mending",
+  "category": "valioso",
+  "sprite": "assets/valiosos/String_of_Mending.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3f/String_of_Mending.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.00",
+  "droppedBy": "Durante Invasões:\nSight of Surrender."
+}

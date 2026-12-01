@@ -1,0 +1,20 @@
+{
+  "id": "amber_axe",
+  "name": "Amber Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Amber_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d2/Amber_Axe.gif",
+  "levelReq": "330",
+  "vocation": "Knights",
+  "hands": "Uma",
+  "attack": "0",
+  "elementalDamage": "46 Ice",
+  "defense": "32",
+  "defenseMod": "+3",
+  "bonus": "Axe Fighting +3",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "4",
+  "weight": "53.00",
+  "droppedBy": "The Rootkraken."
+}

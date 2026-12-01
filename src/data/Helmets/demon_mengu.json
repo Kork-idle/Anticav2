@@ -1,0 +1,17 @@
+{
+  "id": "demon_mengu",
+  "name": "Demon Mengu",
+  "category": "helmet",
+  "sprite": "assets/helmets/Demon_Mengu.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d5/Demon_Mengu.gif",
+  "levelReq": "300",
+  "vocation": "Monks",
+  "armor": "6",
+  "bonus": "Fist Fighting +2, Magic Level +1",
+  "protection": "Physical +2%, Death +6%",
+  "augments": "Flurry of Blows -> +3% Mana Leech",
+  "slots": "2",
+  "tier": "4",
+  "weight": "19.00",
+  "droppedBy": "Arbaziloth"
+}

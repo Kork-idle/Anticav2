@@ -1,0 +1,17 @@
+{
+  "id": "yalahari_leg_piece",
+  "name": "Yalahari Leg Piece",
+  "category": "leg",
+  "sprite": "assets/legs/Yalahari_Leg_Piece.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/86/Yalahari_Leg_Piece.gif",
+  "levelReq": "80",
+  "vocation": "Paladins",
+  "armor": "8",
+  "bonus": "Distance Fighting +2",
+  "protection": "Death +5%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "65.00",
+  "droppedBy": "Ninguém."
+}

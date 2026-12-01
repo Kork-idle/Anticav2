@@ -1,0 +1,11 @@
+{
+  "id": "golden_cheese_wedge",
+  "name": "Golden Cheese Wedge",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Golden_Cheese_Wedge.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7c/Golden_Cheese_Wedge.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.80",
+  "droppedBy": "Ratmiral Blackwhiskers, Tentugly's Head."
+}

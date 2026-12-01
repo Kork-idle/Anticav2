@@ -1,0 +1,11 @@
+{
+  "id": "basic_chop_scroll",
+  "name": "Basic Chop Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Basic_Chop_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/31/Basic_Chop_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Basic de Chop (Skillboost de Machado).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Criaturas Echo Wardens."
+}

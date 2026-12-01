@@ -1,0 +1,17 @@
+{
+  "id": "chain_legs",
+  "name": "Chain Legs",
+  "category": "leg",
+  "sprite": "assets/legs/Chain_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/03/Chain_Legs.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "3",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "35.00",
+  "droppedBy": "The Horned Fox.\nDurante Invasões:\nGeneral Murius."
+}

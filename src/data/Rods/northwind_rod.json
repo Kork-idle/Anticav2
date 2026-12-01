@@ -1,0 +1,18 @@
+{
+  "id": "northwind_rod",
+  "name": "Northwind Rod",
+  "category": "rod",
+  "sprite": "assets/rods/Northwind_Rod.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6f/Northwind_Rod.gif",
+  "levelReq": "22",
+  "vocation": "Druids",
+  "damageType": "Ice",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "30",
+  "slots": "2",
+  "tier": "1",
+  "weight": "29.00",
+  "droppedBy": "Blemished Spawn, Crazed Winter Rearguard, Crazed Winter Vanguard, Quara Predator Scout, Renegade Quara Constrictor, Roaring Water Elemental, Sea Serpent, Turbulent Elemental, Venerable Girtablilu."
+}

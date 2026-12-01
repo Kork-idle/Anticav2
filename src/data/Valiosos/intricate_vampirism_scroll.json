@@ -1,0 +1,11 @@
+{
+  "id": "intricate_vampirism_scroll",
+  "name": "Intricate Vampirism Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Intricate_Vampirism_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/56/Intricate_Vampirism_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Intricate de Vampirism (Roubo de Vida).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

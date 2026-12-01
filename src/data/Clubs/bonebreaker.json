@@ -1,0 +1,20 @@
+{
+  "id": "bonebreaker",
+  "name": "Bonebreaker",
+  "category": "club",
+  "sprite": "assets/clubs/Bonebreaker.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/57/Bonebreaker.gif",
+  "levelReq": "55",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "46",
+  "elementalDamage": "Nenhum",
+  "defense": "15",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "120.00",
+  "droppedBy": "Ancient Spawn of Morgathla, Armadile, Darkfang, Diamond Servant, Diamond Servant Replica, Hemming, Leviathan, Ogre Brute, Outburst, Ragiaz, The Unarmored Voidborn, War Golem, Werecrocodile, Werewolf, Worker Golem, Zavarash.\nDurante Invasões:\nFeroxa (Mortal), Ghazbaran."
+}

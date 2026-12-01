@@ -1,0 +1,11 @@
+{
+  "id": "water_liquido",
+  "name": "Water (Líquido)",
+  "category": "potion",
+  "sprite": "assets/potions/Water_(Líquido).gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6a/Water_%28L%C3%ADquido%29.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.80",
+  "droppedBy": "Ninguém."
+}

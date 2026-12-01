@@ -1,0 +1,17 @@
+{
+  "id": "enchanted_flamingo_amulet_of_precision",
+  "name": "Enchanted Flamingo Amulet of Precision",
+  "category": "amulet",
+  "sprite": "assets/amulets/Enchanted_Flamingo_Amulet_of_Precision.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/71/Enchanted_Flamingo_Amulet_of_Precision.gif",
+  "levelReq": "270",
+  "vocation": "Paladins",
+  "armor": "4",
+  "charges": "-",
+  "durationMin": "180",
+  "attributes": "Nenhum.",
+  "bonus": "Distance Fighting +4, Holy Magic Level +1",
+  "protection": "Physical +5%, Fire +14%",
+  "weight": "4.60",
+  "droppedBy": "The Moonsnow Magnolia."
+}

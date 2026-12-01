@@ -1,0 +1,16 @@
+{
+  "id": "energy_bomb_rune",
+  "name": "Energy Bomb Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Energy_Bomb_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/55/Energy_Bomb_Rune.gif",
+  "spellWords": "adevo mas vis",
+  "vocation": "Sorcerers",
+  "premiumOnly": "",
+  "levelToMake": "37",
+  "levelToUse": "37",
+  "magicLevelToUse": "10",
+  "manaToMake": "880",
+  "soulPoints": "5",
+  "effect": "Cria uma barreira 3x3 de Energy Fields."
+}

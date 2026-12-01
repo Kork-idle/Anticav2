@@ -1,0 +1,20 @@
+{
+  "id": "mino_lance",
+  "name": "Mino Lance",
+  "category": "axe",
+  "sprite": "assets/axes/Mino_Lance.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2d/Mino_Lance.gif",
+  "levelReq": "45",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "40",
+  "elementalDamage": "Nenhum",
+  "defense": "23",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "65.00",
+  "droppedBy": "Minotaur Amazon, Minotaur Cult Follower."
+}

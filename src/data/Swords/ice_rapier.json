@@ -1,0 +1,20 @@
+{
+  "id": "ice_rapier",
+  "name": "Ice Rapier",
+  "category": "sword",
+  "sprite": "assets/swords/Ice_Rapier.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/20/Ice_Rapier.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "42",
+  "elementalDamage": "18 Ice",
+  "defense": "1",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "0",
+  "weight": "15.00",
+  "droppedBy": "Afflicted Strider, Angry Demon, Animated Snowman, Arbaziloth, Blemished Spawn, Broken Shaper, Crazed Winter Rearguard, Crazed Winter Vanguard, Demon, Demon Outcast, Faceless Bane, Frost Dragon, Girtablilu Warrior, Golgordan, Goggle Cake, Icecold Book, Ice Golem, Ice Horror, Latrivan, Lumbering Carnivor, Madareth, Melting Frozen Horror, Pirat Cutthroat, Pirat Mate, Renegade Quara Mantassin, Squid Warden, Tremendous Tyrant, Vampire, Vampire Viscount, Vexclaw.\nDurante Invasões:\nHirintror, The Welter, Zushuka (Mortal).\nDurante Eventos:\nGelidrazah the Frozen."
+}

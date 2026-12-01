@@ -1,0 +1,11 @@
+{
+  "id": "wind_up_loco",
+  "name": "Wind-Up Loco",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Wind-Up_Loco.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/de/Wind-Up_Loco.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.00",
+  "droppedBy": "Ninguém."
+}

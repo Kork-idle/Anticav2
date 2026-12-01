@@ -1,0 +1,20 @@
+{
+  "id": "twin_hooks",
+  "name": "Twin Hooks",
+  "category": "sword",
+  "sprite": "assets/swords/Twin_Hooks.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3e/Twin_Hooks.gif",
+  "levelReq": "20",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "32",
+  "elementalDamage": "Nenhum",
+  "defense": "22",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "1",
+  "weight": "50.00",
+  "droppedBy": "Ghastly Dragon, Hatebreeder, Mindmasher, Ripper Spectre."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "green_demon_legs",
+  "name": "Green Demon Legs",
+  "category": "leg",
+  "sprite": "assets/legs/Green_Demon_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c8/Green_Demon_Legs.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "9",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "4",
+  "weight": "70.00",
+  "droppedBy": "Ninguém.\nDurante Invasões:\nMorshabaal"
+}

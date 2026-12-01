@@ -1,0 +1,17 @@
+{
+  "id": "depth_calcei",
+  "name": "Depth Calcei",
+  "category": "boot",
+  "sprite": "assets/boots/Depth_Calcei.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e7/Depth_Calcei.gif",
+  "levelReq": "150",
+  "vocation": "Knights",
+  "armor": "3",
+  "bonus": "Speed -5",
+  "protection": "Physical +5%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "3",
+  "weight": "37.00",
+  "droppedBy": "Jaul."
+}

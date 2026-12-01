@@ -1,0 +1,11 @@
+{
+  "id": "gruesome_fan",
+  "name": "Gruesome Fan",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Gruesome_Fan.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/77/Gruesome_Fan.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.70",
+  "droppedBy": "Many Faces, The Abomination."
+}

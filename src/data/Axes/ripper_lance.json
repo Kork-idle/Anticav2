@@ -1,0 +1,20 @@
+{
+  "id": "ripper_lance",
+  "name": "Ripper Lance",
+  "category": "axe",
+  "sprite": "assets/axes/Ripper_Lance.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/29/Ripper_Lance.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Duas",
+  "attack": "28",
+  "elementalDamage": "Nenhum",
+  "defense": "7",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "80.00",
+  "droppedBy": "Cunning Werepanther, Dworc Fleshhunter, Dworc Shadowstalker, Fleshslicer, Insectoid Scout, Mindmasher, Sopping Carcass, Werepanther."
+}

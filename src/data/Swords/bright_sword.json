@@ -1,0 +1,20 @@
+{
+  "id": "bright_sword",
+  "name": "Bright Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Bright_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/18/Bright_Sword.gif",
+  "levelReq": "30",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "36",
+  "elementalDamage": "Nenhum",
+  "defense": "30",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "29.00",
+  "droppedBy": "The Enraged Thorn Knight."
+}

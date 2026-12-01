@@ -1,0 +1,15 @@
+{
+  "id": "nightmare_shield",
+  "name": "Nightmare Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Nightmare_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d0/Nightmare_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "49",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "32.00",
+  "droppedBy": "Ninguém."
+}

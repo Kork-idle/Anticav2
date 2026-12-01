@@ -1,0 +1,11 @@
+{
+  "id": "basic_punch_scroll",
+  "name": "Basic Punch Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Basic_Punch_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a3/Basic_Punch_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Basic de Punch (Skillboost de Punhos).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Criaturas Echo Wardens."
+}

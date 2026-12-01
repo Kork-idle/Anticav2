@@ -1,0 +1,17 @@
+{
+  "id": "prismatic_necklace",
+  "name": "Prismatic Necklace",
+  "category": "amulet",
+  "sprite": "assets/amulets/Prismatic_Necklace.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b4/Prismatic_Necklace.gif",
+  "levelReq": "150",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "750",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Physical +10%, Energy +15%",
+  "weight": "6.50",
+  "droppedBy": "Ninguém."
+}

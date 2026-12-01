@@ -1,0 +1,17 @@
+{
+  "id": "lion_plate",
+  "name": "Lion Plate",
+  "category": "armor",
+  "sprite": "assets/armors/Lion_Plate.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3e/Lion_Plate.gif",
+  "levelReq": "270",
+  "vocation": "Knights",
+  "armor": "17",
+  "bonus": "Sword Fighting +3, Club Fighting +3, Axe Fighting +3",
+  "protection": "Physical +6%",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "4",
+  "weight": "150.00",
+  "droppedBy": "Ancient Lion Knight, Drume."
+}

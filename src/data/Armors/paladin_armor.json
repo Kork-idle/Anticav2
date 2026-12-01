@@ -1,0 +1,17 @@
+{
+  "id": "paladin_armor",
+  "name": "Paladin Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Paladin_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/45/Paladin_Armor.gif",
+  "levelReq": "0",
+  "vocation": "Paladins",
+  "armor": "12",
+  "bonus": "Distance Fighting +2",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "2",
+  "weight": "65.00",
+  "droppedBy": "Annihilon, Bog Raider, Terofar, Zavarash.\nDurante Invasões:\nZulazza the Corruptor."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "thick_fur",
+  "name": "Thick Fur",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Thick_Fur.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fc/Thick_Fur.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.25",
+  "droppedBy": "Animated Clomp, Clomp, Mammoth."
+}

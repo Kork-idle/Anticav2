@@ -1,0 +1,11 @@
+{
+  "id": "gold_nugget",
+  "name": "Gold Nugget",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Gold_Nugget.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fe/Gold_Nugget.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.80",
+  "droppedBy": "Bulltaur Brute, Bulltaur Forgepriest, Goldhanded Cultist, Srezz Yellow Eyes, Two-Headed Turtle."
+}

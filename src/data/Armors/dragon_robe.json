@@ -1,0 +1,17 @@
+{
+  "id": "dragon_robe",
+  "name": "Dragon Robe",
+  "category": "armor",
+  "sprite": "assets/armors/Dragon_Robe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/38/Dragon_Robe.gif",
+  "levelReq": "75",
+  "vocation": "Sorcerers",
+  "armor": "12",
+  "bonus": "Nenhum",
+  "protection": "Fire +12%, Ice -12%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "28.50",
+  "droppedBy": "Durante Invasões:\nFuryosa, Morgaroth."
+}

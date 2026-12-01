@@ -1,0 +1,17 @@
+{
+  "id": "energy_robe",
+  "name": "Energy Robe",
+  "category": "armor",
+  "sprite": "assets/armors/Energy_Robe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/5d/Energy_Robe.gif",
+  "levelReq": "200",
+  "vocation": "Monks",
+  "armor": "9",
+  "bonus": "Fist Fighting +4",
+  "protection": "Energy +8%, Earth -8%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "75.00",
+  "droppedBy": "Ninguém."
+}

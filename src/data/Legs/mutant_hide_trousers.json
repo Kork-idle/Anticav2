@@ -1,0 +1,17 @@
+{
+  "id": "mutant_hide_trousers",
+  "name": "Mutant Hide Trousers",
+  "category": "leg",
+  "sprite": "assets/legs/Mutant_Hide_Trousers.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/dd/Mutant_Hide_Trousers.gif",
+  "levelReq": "300",
+  "vocation": "Monks",
+  "armor": "6",
+  "bonus": "Fist Fighting +2 , Magic Level +1",
+  "protection": "Physical +2%, Earth +5%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "4",
+  "weight": "33.00",
+  "droppedBy": "The Monster"
+}

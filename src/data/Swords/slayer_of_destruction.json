@@ -1,0 +1,20 @@
+{
+  "id": "slayer_of_destruction",
+  "name": "Slayer of Destruction",
+  "category": "sword",
+  "sprite": "assets/swords/Slayer_of_Destruction.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8e/Slayer_of_Destruction.gif",
+  "levelReq": "200",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "52",
+  "elementalDamage": "Nenhum",
+  "defense": "30",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "2",
+  "weight": "70.00",
+  "droppedBy": "Ninguém."
+}

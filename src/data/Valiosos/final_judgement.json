@@ -1,0 +1,11 @@
+{
+  "id": "final_judgement",
+  "name": "Final Judgement",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Final_Judgement.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2c/Final_Judgement.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "3.70",
+  "droppedBy": "Count Vlarkorth, Duke Krule, Earl Osam, Lord Azaram, Sir Baeloc."
+}

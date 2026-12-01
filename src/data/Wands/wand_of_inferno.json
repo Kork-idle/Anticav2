@@ -1,0 +1,18 @@
+{
+  "id": "wand_of_inferno",
+  "name": "Wand of Inferno",
+  "category": "wand",
+  "sprite": "assets/wands/Wand_of_Inferno.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/0e/Wand_of_Inferno.gif",
+  "levelReq": "33",
+  "vocation": "Sorcerer",
+  "damageType": "Fire",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "65",
+  "slots": "0",
+  "tier": "1",
+  "weight": "27.00",
+  "droppedBy": "Amenef The Burning, Arbaziloth, Dawnfire Asura, Dragon, Draken Spellweaver, Efreet, Eldritch Dragon Lord, Enlightened of the Cult, Essence Of Malice, Feral Sphinx, Gazer Spectre, Gravedigger, Guardian Of Tales, Hand of Cursed Fate, Hellfire Fighter, Hellhound, Insane Siren, Lava Golem, Lizard Dragon Priest, Lokathmor, Madareth, Massive Fire Elemental, Ogre Rowdy, Shaburak Demon, Shaburak Lord, Shaburak Prince, The Baron from Below, The Count Of The Core, The Duke Of The Depths, Thornfire Wolf, True Dawnfire Asura, Vulcongra, Wrathful Archivist, Wyvern.\nDurante Eventos:\nTazhadur."
+}

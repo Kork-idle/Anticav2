@@ -1,0 +1,17 @@
+{
+  "id": "swan_amulet_of_balance",
+  "name": "Swan Amulet of Balance",
+  "category": "amulet",
+  "sprite": "assets/amulets/Swan_Amulet_of_Balance.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ed/Swan_Amulet_of_Balance.gif",
+  "levelReq": "270",
+  "vocation": "Monks",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "5.30",
+  "droppedBy": "Ninguém."
+}

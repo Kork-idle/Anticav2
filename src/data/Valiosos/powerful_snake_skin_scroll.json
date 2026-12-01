@@ -1,0 +1,11 @@
+{
+  "id": "powerful_snake_skin_scroll",
+  "name": "Powerful Snake Skin Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Powerful_Snake_Skin_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/0b/Powerful_Snake_Skin_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Powerful de Snake Skin (Proteção de Terra).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

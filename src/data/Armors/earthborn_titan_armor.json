@@ -1,0 +1,17 @@
+{
+  "id": "earthborn_titan_armor",
+  "name": "Earthborn Titan Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Earthborn_Titan_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d2/Earthborn_Titan_Armor.gif",
+  "levelReq": "100",
+  "vocation": "Knights",
+  "armor": "15",
+  "bonus": "Axe Fighting +2",
+  "protection": "Earth +5%, Fire -5%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "4",
+  "weight": "120.00",
+  "droppedBy": "Ancient Spawn of Morgathla, Lord of the Elements, Terofar.\nDurante Invasões:\nZulazza the Corruptor."
+}

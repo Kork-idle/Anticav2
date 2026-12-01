@@ -1,0 +1,17 @@
+{
+  "id": "arcane_dragon_robe",
+  "name": "Arcane Dragon Robe",
+  "category": "armor",
+  "sprite": "assets/armors/Arcane_Dragon_Robe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/38/Arcane_Dragon_Robe.gif",
+  "levelReq": "300",
+  "vocation": "Sorcerers",
+  "armor": "15",
+  "bonus": "Magic Level +3, Energy Magic Level +1",
+  "protection": "Ice +12%, Fire -6%",
+  "augments": "Energy Wave -> +5% Life Leech",
+  "slots": "1",
+  "tier": "4",
+  "weight": "43.00",
+  "droppedBy": "Dragon Hoard."
+}

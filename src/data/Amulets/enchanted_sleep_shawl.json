@@ -1,0 +1,17 @@
+{
+  "id": "enchanted_sleep_shawl",
+  "name": "Enchanted Sleep Shawl",
+  "category": "amulet",
+  "sprite": "assets/amulets/Enchanted_Sleep_Shawl.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/66/Enchanted_Sleep_Shawl.gif",
+  "levelReq": "180",
+  "vocation": "Paladins",
+  "armor": "3",
+  "charges": "-",
+  "durationMin": "60",
+  "attributes": "Nenhum.",
+  "bonus": "Distance Fighting +3",
+  "protection": "Earth +24%, Physical +7%",
+  "weight": "4.30",
+  "droppedBy": "The Nightmare Beast."
+}

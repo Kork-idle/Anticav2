@@ -1,0 +1,15 @@
+{
+  "id": "guardian_shield",
+  "name": "Guardian Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Guardian_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4e/Guardian_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "39",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "55.00",
+  "droppedBy": "Annihilon, Burning Book, Choking Fear, Cult Enforcer, Demon Skeleton, Diabolic Imp, Energy Elemental, Enslaved Dwarf, Fire Devil, Knowledge Elemental, Lost Berserker, Lost Exile, Lost Husher, Minotaur Invader, Mooh'Tah Warrior, Mutated Tiger, Spiky Carnivor, Terofar, Vicious Squire, Zavarash.\nDurante Invasões:\nTyrn, Zomba, Zulazza the Corruptor.\nDurante Eventos:\nMinishabaal."
+}

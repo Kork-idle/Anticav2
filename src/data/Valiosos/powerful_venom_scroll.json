@@ -1,0 +1,11 @@
+{
+  "id": "powerful_venom_scroll",
+  "name": "Powerful Venom Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Powerful_Venom_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/25/Powerful_Venom_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Powerful de Venom (Dano de Terra).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

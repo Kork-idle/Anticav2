@@ -1,0 +1,17 @@
+{
+  "id": "ring_of_the_sky",
+  "name": "Ring of the Sky",
+  "category": "ring",
+  "sprite": "assets/rings/Ring_of_the_Sky.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/59/Ring_of_the_Sky.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "0.40",
+  "droppedBy": "Crape Man, Draken Spellweaver, Draken Warmaster, Izcandar the Banished, Lady Tenebris, Mad Mage, Malofur Mangrinder, Maxxenius, Plagueroot, Raging Mage, Shrieking Cry-Stal, The Nightmare Beast, Warlock.\nDurante Invasões:\nGhazbaran, Orshabaal, Zarabustor.\nDurante Eventos:\nThe Percht Queen."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "gill_gugel",
+  "name": "Gill Gugel",
+  "category": "helmet",
+  "sprite": "assets/helmets/Gill_Gugel.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/24/Gill_Gugel.gif",
+  "levelReq": "150",
+  "vocation": "Sorcerers and Druids",
+  "armor": "5",
+  "bonus": "Magic Level +2",
+  "protection": "Earth +6%, Fire -6%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "9.00",
+  "droppedBy": "Ninguém."
+}

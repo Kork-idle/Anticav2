@@ -1,0 +1,17 @@
+{
+  "id": "pair_of_old_bracers",
+  "name": "Pair of Old Bracers",
+  "category": "armor",
+  "sprite": "assets/armors/Pair_of_Old_Bracers.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/5b/Pair_of_Old_Bracers.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "2.00",
+  "droppedBy": "Thaian."
+}

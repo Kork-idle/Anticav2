@@ -1,0 +1,16 @@
+{
+  "id": "holy_missile_rune",
+  "name": "Holy Missile Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Holy_Missile_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4a/Holy_Missile_Rune.gif",
+  "spellWords": "adori san",
+  "vocation": "Paladins",
+  "premiumOnly": "",
+  "levelToMake": "27",
+  "levelToUse": "27",
+  "magicLevelToUse": "4",
+  "manaToMake": "300",
+  "soulPoints": "3",
+  "effect": "Dano Sagrado em um alvo."
+}

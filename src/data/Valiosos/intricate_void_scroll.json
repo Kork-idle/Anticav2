@@ -1,0 +1,11 @@
+{
+  "id": "intricate_void_scroll",
+  "name": "Intricate Void Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Intricate_Void_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/06/Intricate_Void_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Intricate de Void (Roubo de Mana).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

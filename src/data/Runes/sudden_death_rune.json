@@ -1,0 +1,16 @@
+{
+  "id": "sudden_death_rune",
+  "name": "Sudden Death Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Sudden_Death_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c2/Sudden_Death_Rune.gif",
+  "spellWords": "adori gran mort",
+  "vocation": "Sorcerers",
+  "premiumOnly": "",
+  "levelToMake": "45",
+  "levelToUse": "45",
+  "magicLevelToUse": "15",
+  "manaToMake": "985",
+  "soulPoints": "5",
+  "effect": "Dano Death em um alvo."
+}

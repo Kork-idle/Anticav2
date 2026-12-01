@@ -1,0 +1,17 @@
+{
+  "id": "yalahari_footwraps",
+  "name": "Yalahari Footwraps",
+  "category": "boot",
+  "sprite": "assets/boots/Yalahari_Footwraps.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4d/Yalahari_Footwraps.gif",
+  "levelReq": "80",
+  "vocation": "Monks",
+  "armor": "1",
+  "bonus": "Fist Fighting +2",
+  "protection": "Death +3%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "2",
+  "weight": "7.00",
+  "droppedBy": "Ninguém."
+}

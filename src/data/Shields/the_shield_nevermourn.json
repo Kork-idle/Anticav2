@@ -1,0 +1,15 @@
+{
+  "id": "the_shield_nevermourn",
+  "name": "The Shield Nevermourn",
+  "category": "shield",
+  "sprite": "assets/shields/The_Shield_Nevermourn.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/76/The_Shield_Nevermourn.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "33",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "52.00",
+  "droppedBy": "Dirtbeard."
+}

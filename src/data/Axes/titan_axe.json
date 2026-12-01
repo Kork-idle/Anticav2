@@ -1,0 +1,20 @@
+{
+  "id": "titan_axe",
+  "name": "Titan Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Titan_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1e/Titan_Axe.gif",
+  "levelReq": "40",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "43",
+  "elementalDamage": "Nenhum",
+  "defense": "30",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "81.00",
+  "droppedBy": "Afflicted Strider, Armadile, Behemoth, Enslaved Dwarf, Execowtioner, Falcon Knight, Fleshslicer, Gorgo, Grand Chaplain Gaunder, Headpecker, Infernal Phantom, Juggernaut, Lost Soul, Lion Hydra, Medusa, Minotaur Invader, Orewalker, Preceptor Lazare, Rhindeer, Rotten Golem, Silencer, Spidris, Spidris Elite, Thanatursus, The Manhunter, Werelion."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "icicle_rune",
+  "name": "Icicle Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Icicle_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/92/Icicle_Rune.gif",
+  "spellWords": "adori frigo",
+  "vocation": "Druids",
+  "premiumOnly": "",
+  "levelToMake": "28",
+  "levelToUse": "28",
+  "magicLevelToUse": "4",
+  "manaToMake": "460",
+  "soulPoints": "3",
+  "effect": "Dano gelo em um alvo."
+}

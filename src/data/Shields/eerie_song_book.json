@@ -1,0 +1,15 @@
+{
+  "id": "eerie_song_book",
+  "name": "Eerie Song Book",
+  "category": "shield",
+  "sprite": "assets/shields/Eerie_Song_Book.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fe/Eerie_Song_Book.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "0",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "13.00",
+  "droppedBy": "Ninguém"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "cobalt_ridge",
+  "name": "Cobalt Ridge",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Cobalt_Ridge.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cb/Cobalt_Ridge.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.75",
+  "droppedBy": "Bakragore"
+}

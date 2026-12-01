@@ -1,0 +1,20 @@
+{
+  "id": "bloody_edge",
+  "name": "Bloody Edge",
+  "category": "sword",
+  "sprite": "assets/swords/Bloody_Edge.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/65/Bloody_Edge.gif",
+  "levelReq": "55",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "43",
+  "elementalDamage": "Nenhum",
+  "defense": "21",
+  "defenseMod": "-3",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "52.00",
+  "droppedBy": "Betrayed Wraith, Essence Of Malice, Ferumbras Mortal Shell, Madareth, Shulgrax, The Old Widow.\nDurante Invasões:\nArachir the Ancient One, Ferumbras, Mamma Longlegs, The Pale Count."
+}

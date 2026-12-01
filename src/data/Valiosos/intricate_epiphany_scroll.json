@@ -1,0 +1,11 @@
+{
+  "id": "intricate_epiphany_scroll",
+  "name": "Intricate Epiphany Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Intricate_Epiphany_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fe/Intricate_Epiphany_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Intricate de Epiphany (Skillboost de Nível Mágico).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

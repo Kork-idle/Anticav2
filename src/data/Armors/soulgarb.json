@@ -1,0 +1,17 @@
+{
+  "id": "soulgarb",
+  "name": "Soulgarb",
+  "category": "armor",
+  "sprite": "assets/armors/Soulgarb.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/23/Soulgarb.gif",
+  "levelReq": "400",
+  "vocation": "Monks",
+  "armor": "11",
+  "bonus": "Fist Fighting +4 , Magic Level +2",
+  "protection": "Physical +4%, Ice +8%",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "4",
+  "weight": "107.00",
+  "droppedBy": "Ninguém."
+}

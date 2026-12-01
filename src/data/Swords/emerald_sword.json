@@ -1,0 +1,20 @@
+{
+  "id": "emerald_sword",
+  "name": "Emerald Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Emerald_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/0d/Emerald_Sword.gif",
+  "levelReq": "100",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "49",
+  "elementalDamage": "Nenhum",
+  "defense": "33",
+  "defenseMod": "+3",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "3",
+  "weight": "41.00",
+  "droppedBy": "Ferumbras Mortal Shell.\nDurante Invasões:\nFerumbras."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "solitude_charm",
+  "name": "Solitude Charm",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Solitude_Charm.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a1/Solitude_Charm.gif",
+  "attributes": "Pode-se dar \"Use\".",
+  "stackable": "",
+  "weight": "10.00",
+  "droppedBy": "Durante Invasões:\nGaz'Haragoth."
+}

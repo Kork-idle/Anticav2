@@ -1,0 +1,20 @@
+{
+  "id": "chaos_mace",
+  "name": "Chaos Mace",
+  "category": "club",
+  "sprite": "assets/clubs/Chaos_Mace.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f7/Chaos_Mace.gif",
+  "levelReq": "45",
+  "vocation": "Todas",
+  "hands": "Duas",
+  "attack": "44",
+  "elementalDamage": "Nenhum",
+  "defense": "21",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "63.00",
+  "droppedBy": "Alptramun, Anomaly, Bretzecutioner, Destroyer, Ferumbras Mortal Shell, Gorzindel, Infernal Phantom, Izcandar the Banished, Juvenile Bashmu, Lost Basher, Lost Berserker, Malofur Mangrinder, Moohtant, Nightstalker, Norcferatu Heartless, Outburst, Plagueroot, Rupture, Shulgrax, The Nightmare Beast, The Scourge of Oblivion, The Shatterer, Utua Stone Sting.\nDurante Invasões:\nFerumbras, Sir Valorcrest, The Pale Count.\nDurante Eventos:\nThe Percht Queen."
+}

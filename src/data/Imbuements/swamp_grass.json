@@ -1,0 +1,11 @@
+{
+  "id": "swamp_grass",
+  "name": "Swamp Grass",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Swamp_Grass.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6f/Swamp_Grass.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.94",
+  "droppedBy": "Swamp Troll."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "pirate_shirt",
+  "name": "Pirate Shirt",
+  "category": "armor",
+  "sprite": "assets/armors/Pirate_Shirt.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/ae/Pirate_Shirt.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "3",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "20.00",
+  "droppedBy": "Pirate Buccaneer, Pirate Gunner."
+}

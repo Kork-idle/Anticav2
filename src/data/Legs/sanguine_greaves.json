@@ -1,0 +1,17 @@
+{
+  "id": "sanguine_greaves",
+  "name": "Sanguine Greaves",
+  "category": "leg",
+  "sprite": "assets/legs/Sanguine_Greaves.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/01/Sanguine_Greaves.gif",
+  "levelReq": "500",
+  "vocation": "Paladins",
+  "armor": "11",
+  "bonus": "Distance Fighting +4, Holy Magic Level +1",
+  "protection": "Protection Physical +7%, Energy +9%",
+  "augments": "Avatar of Light -> -900s cooldown, Divine Caldera -> +8% critical extra damage",
+  "slots": "0",
+  "tier": "4",
+  "weight": "32.00",
+  "droppedBy": "Bakragore, Chagorz, Ichgahal, Murcion e Vemiath, dentro de uma Bag You Covet."
+}

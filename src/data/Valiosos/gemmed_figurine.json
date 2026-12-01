@@ -1,0 +1,11 @@
+{
+  "id": "gemmed_figurine",
+  "name": "Gemmed Figurine",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Gemmed_Figurine.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/eb/Gemmed_Figurine.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "6.50",
+  "droppedBy": "Adult Goanna, Cave Chimera, Freakish Lost Soul, Kroazur, Mercurial Menace, Naga Archer, Shaper Matriarch, Srezz Yellow Eyes, Poisonous Carnisylvan, Twisted Shaper, Two-Headed Turtle, Usurper Archer, Vok the Freakish, Werepanther, Yirkas Blue Scales."
+}

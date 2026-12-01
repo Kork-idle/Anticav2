@@ -1,0 +1,17 @@
+{
+  "id": "yalahari_armor",
+  "name": "Yalahari Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Yalahari_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1c/Yalahari_Armor.gif",
+  "levelReq": "80",
+  "vocation": "Knights",
+  "armor": "16",
+  "bonus": "Nenhum",
+  "protection": "Death +3%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "70.00",
+  "droppedBy": "Ninguém."
+}

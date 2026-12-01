@@ -1,0 +1,11 @@
+{
+  "id": "intricate_swiftness_scroll",
+  "name": "Intricate Swiftness Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Intricate_Swiftness_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ef/Intricate_Swiftness_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Intricate de Swiftness (Skillboost de Velocidade).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

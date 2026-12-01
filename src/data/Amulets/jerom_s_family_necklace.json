@@ -1,0 +1,17 @@
+{
+  "id": "jerom_s_family_necklace",
+  "name": "Jerom's Family Necklace",
+  "category": "amulet",
+  "sprite": "assets/amulets/Jerom's_Family_Necklace.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b5/Jerom%27s_Family_Necklace.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "6.30",
+  "droppedBy": "Ninguém."
+}

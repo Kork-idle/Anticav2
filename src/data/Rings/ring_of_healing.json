@@ -1,0 +1,17 @@
+{
+  "id": "ring_of_healing",
+  "name": "Ring of Healing",
+  "category": "ring",
+  "sprite": "assets/rings/Ring_of_Healing.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/13/Ring_of_Healing.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "7,5",
+  "attributes": "Provém rápida regeneração.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "0.80",
+  "droppedBy": "Ancient Spawn of Morgathla, Angry Demon, Arachnophobica, Arbaziloth, Arthei, Banshee, Boreth, Broken Shaper, Choking Fear, Death Priest, Demon, Demon Outcast, Esmeralda, Hydra, Glooth Bomb, Golgordan, Kollos, Lady Tenebris, Latrivan, Lersatio, Lich, Lloyd, Madareth, Malvaroth, Marziel, Minotaur Amazon, Minotaur Cult Follower, Minotaur Cult Prophet, Moohtant, Moohtant Wallbreaker, Nightfiend, Overcharged Energy Elemental, Plagirath, Prince Drazzak, Quara Hydromancer, Quara Hydromancer Scout, Ragiaz, Rahemos, Renegade Quara Constrictor, Sea Serpent, Shaper Matriarch, Sharpclaw, The Enraged Thorn Knight, The Sandking, The Time Guardian, Tremor Worm, Werebadger, Werefox, Zamulosh, Vexclaw.\nDurante Invasões:\nArachir the Ancient One, Crustacea Gigantica, Diblis the Fair, Gravelord Oshuran, Ghazbaran, Morgaroth, Omrafir, Orshabaal, Sir Valorcrest, The Pale Count, Zevelon Duskbringer."
+}

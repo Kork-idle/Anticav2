@@ -1,0 +1,17 @@
+{
+  "id": "leaf_legs",
+  "name": "Leaf Legs",
+  "category": "leg",
+  "sprite": "assets/legs/Leaf_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bd/Leaf_Legs.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "12.00",
+  "droppedBy": "Arctic Faun, Dark Faun, Dryad, Faun."
+}

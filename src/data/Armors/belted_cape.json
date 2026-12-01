@@ -1,0 +1,17 @@
+{
+  "id": "belted_cape",
+  "name": "Belted Cape",
+  "category": "armor",
+  "sprite": "assets/armors/Belted_Cape.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e1/Belted_Cape.gif",
+  "levelReq": "0",
+  "vocation": "Paladins",
+  "armor": "10",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "35.00",
+  "droppedBy": "Afflicted Strider, Amenef The Burning, Bog Raider, Crazed Summer Vanguard, Gladiator, Undead Elite Gladiator, Undead Gladiator.\nDurante Invasões:\nWeakened Shlorg."
+}

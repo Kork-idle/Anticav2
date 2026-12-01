@@ -1,0 +1,17 @@
+{
+  "id": "terra_legs",
+  "name": "Terra Legs",
+  "category": "leg",
+  "sprite": "assets/legs/Terra_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/43/Terra_Legs.gif",
+  "levelReq": "40",
+  "vocation": "Sorcerers and Druids",
+  "armor": "8",
+  "bonus": "Nenhum",
+  "protection": "Earth +6%, Fire -6%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "19.00",
+  "droppedBy": "Ancient Spawn of Morgathla, Askarak Demon, Blight Mariner, Blightwalker, Cursed Book, Drume, Enfeebled Silencer, Ferumbras Mortal Shell, Ghastly Dragon, Glooth Bandit, Glooth Brigand, Gorgo, Hideous Fungus, Humongous Fungus, Ink Blob, Ink Splash, Ironblight, Liodile, Lost Exile, Lost Husher, Medusa, Menacing Carnivor, Michael the Stalwart, Noxious Ripptor, Scarlett Etzel, Silencer, Undertaker.\nDurante Invasões:\nFerumbras."
+}

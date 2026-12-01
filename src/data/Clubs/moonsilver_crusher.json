@@ -1,0 +1,20 @@
+{
+  "id": "moonsilver_crusher",
+  "name": "Moonsilver Crusher",
+  "category": "club",
+  "sprite": "assets/clubs/Moonsilver_Crusher.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/ff/Moonsilver_Crusher.gif",
+  "levelReq": "1000",
+  "vocation": "Knights",
+  "hands": "Uma",
+  "attack": "6",
+  "elementalDamage": "50 Earth",
+  "defense": "33",
+  "defenseMod": "+3",
+  "bonus": "Club Fighting +6",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "4",
+  "weight": "69.00",
+  "droppedBy": "Phosphorus."
+}

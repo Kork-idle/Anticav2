@@ -1,0 +1,17 @@
+{
+  "id": "demon_armor",
+  "name": "Demon Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Demon_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e0/Demon_Armor.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "16",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "2",
+  "weight": "80.00",
+  "droppedBy": "Ninguém"
+}

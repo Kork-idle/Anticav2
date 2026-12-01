@@ -1,0 +1,17 @@
+{
+  "id": "sweetheart_ring",
+  "name": "Sweetheart Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Sweetheart_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/62/Sweetheart_Ring.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Quando equipado com ele, o personagem solta corações ao usá-lo.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "0.90",
+  "droppedBy": "Ninguém."
+}

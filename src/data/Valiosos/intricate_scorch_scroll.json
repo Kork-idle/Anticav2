@@ -1,0 +1,11 @@
+{
+  "id": "intricate_scorch_scroll",
+  "name": "Intricate Scorch Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Intricate_Scorch_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/34/Intricate_Scorch_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Intricate de Scorch (Dano de Fogo).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

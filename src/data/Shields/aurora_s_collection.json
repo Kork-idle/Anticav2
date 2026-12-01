@@ -1,0 +1,15 @@
+{
+  "id": "aurora_s_collection",
+  "name": "Aurora's Collection",
+  "category": "shield",
+  "sprite": "assets/shields/Aurora's_Collection.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b5/Aurora%27s_Collection.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "7.09",
+  "droppedBy": "Ninguém."
+}

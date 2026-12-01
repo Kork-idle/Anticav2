@@ -1,0 +1,12 @@
+{
+  "id": "firestorm_arrow",
+  "name": "Firestorm Arrow",
+  "category": "ammo",
+  "sprite": "assets/ammo/Firestorm_Arrow.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/09/Firestorm_Arrow.gif",
+  "levelReq": "125",
+  "attack": "21",
+  "elementalDamage": "Fire",
+  "weight": "0.80",
+  "droppedBy": "Ninguém."
+}

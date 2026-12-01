@@ -1,0 +1,11 @@
+{
+  "id": "titanium_token",
+  "name": "Titanium Token",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Titanium_Token.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/de/Titanium_Token.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.20",
+  "droppedBy": "Ninguém."
+}

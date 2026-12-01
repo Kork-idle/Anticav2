@@ -1,0 +1,11 @@
+{
+  "id": "bursa_obscura",
+  "name": "Bursa Obscura",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Bursa_Obscura.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1d/Bursa_Obscura.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.50",
+  "droppedBy": "Ninguém."
+}

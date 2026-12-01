@@ -1,0 +1,18 @@
+{
+  "id": "wand_of_cosmic_energy",
+  "name": "Wand of Cosmic Energy",
+  "category": "wand",
+  "sprite": "assets/wands/Wand_of_Cosmic_Energy.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/65/Wand_of_Cosmic_Energy.gif",
+  "levelReq": "26",
+  "vocation": "Sorcerer",
+  "damageType": "Energy",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "45",
+  "slots": "0",
+  "tier": "1",
+  "weight": "25.00",
+  "droppedBy": "Amenef The Burning, Arachnophobica, Blemished Spawn, Burster Spectre, Clavius, Diamond Servant, Diamond Servant Replica, Elf Arcanist, Energy Elemental, Flimsy Lost Soul, Gorzindel, High Voltage Elemental, Irgix the Flimsy, Knowledge Elemental, Mercurial Menace, Minotaur Mage, Quara Hydromancer, Quara Hydromancer Scout, Raubritter Chastener, Realityquake, Renegade Quara Hydromancer, Souleater, Sparkion, Spectre, Thanatursus, Tremendous Tyrant, Twisted Shaper, Usurper Warlock, Venerable Girtablilu, Yielothax."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "haunted_blade",
+  "name": "Haunted Blade",
+  "category": "sword",
+  "sprite": "assets/swords/Haunted_Blade.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f4/Haunted_Blade.gif",
+  "levelReq": "30",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "40",
+  "elementalDamage": "Nenhum",
+  "defense": "12",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "2",
+  "weight": "31.00",
+  "droppedBy": "Afflicted Strider, Bashmu, Bone Overlord, Braindeath, Enfeebled Silencer, Frazzlemaw, Guzzlemaw, Lost Soul, Mean Lost Soul, Lokathmor, Madareth, Nightstalker, Silencer, The Souldespoiler, Unaz the Mean, Varnished Diremaw.\nDurante Invasões:\nFerumbras, Mawhawk."
+}

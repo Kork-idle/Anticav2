@@ -1,0 +1,17 @@
+{
+  "id": "falcon_circlet",
+  "name": "Falcon Circlet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Falcon_Circlet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/65/Falcon_Circlet.gif",
+  "levelReq": "300",
+  "vocation": "Sorcerers and Druids",
+  "armor": "8",
+  "bonus": "Magic Level +2",
+  "protection": "Fire +9%",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "4",
+  "weight": "13.00",
+  "droppedBy": "Grand Master Oberon."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "coconut_shoes",
+  "name": "Coconut Shoes",
+  "category": "boot",
+  "sprite": "assets/boots/Coconut_Shoes.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4f/Coconut_Shoes.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "1",
+  "weight": "6.00",
+  "droppedBy": "Dryad."
+}

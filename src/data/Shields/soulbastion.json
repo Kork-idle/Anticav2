@@ -1,0 +1,15 @@
+{
+  "id": "soulbastion",
+  "name": "Soulbastion",
+  "category": "shield",
+  "sprite": "assets/shields/Soulbastion.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bd/Soulbastion.gif",
+  "levelReq": "400",
+  "vocation": "Knights",
+  "slots": "1",
+  "defense": "55",
+  "skillBonus": "Nenhum.",
+  "protection": "Physical +10%, Death +10%",
+  "weight": "58.00",
+  "droppedBy": "Ninguém."
+}

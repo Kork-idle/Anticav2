@@ -1,0 +1,18 @@
+{
+  "id": "wand_of_voodoo",
+  "name": "Wand of Voodoo",
+  "category": "wand",
+  "sprite": "assets/wands/Wand_of_Voodoo.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f6/Wand_of_Voodoo.gif",
+  "levelReq": "42",
+  "vocation": "Sorcerer",
+  "damageType": "Death",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "65",
+  "slots": "2",
+  "tier": "1",
+  "weight": "28.50",
+  "droppedBy": "Black Sphinx Acolyte, Burster Spectre, Carnivostrich, Draken Abomination, Drume, Flimsy Lost Soul, Ghulosh, Grimeleech, Infernal Phantom, Madareth, Menacing Carnivor, Shaper Matriarch, Sharpclaw, Usurper Commander, Undertaker, Venerable Girtablilu, Werebadger, Werehyaena Shaman.\nDurante Invasões:\nFeroxa (Mortal)."
+}

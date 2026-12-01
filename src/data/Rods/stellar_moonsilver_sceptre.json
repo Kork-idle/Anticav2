@@ -1,0 +1,18 @@
+{
+  "id": "stellar_moonsilver_sceptre",
+  "name": "Stellar Moonsilver Sceptre",
+  "category": "rod",
+  "sprite": "assets/rods/Stellar_Moonsilver_Sceptre.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/90/Stellar_Moonsilver_Sceptre.gif",
+  "levelReq": "1000",
+  "vocation": "Druids",
+  "damageType": "",
+  "bonus": "Magic Level +6, Ice Magic Level +1, Healing Magic Level +2",
+  "protection": "Earth +7%",
+  "modifiers": "Nenhum",
+  "averageDamage": "",
+  "slots": "2",
+  "tier": "4",
+  "weight": "29.00",
+  "droppedBy": "Ninguém."
+}

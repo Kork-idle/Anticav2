@@ -1,0 +1,11 @@
+{
+  "id": "omega_bulwark_soul_core",
+  "name": "Omega Bulwark Soul Core",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Omega_Bulwark_Soul_Core.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/df/Omega_Bulwark_Soul_Core.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "10.00",
+  "droppedBy": "Omega Bulwark em sua forma Demoníaca."
+}

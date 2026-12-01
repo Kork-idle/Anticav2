@@ -1,0 +1,11 @@
+{
+  "id": "cultish_robe",
+  "name": "Cultish Robe",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Cultish_Robe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/38/Cultish_Robe.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.00",
+  "droppedBy": "Acolyte of the Cult, Adept of the Cult, Cult Believer, Cult Scholar, Minotaur Cult Follower, Minotaur Cult Prophet, Minotaur Cult Zealot, Novice of the Cult, Orc Cult Fanatic, Orc Cult Inquisitor, Orc Cult Minion, Orc Cult Priest, Orc Cultist, Priestess."
+}

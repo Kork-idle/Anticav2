@@ -1,0 +1,17 @@
+{
+  "id": "jade_legs",
+  "name": "Jade Legs",
+  "category": "leg",
+  "sprite": "assets/legs/Jade_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1b/Jade_Legs.gif",
+  "levelReq": "210",
+  "vocation": "Monks",
+  "armor": "5",
+  "bonus": "Fist Fighting +1 , Magic Level +1",
+  "protection": "Ice +4%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "3",
+  "weight": "37.00",
+  "droppedBy": "The Pale Worm, The Dread Maiden."
+}

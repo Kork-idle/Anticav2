@@ -1,0 +1,17 @@
+{
+  "id": "shapeshifter_ring",
+  "name": "Shapeshifter Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Shapeshifter_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/77/Shapeshifter_Ring.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "charges": "-",
+  "durationMin": "600",
+  "attributes": "Muda a sua aparência para forma de algumas criaturas.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "0.80",
+  "droppedBy": "Ninguém."
+}

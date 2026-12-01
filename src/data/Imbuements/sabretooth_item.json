@@ -1,0 +1,11 @@
+{
+  "id": "sabretooth_item",
+  "name": "Sabretooth (Item)",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Sabretooth_(Item).gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f7/Sabretooth_%28Item%29.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.28",
+  "droppedBy": "Mutated Tiger.\nDurante Invasões:\nMidnight Panther."
+}

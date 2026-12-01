@@ -1,0 +1,11 @@
+{
+  "id": "sea_horse_figurine",
+  "name": "Sea Horse Figurine",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Sea_Horse_Figurine.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/aa/Sea_Horse_Figurine.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "6.50",
+  "droppedBy": "Amenef The Burning, Bragrumol, Burning Gladiator, Makara, Morshabaal, Mozradek, Priestess Of The Wild Sun, Tentugly's Head, Xogixath, Neferi The Spy."
+}

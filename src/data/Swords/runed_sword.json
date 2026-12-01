@@ -1,0 +1,20 @@
+{
+  "id": "runed_sword",
+  "name": "Runed Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Runed_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6f/Runed_Sword.gif",
+  "levelReq": "65",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "45",
+  "elementalDamage": "Nenhum",
+  "defense": "32",
+  "defenseMod": "+2",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "46.00",
+  "droppedBy": "Ferumbras Mortal Shell, Prince Drazzak, Ragiaz, The Sandking, The Time Guardian, Ushuriel.\nDurante Invasões:\nFerumbras."
+}

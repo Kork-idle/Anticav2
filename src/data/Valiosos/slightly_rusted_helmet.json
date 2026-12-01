@@ -1,0 +1,11 @@
+{
+  "id": "slightly_rusted_helmet",
+  "name": "Slightly Rusted Helmet",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Slightly_Rusted_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6b/Slightly_Rusted_Helmet.gif",
+  "attributes": "Pode-se desenferrujar.",
+  "stackable": "",
+  "weight": "52.00",
+  "droppedBy": "Ghulosh, Gorzindel, The Baron from Below, The Count Of The Core, The Duke Of The Depths."
+}

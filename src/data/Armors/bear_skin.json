@@ -1,0 +1,17 @@
+{
+  "id": "bear_skin",
+  "name": "Bear Skin",
+  "category": "armor",
+  "sprite": "assets/armors/Bear_Skin.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fc/Bear_Skin.gif",
+  "levelReq": "230",
+  "vocation": "Druids",
+  "armor": "16",
+  "bonus": "Magic Level +4",
+  "protection": "Earth +11%, Fire -2%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "3",
+  "weight": "44.00",
+  "droppedBy": "Lord Azaram, Duke Krule, Count Vlarkorth, Sir Baeloc."
+}

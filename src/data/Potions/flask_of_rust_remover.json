@@ -1,0 +1,11 @@
+{
+  "id": "flask_of_rust_remover",
+  "name": "Flask of Rust Remover",
+  "category": "potion",
+  "sprite": "assets/potions/Flask_of_Rust_Remover.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fc/Flask_of_Rust_Remover.gif",
+  "attributes": "Pode ser usado para remover a ferrugem de equipamentos.",
+  "stackable": "",
+  "weight": "0.90",
+  "droppedBy": "Control Tower, Deepling Scout, Rustheap Golem."
+}

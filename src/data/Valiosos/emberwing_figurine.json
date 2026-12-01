@@ -1,0 +1,11 @@
+{
+  "id": "emberwing_figurine",
+  "name": "Emberwing Figurine",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Emberwing_Figurine.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fd/Emberwing_Figurine.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "6.50",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "glooth_whip",
+  "name": "Glooth Whip",
+  "category": "club",
+  "sprite": "assets/clubs/Glooth_Whip.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1f/Glooth_Whip.gif",
+  "levelReq": "25",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "33",
+  "elementalDamage": "Nenhum",
+  "defense": "19",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "32.00",
+  "droppedBy": "Glooth Anemone, Lisa."
+}

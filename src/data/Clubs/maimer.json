@@ -1,0 +1,20 @@
+{
+  "id": "maimer",
+  "name": "Maimer",
+  "category": "club",
+  "sprite": "assets/clubs/Maimer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/12/Maimer.gif",
+  "levelReq": "150",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "51",
+  "elementalDamage": "Nenhum",
+  "defense": "32",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "1",
+  "tier": "3",
+  "weight": "77.00",
+  "droppedBy": "Ferumbras Mortal Shell, Plagirath, Razzagorn, Shulgrax, The False God, Zamulosh."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "dwarven_ring",
+  "name": "Dwarven Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Dwarven_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/81/Dwarven_Ring.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "60",
+  "attributes": "Impede-o de ficar bêbado.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "1.10",
+  "droppedBy": "Amenef The Burning, Bulltaur Brute, Crazed Beggar, Drillworm, Dwarf, Dwarf Geomancer, Dwarf Miner, Gore Horn, Gozzler, Haunted Treeling, Lost Basher, Lost Berserker, Lost Exile, Lost Husher, Madareth, Massive Earth Elemental, Mindmasher, Novice of the Cult, Orewalker, Stone Devourer, War Golem."
+}

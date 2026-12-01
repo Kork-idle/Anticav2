@@ -1,0 +1,17 @@
+{
+  "id": "power_ring",
+  "name": "Power Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Power_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a4/Power_Ring.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "30",
+  "attributes": "Nenhum.",
+  "bonus": "Fist Fighting +4",
+  "protection": "Nenhuma.",
+  "weight": "0.80",
+  "droppedBy": "Arachnophobica, Blight Mariner, Cursed Ape, Dark Monk, Monk, Kongra, Ogre Brute, Stone Golem.\nDurante Invasões:\nFernfang, Grorlam, The Handmaiden."
+}

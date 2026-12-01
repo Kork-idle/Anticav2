@@ -1,0 +1,17 @@
+{
+  "id": "dream_shroud",
+  "name": "Dream Shroud",
+  "category": "armor",
+  "sprite": "assets/armors/Dream_Shroud.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/ad/Dream_Shroud.gif",
+  "levelReq": "180",
+  "vocation": "Sorcerers and Druids",
+  "armor": "12",
+  "bonus": "Magic Level +3",
+  "protection": "Energy +10%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "3",
+  "weight": "25.00",
+  "droppedBy": "Alptramun."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "wolf_tooth_chain",
+  "name": "Wolf Tooth Chain",
+  "category": "amulet",
+  "sprite": "assets/amulets/Wolf_Tooth_Chain.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cf/Wolf_Tooth_Chain.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "3.30",
+  "droppedBy": "Cyclops, Ekatrix, Gargoyle, Gloom Wolf, Orc Rider, Ragged Rabid Wolf, Rorc, Witch, Yeti.\nDurante Invasões:\nFernfang, Yaga the Crone."
+}

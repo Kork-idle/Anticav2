@@ -1,0 +1,11 @@
+{
+  "id": "unicorn_weisswurst",
+  "name": "Unicorn Weisswurst",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Unicorn_Weisswurst.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/61/Unicorn_Weisswurst.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "5.00",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "elite_draken_helmet",
+  "name": "Elite Draken Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Elite_Draken_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c6/Elite_Draken_Helmet.gif",
+  "levelReq": "100",
+  "vocation": "Paladins",
+  "armor": "9",
+  "bonus": "Distance Fighting +1",
+  "protection": "Death +3%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "3",
+  "weight": "43.00",
+  "droppedBy": "Ninguém."
+}

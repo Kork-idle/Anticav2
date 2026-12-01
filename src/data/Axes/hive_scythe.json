@@ -1,0 +1,20 @@
+{
+  "id": "hive_scythe",
+  "name": "Hive Scythe",
+  "category": "axe",
+  "sprite": "assets/axes/Hive_Scythe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d4/Hive_Scythe.gif",
+  "levelReq": "70",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "46",
+  "elementalDamage": "Nenhum",
+  "defense": "24",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "75.00",
+  "droppedBy": "Hive Overseer, Kollos, Spidris, Spidris Elite, The Manhunter, Waspoid."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "froststorm_arrow",
+  "name": "Froststorm Arrow",
+  "category": "ammo",
+  "sprite": "assets/ammo/Froststorm_Arrow.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7d/Froststorm_Arrow.gif",
+  "levelReq": "125",
+  "attack": "21",
+  "elementalDamage": "Ice",
+  "weight": "0.80",
+  "droppedBy": "Ninguém."
+}

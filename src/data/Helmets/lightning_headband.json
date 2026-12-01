@@ -1,0 +1,17 @@
+{
+  "id": "lightning_headband",
+  "name": "Lightning Headband",
+  "category": "helmet",
+  "sprite": "assets/helmets/Lightning_Headband.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/30/Lightning_Headband.gif",
+  "levelReq": "0",
+  "vocation": "Sorcerers and Druids",
+  "armor": "5",
+  "bonus": "Nenhum",
+  "protection": "Energy +4%, Earth -5%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "10.00",
+  "droppedBy": "Anomaly, Burning Gladiator, Burster, Giant Spider, High Voltage Elemental, Hulking Carnisylvan, Outburst, Phosphorus, Reality Reaver, Sphinx, Usurper Warlock, Werelioness, World Devourer."
+}

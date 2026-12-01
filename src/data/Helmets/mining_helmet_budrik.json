@@ -1,0 +1,17 @@
+{
+  "id": "mining_helmet_budrik",
+  "name": "Mining Helmet (Budrik)",
+  "category": "helmet",
+  "sprite": "assets/helmets/Mining_Helmet_(Budrik).gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/19/Mining_Helmet_%28Budrik%29.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "7.00",
+  "droppedBy": "Ninguém."
+}

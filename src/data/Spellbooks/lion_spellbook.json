@@ -1,0 +1,15 @@
+{
+  "id": "lion_spellbook",
+  "name": "Lion Spellbook",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Lion_Spellbook.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/eb/Lion_Spellbook.gif",
+  "levelReq": "220",
+  "vocation": "Sorcerers and Druids",
+  "defense": "32",
+  "bonus": "Magic Level +4",
+  "protection": "Physical +3%, Ice +7%",
+  "slots": "1",
+  "weight": "25.00",
+  "droppedBy": "Ancient Lion Knight, Drume"
+}

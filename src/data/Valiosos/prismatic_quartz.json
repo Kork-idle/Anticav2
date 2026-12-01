@@ -1,0 +1,11 @@
+{
+  "id": "prismatic_quartz",
+  "name": "Prismatic Quartz",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Prismatic_Quartz.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2e/Prismatic_Quartz.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.20",
+  "droppedBy": "Boogy, Dark Faun, Faun, Gazer Spectre, Manticore, Raxias, Shaper Matriarch, Spiky Carnivor, The Souldespoiler, Twisted Pooka."
+}

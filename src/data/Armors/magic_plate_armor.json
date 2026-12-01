@@ -1,0 +1,17 @@
+{
+  "id": "magic_plate_armor",
+  "name": "Magic Plate Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Magic_Plate_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/31/Magic_Plate_Armor.gif",
+  "levelReq": "0",
+  "vocation": "Knights and Paladins",
+  "armor": "17",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "2",
+  "weight": "85.00",
+  "droppedBy": "Angry Demon, Arbaziloth, Demon, Dracola, Ferumbras Mortal Shell, Grimeleech, Harpy, Hellflayer, Katex Blood Tongue, Rage Squid, Rotrender, Shulgrax, Terofar, The Source Of Corruption, Utua Stone Sting, Vexclaw, Yirkas Blue Scales.\nDurante Invasões:\nFerumbras, Ghazbaran, Morgaroth, Orshabaal, Sight of Surrender.\nDurante Eventos:\nBones."
+}

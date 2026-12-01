@@ -1,0 +1,11 @@
+{
+  "id": "figurine_of_maior_domus",
+  "name": "Figurine of Maior Domus",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Figurine_of_Maior_Domus.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/0c/Figurine_of_Maior_Domus.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.80",
+  "droppedBy": "Maior Domus."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "wand_of_dragonbreath",
+  "name": "Wand of Dragonbreath",
+  "category": "wand",
+  "sprite": "assets/wands/Wand_of_Dragonbreath.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a2/Wand_of_Dragonbreath.gif",
+  "levelReq": "13",
+  "vocation": "Sorcerer",
+  "damageType": "Fire",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "19",
+  "slots": "2",
+  "tier": "1",
+  "weight": "23.00",
+  "droppedBy": "Cinder Wyrmling, Crazed Summer Vanguard, Dark Apprentice, Fire Devil, Inkwing, Insane Siren, Manticore, Menacing Carnivor, Herald of Fire."
+}

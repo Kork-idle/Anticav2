@@ -1,0 +1,20 @@
+{
+  "id": "knife",
+  "name": "Knife",
+  "category": "sword",
+  "sprite": "assets/swords/Knife.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/22/Knife.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "5",
+  "elementalDamage": "Nenhum",
+  "defense": "5",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "4.20",
+  "droppedBy": "Ancient Lion Knight, Assassin, Barbarian Headsplitter, Barbarian Skullhunter, Cobra Assassin, Crazed Summer Vanguard, Faceless Bane, Headpecker, Smuggler, Undead Prospector, Usurper Archer, Werehyaena.\nDurante Invasões:\nApprentice Sheng."
+}

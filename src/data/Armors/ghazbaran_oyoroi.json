@@ -1,0 +1,17 @@
+{
+  "id": "ghazbaran_oyoroi",
+  "name": "Ghazbaran Oyoroi",
+  "category": "armor",
+  "sprite": "assets/armors/Ghazbaran_Oyoroi.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/51/Ghazbaran_Oyoroi.gif",
+  "levelReq": "75",
+  "vocation": "Monks",
+  "armor": "8",
+  "bonus": "Fist Fighting +1, Magic Level +1",
+  "protection": "Energy +7%, Ice -7%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "4",
+  "weight": "135.00",
+  "droppedBy": "Ghazbaran."
+}

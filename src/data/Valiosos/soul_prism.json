@@ -1,0 +1,11 @@
+{
+  "id": "soul_prism",
+  "name": "Soul Prism",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Soul_Prism.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a0/Soul_Prism.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "10.00",
+  "droppedBy": "Criaturas Demoníacas."
+}

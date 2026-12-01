@@ -1,0 +1,11 @@
+{
+  "id": "rum",
+  "name": "Rum",
+  "category": "potion",
+  "sprite": "assets/potions/Rum.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a6/Rum.gif",
+  "attributes": "Te deixa bêbado.",
+  "stackable": "",
+  "weight": "1.80",
+  "droppedBy": "Ninguém."
+}

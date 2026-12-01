@@ -1,0 +1,15 @@
+{
+  "id": "runic_ice_shield",
+  "name": "Runic Ice Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Runic_Ice_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/72/Runic_Ice_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "41",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "49.00",
+  "droppedBy": "Melting Frozen Horror.\nDurante Invasões:\nHirintror.\nDurante Eventos:\nGelidrazah the Frozen."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "glooth_spear",
+  "name": "Glooth Spear",
+  "category": "crossbow",
+  "sprite": "assets/crossbows/Glooth_Spear.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/07/Glooth_Spear.gif",
+  "levelReq": "60",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "range": "3",
+  "attack": "55",
+  "hitPercent": "0",
+  "bonus": "Nenhum",
+  "elementalDamage": "Nenhum",
+  "protection": "Nenhum",
+  "slots": "0",
+  "tier": "0",
+  "weight": "26.00",
+  "droppedBy": "Blood Beast, Devourer (Criatura), Glooth Anemone, Glooth Bandit, Glooth Brigand, Glooth Fairy, Glooth Golem, Lisa, Rot Elemental."
+}

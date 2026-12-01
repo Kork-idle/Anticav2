@@ -1,0 +1,16 @@
+{
+  "id": "light_magic_missile_rune",
+  "name": "Light Magic Missile Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Light_Magic_Missile_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d7/Light_Magic_Missile_Rune.gif",
+  "spellWords": "adori min vis",
+  "vocation": "Druids, Sorcerers.",
+  "premiumOnly": "",
+  "levelToMake": "15",
+  "levelToUse": "15",
+  "magicLevelToUse": "0",
+  "manaToMake": "120",
+  "soulPoints": "1",
+  "effect": "Dano de energia em um alvo."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "witch_hat",
+  "name": "Witch Hat",
+  "category": "helmet",
+  "sprite": "assets/helmets/Witch_Hat.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4b/Witch_Hat.gif",
+  "levelReq": "0",
+  "vocation": "Sorcerers and Druids",
+  "armor": "3",
+  "bonus": "Nenhum",
+  "protection": "Mana Drain +5%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "2",
+  "weight": "7.80",
+  "droppedBy": "Essence Of Malice, Witch."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "lesser_proficiency_catalyst",
+  "name": "Lesser Proficiency Catalyst",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Lesser_Proficiency_Catalyst.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7b/Lesser_Proficiency_Catalyst.gif",
+  "attributes": "Fornece 5.000 pontos de experiência em uma arma no Sistema de Proficiência de Armas.",
+  "stackable": "",
+  "weight": "2.00",
+  "droppedBy": "Criaturas Echo Wardens, Herald of Fire."
+}

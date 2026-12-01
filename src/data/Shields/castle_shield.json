@@ -1,0 +1,15 @@
+{
+  "id": "castle_shield",
+  "name": "Castle Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Castle_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/87/Castle_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "37",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "49.00",
+  "droppedBy": "Lich."
+}

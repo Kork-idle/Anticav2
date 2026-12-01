@@ -1,0 +1,11 @@
+{
+  "id": "green_gem",
+  "name": "Green Gem",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Green_Gem.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/12/Green_Gem.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.30",
+  "droppedBy": "Adlerauge, Adult Goanna, Alptramun, Ancient Spawn of Morgathla, Annihilon, Anomaly, Black Vixen, Bramble Wyrmling, Chagorz, Clavius, Count Vlarkorth, Crape Man, Crypt Mage, Crypt Warden, Darklight Construct, Darklight Emitter, Darklight Matter, Defiler, Devourer (Criatura), Draken Spellweaver, Drume, Duke Krule, Efreet, Emerald Tortoise, Eradicator, Essence Of Malice, Eyeless Devourer, Faceless Bane, Falcon Knight, Falcon Paladin, Feral Sphinx, Ferumbras Mortal Shell, Girtablilu Warrior, Glooth Bandit, Glooth Brigand, Glooth Golem, Golgordan, Goldhanded Cultist, Gorzindel, Grand Commander Soeren, Hellflayer, Hellhound, Ichgahal, Izcandar the Banished, Juggernaut, Juvenile Bashmu, Kerberos, King Zelos, Lady Tenebris, Latrivan, Lloyd, Lokathmor, Lumbering Carnivor, Malofur Mangrinder, Maxxenius, Mazoran, Melting Frozen Horror, Memory Of A Wolf, Merikh the Slaughterer, Michael the Stalwart, Monk's Apparition, Murcion, Orclops Bloodbreaker, Outburst, Paiz the Pauperizer, Plagirath, Plagueroot, Prince Drazzak, Putrid Mummy, Ragiaz, Raubritter Marksman, Ravenous Hunger, Roaming Dread, Rot Elemental, Rupture, Scarlett Etzel, Shrieking Cry-Stal, Shulgrax, Sir Leonard, Soul of Dragonking Zyrtarch, Spitter, Srezz Yellow Eyes, Stalking Stalk, Tarbaz, Terofar, Thaian, Thalas, The Baron from Below, The Count Of The Core, The Duke Of The Depths, The Enraged Thorn Knight, The False God, The Flaming Orchid, The Lily Of Night, The Monster, The Nightmare Beast, The Sandking, The Scourge of Oblivion, The Souldespoiler, The Source Of Corruption, The Time Guardian, Tropical Desolator, Tunnel Tyrant, Usurper Commander, Usurper Knight, Usurper Warlock, Utua Stone Sting, Varnished Diremaw, Vemiath, Wandering Pillar, World Devourer, Yirkas Blue Scales, Zamulosh, Zavarash.\nDurante Invasões:\nChizzoron the Distorter, Ferumbras, Ghazbaran, Morgaroth, Orshabaal, Weakened Shlorg, Zulazza the Corruptor.\nDurante Eventos:\nThe Percht Queen."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "helmet_of_the_deep",
+  "name": "Helmet of the Deep",
+  "category": "helmet",
+  "sprite": "assets/helmets/Helmet_of_the_Deep.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/39/Helmet_of_the_Deep.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "2",
+  "bonus": "Speed +300 *",
+  "protection": "Drowning +100%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "210.00",
+  "droppedBy": "Ninguém."
+}

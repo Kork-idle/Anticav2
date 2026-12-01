@@ -1,0 +1,15 @@
+{
+  "id": "battle_shield",
+  "name": "Battle Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Battle_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e2/Battle_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "30",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "62.00",
+  "droppedBy": "Assassin, Cyclops, Cyclops Drone, Cyclops Smith, Demon Skeleton, Dwarf Guard, Elf Overseer, Foreman Kneebiter, Frost Giant, Frost Giantess, Gargoyle, Hellspawn, Minotaur Guard, Mutated Bat, Orc Rider, Pirate Buccaneer, The Horned Fox, War Golem.\nDurante Invasões:\nGeneral Murius."
+}

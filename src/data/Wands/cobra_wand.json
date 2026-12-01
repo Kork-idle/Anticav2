@@ -1,0 +1,18 @@
+{
+  "id": "cobra_wand",
+  "name": "Cobra Wand",
+  "category": "wand",
+  "sprite": "assets/wands/Cobra_Wand.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fa/Cobra_Wand.gif",
+  "levelReq": "270",
+  "vocation": "Sorcerers",
+  "damageType": "Energy",
+  "bonus": "Magic Level +2",
+  "protection": "Nenhum",
+  "modifiers": "Critical Hit chance 5%, Critical extra damage +25%",
+  "averageDamage": "95",
+  "slots": "2",
+  "tier": "4",
+  "weight": "19.00",
+  "droppedBy": "Scarlett Etzel, Gaffir."
+}

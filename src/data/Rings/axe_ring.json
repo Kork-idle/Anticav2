@@ -1,0 +1,17 @@
+{
+  "id": "axe_ring",
+  "name": "Axe Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Axe_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/db/Axe_Ring.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "30",
+  "attributes": "Nenhum.",
+  "bonus": "Axe Fighting +4",
+  "protection": "Nenhuma.",
+  "weight": "0.90",
+  "droppedBy": "Arachnophobica, Dwarf Guard, Dwarf Soldier, Enslaved Dwarf, Madareth, Plaguesmith, Sir Leonard, Sir Leopold."
+}

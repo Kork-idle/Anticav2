@@ -1,0 +1,17 @@
+{
+  "id": "boots_of_enlightenment",
+  "name": "Boots of Enlightenment",
+  "category": "boot",
+  "sprite": "assets/boots/Boots_of_Enlightenment.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3f/Boots_of_Enlightenment.gif",
+  "levelReq": "8",
+  "vocation": "Monks",
+  "armor": "1",
+  "bonus": "Fist Fighting +1",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "1",
+  "weight": "9.00",
+  "droppedBy": "Ninguém."
+}

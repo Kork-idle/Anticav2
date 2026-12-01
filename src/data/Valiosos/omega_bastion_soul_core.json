@@ -1,0 +1,11 @@
+{
+  "id": "omega_bastion_soul_core",
+  "name": "Omega Bastion Soul Core",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Omega_Bastion_Soul_Core.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6e/Omega_Bastion_Soul_Core.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "10.00",
+  "droppedBy": "Omega Bastion em sua forma Demoníaca."
+}

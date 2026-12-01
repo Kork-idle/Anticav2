@@ -1,0 +1,17 @@
+{
+  "id": "protection_amulet",
+  "name": "Protection Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Protection_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/38/Protection_Amulet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "250",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Physical +6%",
+  "weight": "5.50",
+  "droppedBy": "Burster Spectre, Cobra Assassin, Cursed Ape, Cursed Book, Enlightened of the Cult, Golgordan, Hand of Cursed Fate, Headwalker, Ink Blob, Kongra, Massive Earth Elemental, Nightstalker, Orc Warlord, Shrieking Cry-Stal, Sir Leonard, Sir Leopold, Undead Elite Gladiator, Undead Gladiator, Valkyrie, Werehyaena Shaman.\nDurante Invasões:\nCountess Sorrow, Ghazbaran, Orshabaal, Tzumrah the Dazzler, Warlord Ruzad, Zomba."
+}

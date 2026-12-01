@@ -1,0 +1,17 @@
+{
+  "id": "heat_core",
+  "name": "Heat Core",
+  "category": "armor",
+  "sprite": "assets/armors/Heat_Core.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f2/Heat_Core.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "12",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "2",
+  "weight": "55.00",
+  "droppedBy": "Glooth Brigand, Glooth Fairy, Glooth Golem."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "zaoan_helmet",
+  "name": "Zaoan Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Zaoan_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2f/Zaoan_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Knights and Paladins",
+  "armor": "9",
+  "bonus": "Nenhum",
+  "protection": "Physical +5%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "2",
+  "weight": "66.00",
+  "droppedBy": "Draken Abomination, Draken Elite, Ethershreck, Ghastly Dragon, Hatebreeder, Lizard Chosen, Lizard Gate Guardian."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "fur_cap",
+  "name": "Fur Cap",
+  "category": "helmet",
+  "sprite": "assets/helmets/Fur_Cap.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/13/Fur_Cap.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "3",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "3",
+  "weight": "18.00",
+  "droppedBy": "Durante Invasões:\nMan In The Cave."
+}

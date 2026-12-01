@@ -1,0 +1,11 @@
+{
+  "id": "mystical_hourglass",
+  "name": "Mystical Hourglass",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Mystical_Hourglass.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/08/Mystical_Hourglass.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.96",
+  "droppedBy": "Grim Reaper, The Last Lore Keeper."
+}

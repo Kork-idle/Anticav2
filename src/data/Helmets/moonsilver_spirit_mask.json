@@ -1,0 +1,17 @@
+{
+  "id": "moonsilver_spirit_mask",
+  "name": "Moonsilver Spirit Mask",
+  "category": "helmet",
+  "sprite": "assets/helmets/Moonsilver_Spirit_Mask.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8a/Moonsilver_Spirit_Mask.gif",
+  "levelReq": "800",
+  "vocation": "Druids",
+  "armor": "10",
+  "bonus": "Magic Level +4",
+  "protection": "Physical +3%, Energy +8%",
+  "augments": "Forked Glacier -> +8% critical extra damage",
+  "slots": "2",
+  "tier": "4",
+  "weight": "38.00",
+  "droppedBy": "Maior Domus, Mimar Haffar."
+}

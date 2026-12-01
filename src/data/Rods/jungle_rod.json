@@ -1,0 +1,18 @@
+{
+  "id": "jungle_rod",
+  "name": "Jungle Rod",
+  "category": "rod",
+  "sprite": "assets/rods/Jungle_Rod.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/ac/Jungle_Rod.gif",
+  "levelReq": "150",
+  "vocation": "Druids",
+  "damageType": "Ice",
+  "bonus": "Magic Level +1",
+  "protection": "Earth +3%",
+  "modifiers": "Nenhum",
+  "averageDamage": "80-100",
+  "slots": "2",
+  "tier": "4",
+  "weight": "37.00",
+  "droppedBy": "Ratmiral Blackwhiskers"
+}

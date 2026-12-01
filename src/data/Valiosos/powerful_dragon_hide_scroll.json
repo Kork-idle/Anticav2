@@ -1,0 +1,11 @@
+{
+  "id": "powerful_dragon_hide_scroll",
+  "name": "Powerful Dragon Hide Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Powerful_Dragon_Hide_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/91/Powerful_Dragon_Hide_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Powerful de Dragon Hide (Proteção de Fogo).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

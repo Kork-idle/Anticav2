@@ -1,0 +1,17 @@
+{
+  "id": "crown_armor",
+  "name": "Crown Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Crown_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7c/Crown_Armor.gif",
+  "levelReq": "0",
+  "vocation": "Knights and Paladins",
+  "armor": "13",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "2",
+  "weight": "99.00",
+  "droppedBy": "Ashmunrah, Cliff Strider, Demon Outcast, Execowtioner, Gorzindel, Hand of Cursed Fate, Hellgorak, Hero, Horadron, King Zelos, Orewalker, Phantasm, Prince Drazzak, Quara Pincher, Raubritter Skirmisher, Renegade Knight, Renegade Quara Pincher, Serpent Spawn, The Noxious Spawn, Thul, Vile Grandmaster."
+}

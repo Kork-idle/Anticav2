@@ -1,0 +1,16 @@
+{
+  "id": "heavy_magic_missile_rune",
+  "name": "Heavy Magic Missile Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Heavy_Magic_Missile_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/69/Heavy_Magic_Missile_Rune.gif",
+  "spellWords": "adori vis",
+  "vocation": "Druids, Sorcerers.",
+  "premiumOnly": "",
+  "levelToMake": "25",
+  "levelToUse": "25",
+  "magicLevelToUse": "3",
+  "manaToMake": "350",
+  "soulPoints": "2",
+  "effect": "Dano de energia em um alvo."
+}

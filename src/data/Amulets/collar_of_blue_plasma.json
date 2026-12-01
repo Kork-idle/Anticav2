@@ -1,0 +1,17 @@
+{
+  "id": "collar_of_blue_plasma",
+  "name": "Collar of Blue Plasma",
+  "category": "amulet",
+  "sprite": "assets/amulets/Collar_of_Blue_Plasma.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b0/Collar_of_Blue_Plasma.gif",
+  "levelReq": "150",
+  "vocation": "Paladins",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "30",
+  "attributes": "Nenhum.",
+  "bonus": "Distance Fighting +4, Magic Level +2",
+  "protection": "Nenhuma.",
+  "weight": "5.00",
+  "droppedBy": "Adventurer Group, Ahau, Alptramun, Anomaly, Bashmu, Breach Brood, Count Vlarkorth, Crazed Summer Rearguard, Dread Intruder, Dreadful Disruptor, Eradicator, Guard Captain Quaid, Izcandar the Banished, King Zelos, Lloyd, Malofur Mangrinder, Maxxenius, Plagueroot, Poisonous Carnisylvan, Realityquake, Rupture, The Nightmare Beast, The Unarmored Voidborn, World Devourer.\nDurante Eventos:\nThe Percht Queen."
+}

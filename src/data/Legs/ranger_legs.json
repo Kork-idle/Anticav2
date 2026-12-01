@@ -1,0 +1,17 @@
+{
+  "id": "ranger_legs",
+  "name": "Ranger Legs",
+  "category": "leg",
+  "sprite": "assets/legs/Ranger_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ee/Ranger_Legs.gif",
+  "levelReq": "0",
+  "vocation": "Paladins",
+  "armor": "4",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "35.00",
+  "droppedBy": "Ninguém."
+}

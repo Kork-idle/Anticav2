@@ -1,0 +1,11 @@
+{
+  "id": "figurine_of_phosphorus",
+  "name": "Figurine of Phosphorus",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Figurine_of_Phosphorus.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/14/Figurine_of_Phosphorus.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.0",
+  "droppedBy": "Phosphorus."
+}

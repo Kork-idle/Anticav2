@@ -1,0 +1,17 @@
+{
+  "id": "oriental_shoes",
+  "name": "Oriental Shoes",
+  "category": "boot",
+  "sprite": "assets/boots/Oriental_Shoes.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/0d/Oriental_Shoes.gif",
+  "levelReq": "80",
+  "vocation": "Sorcerers and Druids",
+  "armor": "2",
+  "bonus": "Speed +15",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "2",
+  "weight": "5.00",
+  "droppedBy": "Ancient Spawn of Morgathla, Dawnfire Asura, Midnight Asura, Ravenous Hunger, The Diamond Blossom, The Flaming Orchid, True Dawnfire Asura, True Midnight Asura."
+}

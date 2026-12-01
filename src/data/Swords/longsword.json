@@ -1,0 +1,20 @@
+{
+  "id": "longsword",
+  "name": "Longsword",
+  "category": "sword",
+  "sprite": "assets/swords/Longsword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/27/Longsword.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "17",
+  "elementalDamage": "Nenhum",
+  "defense": "14",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "42.00",
+  "droppedBy": "Bonelord, Dragon, Elf, Firestarter, Marsh Stalker, Meadow Strider, Orc Leader, Quara Constrictor, Quara Constrictor Scout, Renegade Orc, Renegade Quara Constrictor, Tomb Servant.\nDurante Invasões:\nThe Evil Eye."
+}

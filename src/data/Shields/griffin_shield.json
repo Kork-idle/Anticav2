@@ -1,0 +1,15 @@
+{
+  "id": "griffin_shield",
+  "name": "Griffin Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Griffin_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fc/Griffin_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "1",
+  "defense": "38",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "50.00",
+  "droppedBy": "Ninguém"
+}

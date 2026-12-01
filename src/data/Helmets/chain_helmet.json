@@ -1,0 +1,17 @@
+{
+  "id": "chain_helmet",
+  "name": "Chain Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Chain_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/88/Chain_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "2",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "42.00",
+  "droppedBy": "Bandit, Barbarian Bloodwalker, Gladiator, Juvenile Cyclops, Troll-Trained Salamander, Wild Warrior."
+}

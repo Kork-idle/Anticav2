@@ -1,0 +1,17 @@
+{
+  "id": "merudri_nanbando",
+  "name": "Merudri Nanbando",
+  "category": "armor",
+  "sprite": "assets/armors/Merudri_Nanbando.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e9/Merudri_Nanbando.gif",
+  "levelReq": "125",
+  "vocation": "Monks",
+  "armor": "7",
+  "bonus": "Fist Fighting +3",
+  "protection": "Nenhuma",
+  "augments": "Greater Flurry of Blows -> +8% critical extra damage",
+  "slots": "1",
+  "tier": "2",
+  "weight": "106.00",
+  "droppedBy": "Ninguém."
+}

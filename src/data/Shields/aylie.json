@@ -1,0 +1,15 @@
+{
+  "id": "aylie",
+  "name": "Aylie",
+  "category": "shield",
+  "sprite": "assets/shields/Aylie.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a7/Aylie.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "12.06",
+  "droppedBy": "Ninguém."
+}

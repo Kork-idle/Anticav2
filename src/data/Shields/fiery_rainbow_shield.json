@@ -1,0 +1,15 @@
+{
+  "id": "fiery_rainbow_shield",
+  "name": "Fiery Rainbow Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Fiery_Rainbow_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/da/Fiery_Rainbow_Shield.gif",
+  "levelReq": "100",
+  "vocation": "Knights",
+  "slots": "0",
+  "defense": "47",
+  "skillBonus": "Shielding +3",
+  "protection": "Nenhuma.",
+  "weight": "69.00",
+  "droppedBy": "Ninguém."
+}

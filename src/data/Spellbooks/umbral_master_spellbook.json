@@ -1,0 +1,15 @@
+{
+  "id": "umbral_master_spellbook",
+  "name": "Umbral Master Spellbook",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Umbral_Master_Spellbook.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/9c/Umbral_Master_Spellbook.gif",
+  "levelReq": "250",
+  "vocation": "Sorcerers and Druids",
+  "defense": "32",
+  "bonus": "Magic Level +4",
+  "protection": "Earth +5%, Energy +5%, Fire +5%, Ice +5%",
+  "slots": "1",
+  "weight": "30.00",
+  "droppedBy": "Durante Invasões:\nGaz'Haragoth."
+}

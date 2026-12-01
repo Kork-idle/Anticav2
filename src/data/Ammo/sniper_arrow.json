@@ -1,0 +1,12 @@
+{
+  "id": "sniper_arrow",
+  "name": "Sniper Arrow",
+  "category": "ammo",
+  "sprite": "assets/ammo/Sniper_Arrow.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2e/Sniper_Arrow.gif",
+  "levelReq": "20",
+  "attack": "28",
+  "elementalDamage": "Nenhum",
+  "weight": "0.70",
+  "droppedBy": "Braindeath, Elder Bonelord, Crystal Spider, Gralvalon, Hero, Renegade Knight, Vile Grandmaster.\nDurante Invasões:\nArthom the Hunter."
+}

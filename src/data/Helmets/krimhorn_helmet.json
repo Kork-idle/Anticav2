@@ -1,0 +1,17 @@
+{
+  "id": "krimhorn_helmet",
+  "name": "Krimhorn Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Krimhorn_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/98/Krimhorn_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "6",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "51.00",
+  "droppedBy": "Barbarian Headsplitter."
+}

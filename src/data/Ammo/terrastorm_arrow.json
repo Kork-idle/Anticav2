@@ -1,0 +1,12 @@
+{
+  "id": "terrastorm_arrow",
+  "name": "Terrastorm Arrow",
+  "category": "ammo",
+  "sprite": "assets/ammo/Terrastorm_Arrow.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1b/Terrastorm_Arrow.gif",
+  "levelReq": "125",
+  "attack": "21",
+  "elementalDamage": "Earth",
+  "weight": "0.80",
+  "droppedBy": "Ninguém."
+}

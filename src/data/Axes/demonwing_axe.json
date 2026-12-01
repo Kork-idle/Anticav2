@@ -1,0 +1,20 @@
+{
+  "id": "demonwing_axe",
+  "name": "Demonwing Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Demonwing_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1e/Demonwing_Axe.gif",
+  "levelReq": "120",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "53",
+  "elementalDamage": "Nenhum",
+  "defense": "20",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "3",
+  "weight": "120.00",
+  "droppedBy": "Ferumbras Mortal Shell, Hellgorak, Horadron, Prince Drazzak, Rotrender, The Source Of Corruption..\nDurante Invasões:\nFerumbras."
+}

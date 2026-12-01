@@ -1,0 +1,20 @@
+{
+  "id": "umbral_axe",
+  "name": "Umbral Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Umbral_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b0/Umbral_Axe.gif",
+  "levelReq": "120",
+  "vocation": "Knights",
+  "hands": "Uma",
+  "attack": "51",
+  "elementalDamage": "Nenhum",
+  "defense": "27",
+  "defenseMod": "+2",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "1",
+  "tier": "3",
+  "weight": "85.00",
+  "droppedBy": "Durante Invasões:\nGaz'Haragoth."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "intricate_quara_scale_scroll",
+  "name": "Intricate Quara Scale Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Intricate_Quara_Scale_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/18/Intricate_Quara_Scale_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Intricate de Quara Scale (Proteção de Gelo).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "might_ring",
+  "name": "Might Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Might_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b5/Might_Ring.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "20",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Physical +20%, Fire +20%, Earth +20%, Energy +20%, Ice +20%, Holy +20%, Death +20%",
+  "weight": "1.00",
+  "droppedBy": "Angry Demon, Arbaziloth, Ashmunrah, Bulltaur Brute, Candy Floss Elemental, Converter, Court Warlock, Cult Believer, Cult Enforcer, Cult Scholar, Cliff Strider, Demon, Demon Outcast, Diamond Servant, Diamond Servant Replica, Earth Elemental, Energy Elemental, Foam Stalker, Hero, High Voltage Elemental, Honey Elemental, Ironblight, Knowledge Elemental, Latrivan, Lava Lurker, Massive Earth Elemental, Massive Energy Elemental, Massive Fire Elemental, Massive Water Elemental, Rage Squid, Roaring Lion, Sulphur Spouter, Turbulent Elemental, Vexclaw, Vicious Squire, Water Elemental, Worker Golem, Yielothax, Infernoid Blob, Infernoid Hound, Infernoid Soul.\nDurante Invasões:\nGhazbaran, Morgaroth, Orshabaal, Sight of Surrender."
+}

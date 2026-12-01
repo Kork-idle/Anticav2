@@ -1,0 +1,17 @@
+{
+  "id": "zaoan_armor",
+  "name": "Zaoan Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Zaoan_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/19/Zaoan_Armor.gif",
+  "levelReq": "50",
+  "vocation": "Knights and Paladins",
+  "armor": "13",
+  "bonus": "Speed +10",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "95.50",
+  "droppedBy": "Darklight Emitter, Draken Abomination, Draken Elite, Draken Warmaster, Ethershreck, Fazzrah, Ghastly Dragon, Lizard Chosen, Lizard High Guard, Lizard Legionnaire, Lizard Zaogun, Paiz the Pauperizer.\nDurante Invasões:\nBattlemaster Zunzu."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "glacier_kilt",
+  "name": "Glacier Kilt",
+  "category": "leg",
+  "sprite": "assets/legs/Glacier_Kilt.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e7/Glacier_Kilt.gif",
+  "levelReq": "40",
+  "vocation": "Sorcerers and Druids",
+  "armor": "8",
+  "bonus": "Nenhum",
+  "protection": "Ice +6%, Energy -6%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "19.00",
+  "droppedBy": "Cave Chimera, Crape Man, Ferumbras Mortal Shell, Grim Reaper, Icecold Book, Sea Serpent, Seacrest Serpent, Squid Warden, Srezz Yellow Eyes, Tarbaz, The Bloodweb, Utua Stone Sting, Varnished Diremaw.\nDurante Invasões:\nFerumbras, Ghazbaran, Zushuka (Mortal), Yakchal.\nDurante Eventos:\nAnimated Snowman, Schiach."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "arcanomancer_folio",
+  "name": "Arcanomancer Folio",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Arcanomancer_Folio.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/5b/Arcanomancer_Folio.gif",
+  "levelReq": "400",
+  "vocation": "Sorcerers",
+  "defense": "36",
+  "bonus": "Magic Level +5, Fire Magic Level +1, Energy Magic Level +1",
+  "protection": "Physical +3%, Fire +8%",
+  "slots": "1",
+  "weight": "26.00",
+  "droppedBy": "Magma Bubble."
+}

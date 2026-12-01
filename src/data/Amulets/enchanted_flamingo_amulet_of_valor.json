@@ -1,0 +1,17 @@
+{
+  "id": "enchanted_flamingo_amulet_of_valor",
+  "name": "Enchanted Flamingo Amulet of Valor",
+  "category": "amulet",
+  "sprite": "assets/amulets/Enchanted_Flamingo_Amulet_of_Valor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4c/Enchanted_Flamingo_Amulet_of_Valor.gif",
+  "levelReq": "270",
+  "vocation": "Knights",
+  "armor": "4",
+  "charges": "-",
+  "durationMin": "180",
+  "attributes": "Nenhum.",
+  "bonus": "Sword Fighting +4, Axe Fighting +4, Club Fighting +4, Shielding +1",
+  "protection": "Physical +7%, Fire +12%",
+  "weight": "5.10",
+  "droppedBy": "The Moonsnow Magnolia."
+}

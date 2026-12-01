@@ -1,0 +1,12 @@
+{
+  "id": "crystalline_arrow",
+  "name": "Crystalline Arrow",
+  "category": "ammo",
+  "sprite": "assets/ammo/Crystalline_Arrow.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f4/Crystalline_Arrow.gif",
+  "levelReq": "90",
+  "attack": "65",
+  "elementalDamage": "Nenhum",
+  "weight": "0.75",
+  "droppedBy": "Crystalcrusher, Cave Devourer, Deathling Scout, Deathling Spellsinger, Enraged Crystal Golem, Magma Crawler, Melting Frozen Horror, Raubritter Marksman, Stone Devourer, Wiggler."
+}

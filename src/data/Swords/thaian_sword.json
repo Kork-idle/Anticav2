@@ -1,0 +1,20 @@
+{
+  "id": "thaian_sword",
+  "name": "Thaian Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Thaian_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6f/Thaian_Sword.gif",
+  "levelReq": "50",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "45",
+  "elementalDamage": "Nenhum",
+  "defense": "29",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "2",
+  "weight": "61.00",
+  "droppedBy": "Ushuriel."
+}

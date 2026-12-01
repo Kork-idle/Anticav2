@@ -1,0 +1,17 @@
+{
+  "id": "warding_ring_of_the_gullet",
+  "name": "Warding Ring of the Gullet",
+  "category": "ring",
+  "sprite": "assets/rings/Warding_Ring_of_the_Gullet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/ff/Warding_Ring_of_the_Gullet.gif",
+  "levelReq": "300",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "60",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Physical +5%, Fire +5%, Earth +5%, Energy +5%, Ice +5%, Holy +5%, Death +5%",
+  "weight": "0.95",
+  "droppedBy": "Ninguém."
+}

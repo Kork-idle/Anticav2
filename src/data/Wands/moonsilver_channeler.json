@@ -1,0 +1,18 @@
+{
+  "id": "moonsilver_channeler",
+  "name": "Moonsilver Channeler",
+  "category": "wand",
+  "sprite": "assets/wands/Moonsilver_Channeler.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a5/Moonsilver_Channeler.gif",
+  "levelReq": "1000",
+  "vocation": "Sorcerers",
+  "damageType": "",
+  "bonus": "Magic Level +6, Death Magic Level +1",
+  "protection": "Energy +7%",
+  "modifiers": "Nenhum",
+  "averageDamage": "",
+  "slots": "2",
+  "tier": "4",
+  "weight": "23.50",
+  "droppedBy": "Phosphorus."
+}

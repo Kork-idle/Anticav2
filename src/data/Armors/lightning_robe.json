@@ -1,0 +1,17 @@
+{
+  "id": "lightning_robe",
+  "name": "Lightning Robe",
+  "category": "armor",
+  "sprite": "assets/armors/Lightning_Robe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fa/Lightning_Robe.gif",
+  "levelReq": "50",
+  "vocation": "Sorcerers and Druids",
+  "armor": "11",
+  "bonus": "Nenhum",
+  "protection": "Energy +8%, Earth -8%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "22.50",
+  "droppedBy": "Anomaly, Bulltaur Forgepriest, Court Warlock, Cursed Prospector, Elder Wyrm, High Voltage Elemental, Mad Mage, Prince Drazzak, Raubritter Chastener, Realityquake, Tyrn, Warlock.\nDurante Invasões:\nOmrafir, Zarabustor."
+}

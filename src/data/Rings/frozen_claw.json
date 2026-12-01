@@ -1,0 +1,17 @@
+{
+  "id": "frozen_claw",
+  "name": "Frozen Claw",
+  "category": "ring",
+  "sprite": "assets/rings/Frozen_Claw.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/36/Frozen_Claw.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "4.55",
+  "droppedBy": "Durante Eventos:\nThe Percht Queen."
+}

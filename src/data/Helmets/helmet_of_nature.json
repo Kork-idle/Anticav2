@@ -1,0 +1,17 @@
+{
+  "id": "helmet_of_nature",
+  "name": "Helmet of Nature",
+  "category": "helmet",
+  "sprite": "assets/helmets/Helmet_of_Nature.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/65/Helmet_of_Nature.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "3",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "2",
+  "weight": "11.00",
+  "droppedBy": "Dirtbeard."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "small_stone",
+  "name": "Small Stone",
+  "category": "crossbow",
+  "sprite": "assets/crossbows/Small_Stone.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/52/Small_Stone.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "range": "4",
+  "attack": "5",
+  "hitPercent": "0",
+  "bonus": "Nenhum",
+  "elementalDamage": "Nenhum",
+  "protection": "Nenhum",
+  "slots": "0",
+  "tier": "0",
+  "weight": "3.60",
+  "droppedBy": "Arctic Faun, Clay Guardian, Crazed Summer Rearguard, Cursed Book, Dark Faun, Demon (Goblin), Earth Elemental, Eternal Guardian, Faun, Frost Giantess, Gargoyle, Goblin, Goblin Assassin, Jagged Earth Elemental, Goblin Scavenger, Massive Earth Elemental, Muglex Clan Assassin, Muglex Clan Footman, Muglex Clan Scavenger, Muddy Earth Elemental, Museum Stone Golem, Ogre Brute, Pooka, Raxias, Sibang, Stone Golem, Twisted Pooka.\nDurante Invasões:\nGrorlam."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "milk",
+  "name": "Milk",
+  "category": "potion",
+  "sprite": "assets/potions/Milk.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/43/Milk.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.80",
+  "droppedBy": "Ninguém."
+}

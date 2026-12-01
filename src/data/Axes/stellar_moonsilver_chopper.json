@@ -1,0 +1,20 @@
+{
+  "id": "stellar_moonsilver_chopper",
+  "name": "Stellar Moonsilver Chopper",
+  "category": "axe",
+  "sprite": "assets/axes/Stellar_Moonsilver_Chopper.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/29/Stellar_Moonsilver_Chopper.gif",
+  "levelReq": "1000",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "6",
+  "elementalDamage": "54 Energy",
+  "defense": "36",
+  "defenseMod": "0",
+  "bonus": "Axe Fighting +6",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "4",
+  "weight": "91.70",
+  "droppedBy": "Ninguém."
+}

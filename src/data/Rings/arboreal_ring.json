@@ -1,0 +1,17 @@
+{
+  "id": "arboreal_ring",
+  "name": "Arboreal Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Arboreal_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/62/Arboreal_Ring.gif",
+  "levelReq": "400",
+  "vocation": "Druids",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Healing Magic Level +2",
+  "protection": "Fire +4%, Earth +4%, Energy +4%, Ice +4%",
+  "weight": "0.70",
+  "droppedBy": "Magma Bubble."
+}

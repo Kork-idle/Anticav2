@@ -1,0 +1,11 @@
+{
+  "id": "winter_wolf_fur",
+  "name": "Winter Wolf Fur",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Winter_Wolf_Fur.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fa/Winter_Wolf_Fur.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.10",
+  "droppedBy": "Winter Wolf."
+}

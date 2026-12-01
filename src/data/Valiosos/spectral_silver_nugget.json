@@ -1,0 +1,11 @@
+{
+  "id": "spectral_silver_nugget",
+  "name": "Spectral Silver Nugget",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Spectral_Silver_Nugget.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a2/Spectral_Silver_Nugget.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.35",
+  "droppedBy": "Cursed Prospector"
+}

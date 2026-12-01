@@ -1,0 +1,11 @@
+{
+  "id": "intricate_snake_skin_scroll",
+  "name": "Intricate Snake Skin Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Intricate_Snake_Skin_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/85/Intricate_Snake_Skin_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Intricate de Snake Skin (Proteção de Terra).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

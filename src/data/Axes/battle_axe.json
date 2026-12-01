@@ -1,0 +1,20 @@
+{
+  "id": "battle_axe",
+  "name": "Battle Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Battle_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/40/Battle_Axe.gif",
+  "levelReq": "0",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "25",
+  "elementalDamage": "Nenhum",
+  "defense": "10",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "50.00",
+  "droppedBy": "Barbarian Bloodwalker, Cyclops Smith, Dwarf Soldier, Gozzler, Orc Berserker, Orc Cult Inquisitor, Young Sea Serpent, Herald of Fire.\nDurante Eventos:\nHacker (Criatura)."
+}

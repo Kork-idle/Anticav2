@@ -1,0 +1,20 @@
+{
+  "id": "blade_of_destruction",
+  "name": "Blade of Destruction",
+  "category": "sword",
+  "sprite": "assets/swords/Blade_of_Destruction.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cb/Blade_of_Destruction.gif",
+  "levelReq": "200",
+  "vocation": "Knights",
+  "hands": "Uma",
+  "attack": "50",
+  "elementalDamage": "Nenhum",
+  "defense": "33",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "50.00",
+  "droppedBy": "Ninguém."
+}

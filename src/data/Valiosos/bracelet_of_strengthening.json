@@ -1,0 +1,11 @@
+{
+  "id": "bracelet_of_strengthening",
+  "name": "Bracelet of Strengthening",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Bracelet_of_Strengthening.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6e/Bracelet_of_Strengthening.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.50",
+  "droppedBy": "Goshnar's Malice, Goshnar's Hatred, Goshnar's Greed."
+}

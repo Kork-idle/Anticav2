@@ -1,0 +1,11 @@
+{
+  "id": "basic_frost_scroll",
+  "name": "Basic Frost Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Basic_Frost_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a1/Basic_Frost_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Basic de Frost (Dano de Gelo).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Criaturas Echo Wardens."
+}

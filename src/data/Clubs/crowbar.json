@@ -1,0 +1,20 @@
+{
+  "id": "crowbar",
+  "name": "Crowbar",
+  "category": "club",
+  "sprite": "assets/clubs/Crowbar.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3c/Crowbar.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "5",
+  "elementalDamage": "Nenhum",
+  "defense": "6",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "21.00",
+  "droppedBy": "Behemoth, Destroyer, Faceless Bane, Girtablilu Warrior, Pirat Cutthroat."
+}

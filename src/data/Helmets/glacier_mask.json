@@ -1,0 +1,17 @@
+{
+  "id": "glacier_mask",
+  "name": "Glacier Mask",
+  "category": "helmet",
+  "sprite": "assets/helmets/Glacier_Mask.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/11/Glacier_Mask.gif",
+  "levelReq": "0",
+  "vocation": "Sorcerers and Druids",
+  "armor": "5",
+  "bonus": "Nenhum",
+  "protection": "Ice +4%, Energy -5%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "10.00",
+  "droppedBy": "Animated Feather, Court Warlock, Crazed Winter Rearguard, Crystal Spider, Icecold Book, Ice Golem, Monk's Apparition, Seacrest Serpent, Shardhead, Squid Warden, The Bloodweb, Two-Headed Turtle.\nDurante Invasões:\nHirintror, Zushuka (Mortal).\nDurante Eventos:\nAnimated Snowman, Gelidrazah the Frozen, Ice Dragon."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "bone_sword",
+  "name": "Bone Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Bone_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3a/Bone_Sword.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "13",
+  "elementalDamage": "Nenhum",
+  "defense": "10",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "19.00",
+  "droppedBy": "Cobra Assassin, Crypt Shambler, Braindeath."
+}

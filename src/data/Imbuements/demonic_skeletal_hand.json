@@ -1,0 +1,11 @@
+{
+  "id": "demonic_skeletal_hand",
+  "name": "Demonic Skeletal Hand",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Demonic_Skeletal_Hand.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8f/Demonic_Skeletal_Hand.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.32",
+  "droppedBy": "Demon Skeleton."
+}

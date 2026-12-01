@@ -1,0 +1,20 @@
+{
+  "id": "jagged_sword",
+  "name": "Jagged Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Jagged_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/dd/Jagged_Sword.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "21",
+  "elementalDamage": "Nenhum",
+  "defense": "14",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "29.00",
+  "droppedBy": "Ninguém."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "guardian_gem",
+  "name": "Guardian Gem",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Guardian_Gem.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/24/Guardian_Gem.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.50",
+  "droppedBy": "Criaturas Demoníacas e Bosses."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "gill_necklace",
+  "name": "Gill Necklace",
+  "category": "amulet",
+  "sprite": "assets/amulets/Gill_Necklace.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/18/Gill_Necklace.gif",
+  "levelReq": "150",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "750",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Physical +15%, Earth +10%",
+  "weight": "4.10",
+  "droppedBy": "Ninguém."
+}

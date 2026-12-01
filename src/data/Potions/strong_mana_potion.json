@@ -1,0 +1,11 @@
+{
+  "id": "strong_mana_potion",
+  "name": "Strong Mana Potion",
+  "category": "potion",
+  "sprite": "assets/potions/Strong_Mana_Potion.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3c/Strong_Mana_Potion.gif",
+  "attributes": "Regenera mana quando usado.",
+  "stackable": "",
+  "weight": "2.90",
+  "droppedBy": "Adventurer Group, Animated Ogre Shaman, Arbaziloth, Armadile, Askarak Demon, Askarak Lord, Askarak Prince, Banshee, Brimstone Bug, Blood Hand, Blood Priest, Carnivostrich, Court Warlock, Crystal Spider, Dark Magician, Depowered Minotaur, Diamond Servant Replica, Draken Abomination, Draptor, Diamond Servant, Earth Elemental, Efreet, Elder Bonelord, Elder Wyrm, Eldritch Dragon Lord, Elf Arcanist, Energy Elemental, Enlightened of the Cult, Enraged Crystal Golem, Fahim the Wise, Foam Stalker, Ghost Of A Planegazer, Glooth Anemone, Gravedigger, High Voltage Elemental, Hydra, Humongous Fungus, Ice Golem, Ice Horror, Ice Witch, Inkwing, Iks Ahpututu, Iks Pututu, Jungle Moa, Leviathan, Lich, Lava Golem, Lizard Dragon Priest, Lizard Magistratus, Mad Mage, Marid, Massive Energy Elemental, Merikh the Slaughterer, Metal Gargoyle, Minotaur Cult Prophet, Minotaur Cult Zealot, Minotaur Hunter, Misguided Thief, Mooh'Tah Warrior, Necromancer, Nightfiend, Nightstalker, Night Harpy, Norcferatu Nightweaver, Nymph, Ogre Shaman, Orewalker, Pixie, Rot Elemental, Rustheap Golem, Sea Serpent, Seacrest Serpent, Shaburak Demon, Shaburak Lord, Shaburak Prince, Shadow Pupil, Shaper Matriarch, Stampor, Stone Devourer, Sulphur Scuttler, Swan Maiden, The Bloodweb, The Gravedigger, The Many, Tromphonyte, Two-Headed Turtle, Vampire Bride, Vampire Viscount, Vulcongra, Water Elemental, Werebadger, Werefox, Wiggler, Worm Priestess, Wrathful Archivist, Wyrm, Yielothax, Young Sea Serpent.\nDurante Invasões:\nCrustacea Gigantica, Dragonling, Draptor, Gravelord Oshuran, Grandfather Tridian, Hirintror, The Pale Count, The Welter, Tyrn, Vicious Manbat."
+}

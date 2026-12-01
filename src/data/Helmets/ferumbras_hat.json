@@ -1,0 +1,17 @@
+{
+  "id": "ferumbras_hat",
+  "name": "Ferumbras' Hat",
+  "category": "helmet",
+  "sprite": "assets/helmets/Ferumbras'_Hat.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8f/Ferumbras%27_Hat.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "4",
+  "weight": "8.50",
+  "droppedBy": "Ferumbras Mortal Shell.\nDurante Invasões:\nFerumbras."
+}

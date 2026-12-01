@@ -1,0 +1,16 @@
+{
+  "id": "energy_field_rune",
+  "name": "Energy Field Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Energy_Field_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/91/Energy_Field_Rune.gif",
+  "spellWords": "adevo grav vis",
+  "vocation": "Druids, Sorcerers.",
+  "premiumOnly": "",
+  "levelToMake": "18",
+  "levelToUse": "18",
+  "magicLevelToUse": "3",
+  "manaToMake": "320",
+  "soulPoints": "2",
+  "effect": "Cria um Energy Field."
+}

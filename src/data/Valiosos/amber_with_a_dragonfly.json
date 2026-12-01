@@ -1,0 +1,11 @@
+{
+  "id": "amber_with_a_dragonfly",
+  "name": "Amber with a Dragonfly",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Amber_with_a_Dragonfly.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/ea/Amber_with_a_Dragonfly.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.00",
+  "droppedBy": "Brain Head, Creepy Crawler, Crypt Construct, Crypt Fiend, Morshabaal, Murcion, The Abomination, The Fear Feaster, The Pale Worm, The Rootkraken."
+}

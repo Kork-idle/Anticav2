@@ -1,0 +1,20 @@
+{
+  "id": "heavy_trident",
+  "name": "Heavy Trident",
+  "category": "axe",
+  "sprite": "assets/axes/Heavy_Trident.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/9f/Heavy_Trident.gif",
+  "levelReq": "25",
+  "vocation": "Todas",
+  "hands": "Duas",
+  "attack": "35",
+  "elementalDamage": "Nenhum",
+  "defense": "17",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "90.00",
+  "droppedBy": "Deathling Scout, Deathling Spellsinger, Deepling Brawler, Deepling Elite, Deepling Guard, Deepling Scout, Deepling Tyrant, Deepling Warrior, Deepling Worker."
+}

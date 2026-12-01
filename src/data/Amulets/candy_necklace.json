@@ -1,0 +1,17 @@
+{
+  "id": "candy_necklace",
+  "name": "Candy Necklace",
+  "category": "amulet",
+  "sprite": "assets/amulets/Candy_Necklace.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/0d/Candy_Necklace.gif",
+  "levelReq": "220",
+  "vocation": "Todas",
+  "armor": "2",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Physical +3%, Energy +6%, Earth -5%",
+  "weight": "5.10",
+  "droppedBy": "Sugar Daddy."
+}

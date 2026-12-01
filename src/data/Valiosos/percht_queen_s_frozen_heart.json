@@ -1,0 +1,11 @@
+{
+  "id": "percht_queen_s_frozen_heart",
+  "name": "Percht Queen's Frozen Heart",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Percht_Queen's_Frozen_Heart.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/db/Percht_Queen%27s_Frozen_Heart.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "17.00",
+  "droppedBy": "Durante Eventos:\nThe Percht Queen."
+}

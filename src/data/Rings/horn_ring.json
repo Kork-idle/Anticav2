@@ -1,0 +1,17 @@
+{
+  "id": "horn_ring",
+  "name": "Horn (Ring)",
+  "category": "ring",
+  "sprite": "assets/rings/Horn_(Ring).gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8f/Horn_%28Ring%29.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "1.20",
+  "droppedBy": "Durante Invasões:\nWhite Pale."
+}

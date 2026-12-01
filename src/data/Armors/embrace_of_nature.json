@@ -1,0 +1,17 @@
+{
+  "id": "embrace_of_nature",
+  "name": "Embrace of Nature",
+  "category": "armor",
+  "sprite": "assets/armors/Embrace_of_Nature.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d9/Embrace_of_Nature.gif",
+  "levelReq": "220",
+  "vocation": "Paladins",
+  "armor": "16",
+  "bonus": "Distance Fighting +4",
+  "protection": "Ice +11%, Energy -3%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "3",
+  "weight": "24.00",
+  "droppedBy": "Count Vlarkorth, Duke Krule, Lord Azaram, Sir Baeloc."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "guardian_boots",
+  "name": "Guardian Boots",
+  "category": "boot",
+  "sprite": "assets/boots/Guardian_Boots.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/17/Guardian_Boots.gif",
+  "levelReq": "70",
+  "vocation": "Knights and Paladins",
+  "armor": "3",
+  "bonus": "Nenhum",
+  "protection": "Physical +2%, Holy -2%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "2",
+  "weight": "22.50",
+  "droppedBy": "Ethershreck, Ghastly Dragon, Hatebreeder, Lokathmor, The Time Guardian."
+}

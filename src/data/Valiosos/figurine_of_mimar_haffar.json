@@ -1,0 +1,11 @@
+{
+  "id": "figurine_of_mimar_haffar",
+  "name": "Figurine of Mimar Haffar",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Figurine_of_Mimar_Haffar.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/14/Figurine_of_Mimar_Haffar.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.65",
+  "droppedBy": "Mimar Haffar."
+}

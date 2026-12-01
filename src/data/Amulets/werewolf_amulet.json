@@ -1,0 +1,17 @@
+{
+  "id": "werewolf_amulet",
+  "name": "Werewolf Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Werewolf_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bb/Werewolf_Amulet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Fornece uma pequena quantidade de luz.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "5.50",
+  "droppedBy": "Black Vixen, Werebadger, Werebear, Wereboar, Werefox.\nDurante Invasões:\nFeroxa (Mortal), Owin (Criatura)."
+}

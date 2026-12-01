@@ -1,0 +1,18 @@
+{
+  "id": "terra_rod",
+  "name": "Terra Rod",
+  "category": "rod",
+  "sprite": "assets/rods/Terra_Rod.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7e/Terra_Rod.gif",
+  "levelReq": "26",
+  "vocation": "Druids",
+  "damageType": "Earth",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "45",
+  "slots": "0",
+  "tier": "1",
+  "weight": "25.00",
+  "droppedBy": "Acolyte of the Cult, Adult Goanna, Blemished Spawn, Bloated Man-Maggot, Bonelord, Cobra Vizier, Devourer (Criatura), Drume, Elder Forest Fury, Faceless Bane, Flimsy Lost Soul, Fury, Infernal Phantom, Irgix the Flimsy, Lizard Dragon Priest, Lizard Snakecharmer, Menacing Carnivor, Mercurial Menace, Poisonous Carnisylvan, Razzagorn, Ripper Spectre, Scarlett Etzel, Varnished Diremaw, Wiggler, Young Goanna.\nDurante Invasões:\nOodok Witchmaster."
+}

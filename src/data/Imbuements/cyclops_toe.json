@@ -1,0 +1,11 @@
+{
+  "id": "cyclops_toe",
+  "name": "Cyclops Toe",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Cyclops_Toe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bd/Cyclops_Toe.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.11",
+  "droppedBy": "Cyclops, Cyclops Drone, Cyclops Smith, Juvenile Cyclops, The Old Whopper."
+}

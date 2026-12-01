@@ -1,0 +1,11 @@
+{
+  "id": "raw_watermelon_tourmaline",
+  "name": "Raw Watermelon Tourmaline",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Raw_Watermelon_Tourmaline.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fe/Raw_Watermelon_Tourmaline.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.50",
+  "droppedBy": "Drume, Ichgahal, Katex Blood Tongue, Morshabaal, Srezz Yellow Eyes, The Abomination, Utua Stone Sting, Yirkas Blue Scales."
+}

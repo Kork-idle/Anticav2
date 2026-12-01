@@ -1,0 +1,20 @@
+{
+  "id": "crude_umbral_slayer",
+  "name": "Crude Umbral Slayer",
+  "category": "sword",
+  "sprite": "assets/swords/Crude_Umbral_Slayer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bd/Crude_Umbral_Slayer.gif",
+  "levelReq": "75",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "51",
+  "elementalDamage": "Nenhum",
+  "defense": "29",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "100.00",
+  "droppedBy": "The Source Of Corruption.\nDurante Invasões:\nGaz'Haragoth."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "sword",
+  "name": "Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1f/Sword.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "14",
+  "elementalDamage": "Nenhum",
+  "defense": "12",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "1",
+  "weight": "35.00",
+  "droppedBy": "Brittle Skeleton, Crazed Summer Vanguard, Crypt Warrior, Gladiator, Hellfire Fighter, Jailer, Juvenile Cyclops, Lizard Templar, Lumbering Carnivor, Minotaur, Minotaur Bruiser, Mutated Human, Pirate Skeleton, Rotworm, Skeleton, Skeleton Elite Warrior, Skeleton Warrior, Smuggler, Smuggler Baron Silvertoe, Undead Mine Worker.\nDurante Invasões:\nRottie the Rotworm, Teleskor."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "oceanborn_leviathan_armor",
+  "name": "Oceanborn Leviathan Armor",
+  "category": "armor",
+  "sprite": "assets/armors/Oceanborn_Leviathan_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/af/Oceanborn_Leviathan_Armor.gif",
+  "levelReq": "100",
+  "vocation": "Knights",
+  "armor": "15",
+  "bonus": "Shielding +1",
+  "protection": "Ice +5%, Energy -5%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "4",
+  "weight": "100.00",
+  "droppedBy": "Lord of the Elements.\nDurante Invasões:\nGhazbaran."
+}

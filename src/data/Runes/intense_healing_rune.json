@@ -1,0 +1,16 @@
+{
+  "id": "intense_healing_rune",
+  "name": "Intense Healing Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Intense_Healing_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bf/Intense_Healing_Rune.gif",
+  "spellWords": "adura gran",
+  "vocation": "Druids",
+  "premiumOnly": "",
+  "levelToMake": "15",
+  "levelToUse": "15",
+  "magicLevelToUse": "1",
+  "manaToMake": "120",
+  "soulPoints": "2",
+  "effect": "Cura o próprio jogador. Não pode ser utilizada em outros personagens."
+}

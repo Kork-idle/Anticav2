@@ -1,0 +1,17 @@
+{
+  "id": "tatty_dragon_scale_legs",
+  "name": "Tatty Dragon Scale Legs",
+  "category": "leg",
+  "sprite": "assets/legs/Tatty_Dragon_Scale_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bb/Tatty_Dragon_Scale_Legs.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "2",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "38.00",
+  "droppedBy": "Ninguém"
+}

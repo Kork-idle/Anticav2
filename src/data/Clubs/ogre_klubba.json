@@ -1,0 +1,20 @@
+{
+  "id": "ogre_klubba",
+  "name": "Ogre Klubba",
+  "category": "club",
+  "sprite": "assets/clubs/Ogre_Klubba.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/99/Ogre_Klubba.gif",
+  "levelReq": "50",
+  "vocation": "Todas",
+  "hands": "Duas",
+  "attack": "45",
+  "elementalDamage": "Nenhum",
+  "defense": "25",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "79.00",
+  "droppedBy": "Ogre Brute, Ogre Ruffian."
+}

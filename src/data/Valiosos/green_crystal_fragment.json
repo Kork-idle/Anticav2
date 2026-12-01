@@ -1,0 +1,11 @@
+{
+  "id": "green_crystal_fragment",
+  "name": "Green Crystal Fragment",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Green_Crystal_Fragment.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/62/Green_Crystal_Fragment.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.15",
+  "droppedBy": "Armadile, Bramble Wyrmling, Crypt Mage, Crypt Warden, Emerald Tortoise, Girtablilu Warrior, Lost Berserker, Magma Crawler, Makara, Manticore, Mazoran, Menacing Carnivor, Plagirath, Prince Drazzak, Ragiaz, Roaming Dread, Shrieking Cry-Stal, Stalking Stalk, Venerable Girtablilu, Werehyaena, Wiggler.\nDurante Invasões:\nOmrafir."
+}

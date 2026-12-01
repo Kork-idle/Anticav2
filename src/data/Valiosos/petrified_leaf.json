@@ -1,0 +1,11 @@
+{
+  "id": "petrified_leaf",
+  "name": "Petrified Leaf",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Petrified_Leaf.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fd/Petrified_Leaf.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.50",
+  "droppedBy": "Ninguém."
+}

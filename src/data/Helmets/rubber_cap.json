@@ -1,0 +1,17 @@
+{
+  "id": "rubber_cap",
+  "name": "Rubber Cap",
+  "category": "helmet",
+  "sprite": "assets/helmets/Rubber_Cap.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2c/Rubber_Cap.gif",
+  "levelReq": "70",
+  "vocation": "Sorcerers and Druids",
+  "armor": "5",
+  "bonus": "Magic Level +1",
+  "protection": "Earth +3%, Fire -3%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "8.00",
+  "droppedBy": "Darklight Matter, Glooth Bandit, Glooth Brigand, Glooth Fairy, Glooth Golem, Rotten Golem, Turbulent Elemental."
+}

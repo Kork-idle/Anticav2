@@ -1,0 +1,11 @@
+{
+  "id": "orc_tooth",
+  "name": "Orc Tooth",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Orc_Tooth.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/70/Orc_Tooth.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.00",
+  "droppedBy": "Orc, Orc Berserker, Orc Cult Fanatic, Orc Cult Inquisitor, Orc Cult Priest, Orc Leader, Orc Marauder, Orc Rider, Orc Shaman, Orc Spearman, Orc Warlord, Orc Warrior, Renegade Orc, Scar Tribe Shaman.\nDurante Invasões:\nCublarc the Plunderer."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "medal_of_valiance",
+  "name": "Medal of Valiance",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Medal_of_Valiance.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/25/Medal_of_Valiance.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.55",
+  "droppedBy": "Count Vlarkorth."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "lots",
+  "name": "Lots",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Lots.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/05/Lots.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "5.00",
+  "droppedBy": "Ninguém."
+}

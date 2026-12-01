@@ -1,0 +1,17 @@
+{
+  "id": "glacier_robe",
+  "name": "Glacier Robe",
+  "category": "armor",
+  "sprite": "assets/armors/Glacier_Robe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e7/Glacier_Robe.gif",
+  "levelReq": "50",
+  "vocation": "Sorcerers and Druids",
+  "armor": "11",
+  "bonus": "Nenhum",
+  "protection": "Ice +8%, Energy -8%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "22.50",
+  "droppedBy": "Crazed Winter Rearguard, Crazed Winter Vanguard, Girtablilu Warrior, Goggle Cake, Icecold Book, King Zelos, Quara Pincher, Quara Predator, Squid Warden, Srezz Yellow Eyes, Tarbaz, Tremendous Tyrant, Turbulent Elemental.\nDurante Invasões:\nZushuka (Mortal), Yakchal.\nDurante Eventos:\nSchiach."
+}

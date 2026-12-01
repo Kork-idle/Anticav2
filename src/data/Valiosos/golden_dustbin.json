@@ -1,0 +1,11 @@
+{
+  "id": "golden_dustbin",
+  "name": "Golden Dustbin",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Golden_Dustbin.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/49/Golden_Dustbin.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "7.20",
+  "droppedBy": "Ratmiral Blackwhiskers, Tentugly's Head."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "golden_sun_coin",
+  "name": "Golden Sun Coin",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Golden_Sun_Coin.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e6/Golden_Sun_Coin.gif",
+  "attributes": "Pode-se dar \"Use\".",
+  "stackable": "",
+  "weight": "2.80",
+  "droppedBy": "Ayana the Crimson Curse, Feral Werecrocodile, Werecrocodile."
+}

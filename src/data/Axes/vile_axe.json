@@ -1,0 +1,20 @@
+{
+  "id": "vile_axe",
+  "name": "Vile Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Vile_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/78/Vile_Axe.gif",
+  "levelReq": "55",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "43",
+  "elementalDamage": "Nenhum",
+  "defense": "19",
+  "defenseMod": "+3",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "52.00",
+  "droppedBy": "Dark Torturer, Ferumbras Mortal Shell, Grimeleech, Hellgorak, Horadron, Realityquake, The Unarmored Voidborn.\nDurante Invasões:\nFerumbras."
+}

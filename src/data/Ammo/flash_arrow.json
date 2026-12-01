@@ -1,0 +1,12 @@
+{
+  "id": "flash_arrow",
+  "name": "Flash Arrow",
+  "category": "ammo",
+  "sprite": "assets/ammo/Flash_Arrow.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8c/Flash_Arrow.gif",
+  "levelReq": "20",
+  "attack": "14 Physical",
+  "elementalDamage": "14 Energy",
+  "weight": "0.70",
+  "droppedBy": "Charged Energy Elemental, Cursed Prospector, Energuardian Of Tales, Energy Elemental, Ghazbaran, High Voltage Elemental, Knowledge Elemental, Massive Energy Elemental."
+}

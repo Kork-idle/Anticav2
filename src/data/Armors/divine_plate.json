@@ -1,0 +1,17 @@
+{
+  "id": "divine_plate",
+  "name": "Divine Plate",
+  "category": "armor",
+  "sprite": "assets/armors/Divine_Plate.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2b/Divine_Plate.gif",
+  "levelReq": "75",
+  "vocation": "Paladins",
+  "armor": "13",
+  "bonus": "Nenhum",
+  "protection": "Death +10%, Holy -10%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "75.00",
+  "droppedBy": "Dragon Pack, Ferumbras Mortal Shell, Undead Dragon, Zanakeph.\nDurante Invasões:\nFerumbras."
+}

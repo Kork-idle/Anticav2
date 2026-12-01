@@ -1,0 +1,17 @@
+{
+  "id": "star_ring",
+  "name": "Star Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Star_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/57/Star_Ring.gif",
+  "levelReq": "0",
+  "vocation": "players without vocation",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "10",
+  "attributes": "Aumenta o seu hitpoints quando você não estiver com fome.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "0.80",
+  "droppedBy": "Ninguém."
+}

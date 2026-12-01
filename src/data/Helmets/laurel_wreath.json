@@ -1,0 +1,17 @@
+{
+  "id": "laurel_wreath",
+  "name": "Laurel Wreath",
+  "category": "helmet",
+  "sprite": "assets/helmets/Laurel_Wreath.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/00/Laurel_Wreath.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "9.00",
+  "droppedBy": "Ninguém"
+}

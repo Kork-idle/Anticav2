@@ -1,0 +1,17 @@
+{
+  "id": "ring_of_ending",
+  "name": "Ring of Ending",
+  "category": "ring",
+  "sprite": "assets/rings/Ring_of_Ending.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c6/Ring_of_Ending.gif",
+  "levelReq": "200",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Fornece uma pequena quantidade de luz avermelhada.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "0.00",
+  "droppedBy": "Ninguém."
+}

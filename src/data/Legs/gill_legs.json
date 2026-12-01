@@ -1,0 +1,17 @@
+{
+  "id": "gill_legs",
+  "name": "Gill Legs",
+  "category": "leg",
+  "sprite": "assets/legs/Gill_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a6/Gill_Legs.gif",
+  "levelReq": "150",
+  "vocation": "Sorcerers and Druids",
+  "armor": "7",
+  "bonus": "Magic Level +1",
+  "protection": "Earth +8%, Fire -8%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "28.00",
+  "droppedBy": "Ninguém."
+}

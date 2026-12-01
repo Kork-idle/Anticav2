@@ -1,0 +1,20 @@
+{
+  "id": "crystal_mace",
+  "name": "Crystal Mace",
+  "category": "club",
+  "sprite": "assets/clubs/Crystal_Mace.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/aa/Crystal_Mace.gif",
+  "levelReq": "35",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "38",
+  "elementalDamage": "Nenhum",
+  "defense": "16",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "80.00",
+  "droppedBy": "Animated Feather, Boar Man, Brachiodemon, Eradicator, Eyeless Devourer, Ice Horror, Icecold Book, Infernal Phantom, Ironblight, Juvenile Bashmu, Melting Frozen Horror, Roaming Dread, Squid Warden, Stone Devourer, Streaked Devourer, Tamru the Black, The Baron from Below, Tunnel Tyrant, Utua Stone Sting, Vashresamun, Walker, Zamulosh.\nDurante Invasões:\nZushuka (Mortal), Yakchal, Sight of Surrender."
+}

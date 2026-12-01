@@ -1,0 +1,20 @@
+{
+  "id": "double_axe",
+  "name": "Double Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Double_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f5/Double_Axe.gif",
+  "levelReq": "25",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "35",
+  "elementalDamage": "Nenhum",
+  "defense": "12",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "70.00",
+  "droppedBy": "Behemoth, Black Knight, Cyclops Smith, Diabolic Imp, Dragon, Dwarf Guard, Fire Devil, Golgordan, Latrivan, Lethal Lissy, Minotaur Guard, Quara Predator, Quara Predator Scout, Stonecracker, The Horned Fox, Valkyrie.\nDurante Invasões:\nFerumbras, General Murius, Ghazbaran, Grand Mother Foulscale, Morgaroth, Mr. Punish, Orshabaal.\nDurante Eventos:\nTazhadur."
+}

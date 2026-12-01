@@ -1,0 +1,11 @@
+{
+  "id": "luminescent_crystal",
+  "name": "Luminescent Crystal",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Luminescent_Crystal.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/b2/Luminescent_Crystal.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.25",
+  "droppedBy": "Ninguém."
+}

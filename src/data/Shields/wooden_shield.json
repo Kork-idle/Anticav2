@@ -1,0 +1,15 @@
+{
+  "id": "wooden_shield",
+  "name": "Wooden Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Wooden_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2d/Wooden_Shield.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "19",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "40.00",
+  "droppedBy": "Big Boss Trolliver, Frost Troll, Island Troll, Troll, Troll Champion, Troll Marauder, Young Troll."
+}

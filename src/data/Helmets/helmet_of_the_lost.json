@@ -1,0 +1,17 @@
+{
+  "id": "helmet_of_the_lost",
+  "name": "Helmet of The Lost",
+  "category": "helmet",
+  "sprite": "assets/helmets/Helmet_of_The_Lost.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6f/Helmet_of_The_Lost.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "7",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "2",
+  "weight": "35.00",
+  "droppedBy": "Lost Thrower"
+}

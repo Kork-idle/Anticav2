@@ -1,0 +1,17 @@
+{
+  "id": "viking_helmet",
+  "name": "Viking Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Viking_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d1/Viking_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "4",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "39.00",
+  "droppedBy": "Barbarian Headsplitter, Barbarian Skullhunter, Brittle Skeleton, Ghoul, Gnome Pack Crawler, Skeleton, Undead Prospector.\nDurante Invasões:\nTeleskor."
+}

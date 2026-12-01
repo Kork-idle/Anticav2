@@ -1,0 +1,11 @@
+{
+  "id": "ivory_comb",
+  "name": "Ivory Comb",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Ivory_Comb.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e0/Ivory_Comb.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "6.50",
+  "droppedBy": "Brain Head, Mean Lost Soul, The Dread Maiden, The Fear Feaster, The Pale Worm, The Unwelcome, Unaz the Mean."
+}

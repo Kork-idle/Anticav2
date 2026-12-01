@@ -1,0 +1,17 @@
+{
+  "id": "ornamented_brooch",
+  "name": "Ornamented Brooch",
+  "category": "amulet",
+  "sprite": "assets/amulets/Ornamented_Brooch.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f2/Ornamented_Brooch.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "2",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "8.40",
+  "droppedBy": "Fleshcrawler."
+}

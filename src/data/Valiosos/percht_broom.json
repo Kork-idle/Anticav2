@@ -1,0 +1,11 @@
+{
+  "id": "percht_broom",
+  "name": "Percht Broom",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Percht_Broom.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/74/Percht_Broom.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "8.50",
+  "droppedBy": "Durante Eventos:\nThe Percht Queen."
+}

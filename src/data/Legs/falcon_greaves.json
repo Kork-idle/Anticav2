@@ -1,0 +1,17 @@
+{
+  "id": "falcon_greaves",
+  "name": "Falcon Greaves",
+  "category": "leg",
+  "sprite": "assets/legs/Falcon_Greaves.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2c/Falcon_Greaves.gif",
+  "levelReq": "300",
+  "vocation": "Knights and Paladins",
+  "armor": "10",
+  "bonus": "Distance Fighting +3, Sword Fighting +3, Club Fighting +3, Axe Fighting +3",
+  "protection": "Physical +7%, Ice +7%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "4",
+  "weight": "36.00",
+  "droppedBy": "Grand Master Oberon, Preceptor Lazare."
+}

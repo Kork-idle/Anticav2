@@ -1,0 +1,20 @@
+{
+  "id": "stellar_moonsilver_epee",
+  "name": "Stellar Moonsilver Epee",
+  "category": "sword",
+  "sprite": "assets/swords/Stellar_Moonsilver_Epee.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/94/Stellar_Moonsilver_Epee.gif",
+  "levelReq": "1000",
+  "vocation": "Knights",
+  "hands": "Uma",
+  "attack": "6",
+  "elementalDamage": "50 Earth",
+  "defense": "33",
+  "defenseMod": "+3",
+  "bonus": "Sword Fighting +6",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "4",
+  "weight": "62.00",
+  "droppedBy": "Ninguém."
+}

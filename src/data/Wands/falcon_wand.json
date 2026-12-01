@@ -1,0 +1,18 @@
+{
+  "id": "falcon_wand",
+  "name": "Falcon Wand",
+  "category": "wand",
+  "sprite": "assets/wands/Falcon_Wand.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/17/Falcon_Wand.gif",
+  "levelReq": "300",
+  "vocation": "Sorcerer",
+  "damageType": "Energy",
+  "bonus": "Magic Level +3",
+  "protection": "Fire +8%",
+  "modifiers": "Nenhum",
+  "averageDamage": "100",
+  "slots": "2",
+  "tier": "4",
+  "weight": "33.00",
+  "droppedBy": "Grand Canon Dominus, Grand Master Oberon."
+}

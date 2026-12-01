@@ -1,0 +1,11 @@
+{
+  "id": "flask_of_embalming_fluid",
+  "name": "Flask of Embalming Fluid",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Flask_of_Embalming_Fluid.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c2/Flask_of_Embalming_Fluid.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.75",
+  "droppedBy": "Elder Mummy, Mahatheb, Mummy."
+}

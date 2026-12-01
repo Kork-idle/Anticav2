@@ -1,0 +1,11 @@
+{
+  "id": "cultish_mask",
+  "name": "Cultish Mask",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Cultish_Mask.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4c/Cultish_Mask.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.65",
+  "droppedBy": "Enlightened of the Cult."
+}

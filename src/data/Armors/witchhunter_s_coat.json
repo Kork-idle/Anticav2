@@ -1,0 +1,17 @@
+{
+  "id": "witchhunter_s_coat",
+  "name": "Witchhunter's Coat",
+  "category": "armor",
+  "sprite": "assets/armors/Witchhunter's_Coat.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f5/Witchhunter%27s_Coat.gif",
+  "levelReq": "50",
+  "vocation": "Todas",
+  "armor": "11",
+  "bonus": "Nenhum",
+  "protection": "Death +2%, Holy -2%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "25.00",
+  "droppedBy": "Ninguém"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "pirate_boots",
+  "name": "Pirate Boots",
+  "category": "boot",
+  "sprite": "assets/boots/Pirate_Boots.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/54/Pirate_Boots.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "2",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "1",
+  "weight": "8.00",
+  "droppedBy": "Pirate Corsair, Sea Captain."
+}

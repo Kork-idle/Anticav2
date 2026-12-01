@@ -1,0 +1,12 @@
+{
+  "id": "flaming_arrow",
+  "name": "Flaming Arrow",
+  "category": "ammo",
+  "sprite": "assets/ammo/Flaming_Arrow.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/da/Flaming_Arrow.gif",
+  "levelReq": "20",
+  "attack": "14 Physical",
+  "elementalDamage": "14 Fire",
+  "weight": "0.70",
+  "droppedBy": "Annihilon, Blazing Fire Elemental, Firestarter, Manticore, Ogre Rowdy, Thornfire Wolf."
+}

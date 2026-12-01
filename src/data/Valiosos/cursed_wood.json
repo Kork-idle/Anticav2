@@ -1,0 +1,11 @@
+{
+  "id": "cursed_wood",
+  "name": "Cursed Wood",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Cursed_Wood.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/27/Cursed_Wood.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "4.50",
+  "droppedBy": "Ichgahal, Murcion"
+}

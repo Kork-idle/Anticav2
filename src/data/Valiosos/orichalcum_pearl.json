@@ -1,0 +1,11 @@
+{
+  "id": "orichalcum_pearl",
+  "name": "Orichalcum Pearl",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Orichalcum_Pearl.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d5/Orichalcum_Pearl.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.30",
+  "droppedBy": "Betrayed Wraith, Broken Shaper, Dark Torturer, Death Priest, Deepsea Blood Crab, Emerald Tortoise, Foam Stalker, Fury, Grim Reaper, Razzagorn, Twisted Shaper.\nDurante Invasões:\nMassacre.\nDurante Eventos:\nGrynch Clan Goblin."
+}

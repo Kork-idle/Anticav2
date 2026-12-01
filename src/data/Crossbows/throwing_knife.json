@@ -1,0 +1,20 @@
+{
+  "id": "throwing_knife",
+  "name": "Throwing Knife",
+  "category": "crossbow",
+  "sprite": "assets/crossbows/Throwing_Knife.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4d/Throwing_Knife.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "range": "4",
+  "attack": "25",
+  "hitPercent": "0",
+  "bonus": "Nenhum",
+  "elementalDamage": "Nenhum",
+  "protection": "Nenhum",
+  "slots": "0",
+  "tier": "0",
+  "weight": "5.00",
+  "droppedBy": "Crazed Summer Rearguard, Dworc Venomsniper, Orc Leader, Pirate Buccaneer, Pirate Corsair, Pirate Gunner, Renegade Orc, Stalker."
+}

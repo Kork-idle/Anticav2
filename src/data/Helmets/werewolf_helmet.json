@@ -1,0 +1,17 @@
+{
+  "id": "werewolf_helmet",
+  "name": "Werewolf Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Werewolf_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/63/Werewolf_Helmet.gif",
+  "levelReq": "100",
+  "vocation": "Todas",
+  "armor": "9",
+  "bonus": "Speed +15",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "25.00",
+  "droppedBy": "Durante Invasões:\nFeroxa (Mortal)."
+}

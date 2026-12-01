@@ -1,0 +1,11 @@
+{
+  "id": "blank_rune",
+  "name": "Blank Rune",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Blank_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e8/Blank_Rune.gif",
+  "attributes": "Requerida para criar runas",
+  "stackable": "",
+  "weight": "2.10",
+  "droppedBy": "Blightwalker, Broken Shaper, Clay Guardian, Dark Apprentice, Dark Magician, Diabolic Imp, Dwarf Geomancer, Earth Elemental, Elf Arcanist, Fire Devil, Hellfire Fighter, Lesser Fire Devil, Lost Soul, Minotaur Hunter, Phantasm, Spectre, Stalker.\nDurante Invasões:\nDharalion, Fernfang.\nDurante Eventos:\nGrynch Clan Goblin."
+}

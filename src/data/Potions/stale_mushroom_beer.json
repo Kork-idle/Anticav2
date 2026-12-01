@@ -1,0 +1,11 @@
+{
+  "id": "stale_mushroom_beer",
+  "name": "Stale Mushroom Beer",
+  "category": "potion",
+  "sprite": "assets/potions/Stale_Mushroom_Beer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/31/Stale_Mushroom_Beer.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.00",
+  "droppedBy": "Ninguém"
+}

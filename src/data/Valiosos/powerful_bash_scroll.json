@@ -1,0 +1,11 @@
+{
+  "id": "powerful_bash_scroll",
+  "name": "Powerful Bash Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Powerful_Bash_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4a/Powerful_Bash_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Powerful de Bash (Skillboost de Clava).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém."
+}

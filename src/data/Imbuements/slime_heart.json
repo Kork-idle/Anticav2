@@ -1,0 +1,11 @@
+{
+  "id": "slime_heart",
+  "name": "Slime Heart",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Slime_Heart.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/65/Slime_Heart.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.80",
+  "droppedBy": "Blood Beast, Cave Devourer, Rage Squid, Squid Warden."
+}

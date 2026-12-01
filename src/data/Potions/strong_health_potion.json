@@ -1,0 +1,11 @@
+{
+  "id": "strong_health_potion",
+  "name": "Strong Health Potion",
+  "category": "potion",
+  "sprite": "assets/potions/Strong_Health_Potion.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/78/Strong_Health_Potion.gif",
+  "attributes": "Regenera HP quando usado.",
+  "stackable": "",
+  "weight": "2.90",
+  "droppedBy": "Albino Dragon, Ancient Scarab, Animated Ogre Brute, Animated Ogre Savage, Arctic Faun, Armadile, Arthei, Askarak Demon, Askarak Lord, Askarak Prince, Blood Beast, Boogy, Boreth, Brimstone Bug, Cave Spider, Cyclops Drone, Cyclops Smith, Dark Faun, Dark Magician, Diamond Servant, Diamond Servant Replica, Dragon Lord, Dragon, Draptor, Elder Wyrm, Enraged Crystal Golem, Fazzrah, Fleshcrawler, Glooth Anemone, Giant Spider, Gravedigger, Haunted Treeling, Humongous Fungus, Ice Golem, Inkwing, Iks Aucar, Kroazur, Lava Golem, Lersatio, Lizard High Guard, Lizard Legionnaire, Lizard Noble, Lizard Zaogun, Lost Exile, Lost Husher, Mad Mage, Marziel, Metal Gargoyle, Minotaur Hunter, Misguided Shadow, Misguided Thief, Mooh'Tah Warrior, Mutated Tiger, Naga Warrior, Nightfiend, Ogre Brute, Ogre Savage, Orc Cult Inquisitor, Orc Cultist, Orc Cult Minion, Orc Cult Priest, Orclops Doomhauler, Orclops Ravager, Orewalker, Parder, Pirate Buccaneer, Pirate Corsair, Pooka, Raxias, Rot Elemental, Rustheap Golem, Sea Serpent, Seacrest Serpent, Shaburak Demon, Shaburak Lord, Shaburak Prince, Shardhead, Stampor, Stone Devourer, Sulphur Scuttler, The Horned Fox, Tromphonyte, Twisted Pooka, Vampire Bride, Vampire Viscount, Vampire, Vulcongra, Water Elemental, Wereboar, Werewolf, Wiggler, Wyrm, Wyvern, Yielothax, Young Sea Serpent.\nDurante Invasões:\nArachir the Ancient One, Crustacea Gigantica, Diblis the Fair, Dragonling, Draptor, General Murius, Ghazbaran, Hirintror, Midnight Panther, Owin (Criatura), Sir Valorcrest, The Pale Count, The Welter, Tyrn, Vicious Manbat, Zevelon Duskbringer."
+}

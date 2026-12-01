@@ -1,0 +1,17 @@
+{
+  "id": "gnome_legs",
+  "name": "Gnome Legs",
+  "category": "leg",
+  "sprite": "assets/legs/Gnome_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/04/Gnome_Legs.gif",
+  "levelReq": "200",
+  "vocation": "Sorcerers and Druids",
+  "armor": "9",
+  "bonus": "Magic Level +2",
+  "protection": "Energy +7%, Ice -2%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "3",
+  "weight": "25.00",
+  "droppedBy": "The Duke Of The Depths."
+}

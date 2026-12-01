@@ -1,0 +1,17 @@
+{
+  "id": "siphoning_ring_of_the_gullet",
+  "name": "Siphoning Ring of the Gullet",
+  "category": "ring",
+  "sprite": "assets/rings/Siphoning_Ring_of_the_Gullet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/17/Siphoning_Ring_of_the_Gullet.gif",
+  "levelReq": "300",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "60",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "0.95",
+  "droppedBy": "Ninguém."
+}

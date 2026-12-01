@@ -1,0 +1,20 @@
+{
+  "id": "fire_axe",
+  "name": "Fire Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Fire_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/31/Fire_Axe.gif",
+  "levelReq": "35",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "27",
+  "elementalDamage": "11 Fire",
+  "defense": "16",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "40.00",
+  "droppedBy": "Angry Demon, Arbaziloth, Brachiodemon, Demon, Essence Of Malice, Feral Sphinx, Golgordan, Guardian Of Tales, Hellfire Fighter, Infernal Phantom, Insane Siren, Latrivan, Lava Golem, Lost Basher, Lost Berserker, Lost Exile, Lost Husher, Mahrdis, Mazoran, Mean Lost Soul, Rage Squid, Sulphider, The Count Of The Core, The Duke Of The Depths, Vexclaw, Weeper.\nDurante Invasões:\nFuryosa, Orshabaal, The Imperor.\nDurante Eventos:\nMinishabaal."
+}

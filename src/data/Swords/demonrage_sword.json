@@ -1,0 +1,20 @@
+{
+  "id": "demonrage_sword",
+  "name": "Demonrage Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Demonrage_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/55/Demonrage_Sword.gif",
+  "levelReq": "60",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "47",
+  "elementalDamage": "Nenhum",
+  "defense": "22",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "3",
+  "tier": "2",
+  "weight": "150.00",
+  "droppedBy": "Angry Demon, Arbaziloth, Ayana the Crimson Curse, Brinebrute Inferniarch, Demon, Demon Outcast, Ferumbras Mortal Shell, Katex Blood Tongue, Mazoran, Rage Squid, Srezz Yellow Eyes, Vexclaw, Yirkas Blue Scales.\nDurante Invasões:\nFerumbras, Rotrender."
+}

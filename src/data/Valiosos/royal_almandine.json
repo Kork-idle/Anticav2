@@ -1,0 +1,11 @@
+{
+  "id": "royal_almandine",
+  "name": "Royal Almandine",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Royal_Almandine.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f7/Royal_Almandine.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.75",
+  "droppedBy": "Mimar Haffar, Plunder Patriarch."
+}

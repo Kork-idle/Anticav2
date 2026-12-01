@@ -1,0 +1,17 @@
+{
+  "id": "void_boots",
+  "name": "Void Boots",
+  "category": "boot",
+  "sprite": "assets/boots/Void_Boots.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f7/Void_Boots.gif",
+  "levelReq": "150",
+  "vocation": "Todas",
+  "armor": "2",
+  "bonus": "Speed +30",
+  "protection": "Energy +10%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "15.00",
+  "droppedBy": "Anomaly, Eradicator, Outburst, Rupture, The Scourge of Oblivion, World Devourer."
+}

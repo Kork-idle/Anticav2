@@ -1,0 +1,16 @@
+{
+  "id": "chameleon_rune",
+  "name": "Chameleon Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Chameleon_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7a/Chameleon_Rune.gif",
+  "spellWords": "adevo ina",
+  "vocation": "Druids",
+  "premiumOnly": "",
+  "levelToMake": "27",
+  "levelToUse": "27",
+  "magicLevelToUse": "4",
+  "manaToMake": "600",
+  "soulPoints": "2",
+  "effect": "Transforma você no item no qual utilizou a runa por 200 segundos (3 minutos e 20 segundos)."
+}

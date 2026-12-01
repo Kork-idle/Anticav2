@@ -1,0 +1,17 @@
+{
+  "id": "odd_hat",
+  "name": "Odd Hat",
+  "category": "helmet",
+  "sprite": "assets/helmets/Odd_Hat.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fc/Odd_Hat.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "5",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "2",
+  "weight": "7.00",
+  "droppedBy": "Dirtbeard."
+}

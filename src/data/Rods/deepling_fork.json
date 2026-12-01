@@ -1,0 +1,18 @@
+{
+  "id": "deepling_fork",
+  "name": "Deepling Fork",
+  "category": "rod",
+  "sprite": "assets/rods/Deepling_Fork.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/9d/Deepling_Fork.gif",
+  "levelReq": "230",
+  "vocation": "Sorcerers and Druids",
+  "damageType": "Ice",
+  "bonus": "Magic Level +2",
+  "protection": "Holy +8%",
+  "modifiers": "Nenhum",
+  "averageDamage": "90",
+  "slots": "2",
+  "tier": "3",
+  "weight": "33.00",
+  "droppedBy": "Brokul."
+}

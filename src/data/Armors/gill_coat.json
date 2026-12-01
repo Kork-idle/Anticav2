@@ -1,0 +1,17 @@
+{
+  "id": "gill_coat",
+  "name": "Gill Coat",
+  "category": "armor",
+  "sprite": "assets/armors/Gill_Coat.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f0/Gill_Coat.gif",
+  "levelReq": "150",
+  "vocation": "Sorcerers and Druids",
+  "armor": "12",
+  "bonus": "Magic Level +1",
+  "protection": "Earth +10%, Fire -10%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "19.00",
+  "droppedBy": "Ninguém."
+}

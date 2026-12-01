@@ -1,0 +1,11 @@
+{
+  "id": "wyvern_talisman",
+  "name": "Wyvern Talisman",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Wyvern_Talisman.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a3/Wyvern_Talisman.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.25",
+  "droppedBy": "Wyvern."
+}

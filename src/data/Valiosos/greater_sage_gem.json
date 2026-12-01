@@ -1,0 +1,11 @@
+{
+  "id": "greater_sage_gem",
+  "name": "Greater Sage Gem",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Greater_Sage_Gem.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/49/Greater_Sage_Gem.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.20",
+  "droppedBy": "Criaturas Demoníacas e Bosses."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "opal",
+  "name": "Opal",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Opal.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8b/Opal.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.20",
+  "droppedBy": "Adult Goanna, Animated Ogre Savage, Black Sphinx Acolyte, Goldhanded Cultist Bride, Goldhanded Cultist, Hawk Hopper, Iks Ahpututu, Iks Aucar, Iks Churrascan, Iks Pututu, Iks Yapunac, Menacing Carnivor, Ogre Brute, Ogre Savage, Ogre Shaman, Pooka, Razzagorn, Shadowpelt, Shulgrax, Stalking Stalk, Swan Maiden, Tropical Desolator."
+}

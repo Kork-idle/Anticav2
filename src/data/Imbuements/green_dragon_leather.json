@@ -1,0 +1,11 @@
+{
+  "id": "green_dragon_leather",
+  "name": "Green Dragon Leather",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Green_Dragon_Leather.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d9/Green_Dragon_Leather.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.60",
+  "droppedBy": "Dragon, Lizard Commander.\nDurante Invasões:\nGrand Mother Foulscale.\nDurante Eventos:\nTazhadur."
+}

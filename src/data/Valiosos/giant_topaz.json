@@ -1,0 +1,11 @@
+{
+  "id": "giant_topaz",
+  "name": "Giant Topaz",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Giant_Topaz.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/37/Giant_Topaz.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.70",
+  "droppedBy": "Brain Head, Chagorz, Goshnar's Malice, Lord Retro, Tentugly's Head, The Abomination, The Monster, The Pale Worm, The Unwelcome, Megasylvan Yselda, Timira the Many-Headed, Vemiath."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "magic_sword",
+  "name": "Magic Sword",
+  "category": "sword",
+  "sprite": "assets/swords/Magic_Sword.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fd/Magic_Sword.gif",
+  "levelReq": "80",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "48",
+  "elementalDamage": "Nenhum",
+  "defense": "35",
+  "defenseMod": "+3",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "42.00",
+  "droppedBy": "Ninguém."
+}

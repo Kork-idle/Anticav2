@@ -1,0 +1,11 @@
+{
+  "id": "coconut_milk",
+  "name": "Coconut Milk",
+  "category": "potion",
+  "sprite": "assets/potions/Coconut_Milk.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e4/Coconut_Milk.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.80",
+  "droppedBy": "Ninguém."
+}

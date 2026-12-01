@@ -1,0 +1,20 @@
+{
+  "id": "axe",
+  "name": "Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/31/Axe.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "12",
+  "elementalDamage": "Nenhum",
+  "defense": "6",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "40.00",
+  "droppedBy": "Amenef The Burning, Bandit, Crazed Dwarf, Crypt Defiler, Dwarf, Dwarf Miner, Grave Robber, Lumbering Carnivor, Minotaur, Minotaur Bruiser, Nomad, Orc, Salamander Trainer, Troll-Trained Salamander, Usurper Commander, Werehyaena, Wild Warrior.\nDurante Eventos:\nHacker (Criatura)."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "worn_firewalker_boots",
+  "name": "Worn Firewalker Boots",
+  "category": "boot",
+  "sprite": "assets/boots/Worn_Firewalker_Boots.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fb/Worn_Firewalker_Boots.gif",
+  "levelReq": "130",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "9.50",
+  "droppedBy": "Ninguém"
+}

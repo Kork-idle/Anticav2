@@ -1,0 +1,11 @@
+{
+  "id": "silver_raid_token",
+  "name": "Silver Raid Token",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Silver_Raid_Token.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a6/Silver_Raid_Token.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.00",
+  "droppedBy": "Ninguém.\nDurante Invasões:\nAmazon, Ancient Scarab, Badger, Banshee, Barbarian Bloodwalker, Barbarian Brutetamer, Barbarian Headsplitter, Barbarian Skullhunter, Bat, Bear, Blue Djinn, Bonebeast, Bonelord, Brutus Bloodbeard, Cave Rat, Chizzoron the Distorter, Cobra, Crypt Shambler, Cublarc the Plunderer, Cyclops, Deadeye Devious, Demon, Demon Skeleton, Dragon, Dragon Hatchling, Dragon Lord, Dragon Lord Hatchling, Draptor, Efreet, Elder Bonelord, Elf, Elf Arcanist, Elf Scout, Flamingo, Furyosa, Gargoyle, Ghost, Ghoul, Giant Spider, Glooth Battery, Gnarlhound, Goblin, Goblin Assassin, Goblin Leader, Goblin Scavenger, Grand Mother Foulscale, Green Djinn, Hirintror, Hunter, Ice Golem, Ice Witch, Kongra, Lancer Beetle, Larva, Lethal Lissy, Lich, Lion, Lizard Sentinel, Lizard Snakecharmer, Lizard Templar, Marid, Minotaur, Minotaur Archer, Minotaur Guard, Minotaur Invader, Minotaur Mage, Monk (Criatura), Mummy, Necromancer, Nomad, Ocyakao, Orc, Orc Berserker, Orc Leader, Orc Marauder, Orc Rider, Orc Shaman, Orc Spearman, Orc Warlord, Orc Warrior, Pirate Buccaneer, Pirate Corsair, Pirate Cutthroat, Pirate Marauder, Priestess, Quara Constrictor Scout, Quara Hydromancer Scout, Quara Mantassin Scout, Quara Pincher Scout, Quara Predator Scout, Rat, Ron The Ripper, Scarab, Serpent Spawn, Skeleton, Skunk, Smuggler, Stalker, Terramite, Terror Bird, The Blightfather, The Old Widow, The Pale Count, The Welter, Thornback Tortoise, Tiger, Tortoise, Troll, Troll Champion, Tyrn, Vampire, Vampire Bride, War Wolf, Warlock, Wasp, Weakened Shlorg, White Pale, Wild Warrior, Willi Wasp, Winter Wolf, Witch, Wolf, Wyvern, Yeti, Zomba, Zulazza the Corruptor, Zushuka (Mortal)."
+}

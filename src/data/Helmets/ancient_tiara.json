@@ -1,0 +1,17 @@
+{
+  "id": "ancient_tiara",
+  "name": "Ancient Tiara",
+  "category": "helmet",
+  "sprite": "assets/helmets/Ancient_Tiara.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bb/Ancient_Tiara.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "0",
+  "weight": "8.20",
+  "droppedBy": "Vashresamun."
+}

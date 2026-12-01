@@ -1,0 +1,20 @@
+{
+  "id": "umbral_master_hammer",
+  "name": "Umbral Master Hammer",
+  "category": "club",
+  "sprite": "assets/clubs/Umbral_Master_Hammer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/69/Umbral_Master_Hammer.gif",
+  "levelReq": "250",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "55",
+  "elementalDamage": "Nenhum",
+  "defense": "34",
+  "defenseMod": "0",
+  "bonus": "Club Fighting +3",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "4",
+  "weight": "160.00",
+  "droppedBy": "Durante Invasões:\nGaz'Haragoth."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "wand_of_decay",
+  "name": "Wand of Decay",
+  "category": "wand",
+  "sprite": "assets/wands/Wand_of_Decay.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/23/Wand_of_Decay.gif",
+  "levelReq": "19",
+  "vocation": "Sorcerer",
+  "damageType": "Death",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "30",
+  "slots": "0",
+  "tier": "1",
+  "weight": "23.00",
+  "droppedBy": "Candy Horror, Dark Apprentice, Knowledge Elemental, Menacing Carnivor, Merlkin, Ogre Shaman, Orc Cult Priest, Orc Shaman, Priestess Of The Wild Sun, Shaper Matriarch, Venerable Girtablilu."
+}

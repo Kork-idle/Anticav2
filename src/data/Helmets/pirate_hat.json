@@ -1,0 +1,17 @@
+{
+  "id": "pirate_hat",
+  "name": "Pirate Hat",
+  "category": "helmet",
+  "sprite": "assets/helmets/Pirate_Hat.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/15/Pirate_Hat.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "3",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "12.50",
+  "droppedBy": "Pirate Corsair, Sea Captain."
+}

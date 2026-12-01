@@ -1,0 +1,12 @@
+{
+  "id": "shiver_arrow",
+  "name": "Shiver Arrow",
+  "category": "ammo",
+  "sprite": "assets/ammo/Shiver_Arrow.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/16/Shiver_Arrow.gif",
+  "levelReq": "20",
+  "attack": "14 Physical",
+  "elementalDamage": "14 Ice",
+  "weight": "0.70",
+  "droppedBy": "Crazed Winter Rearguard, Crystal Wolf, Seacrest Serpent, Slick Water Elemental.\nDurante Eventos:\nAnimated Snowman, Ice Dragon."
+}

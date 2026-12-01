@@ -1,0 +1,17 @@
+{
+  "id": "stag_legs",
+  "name": "Stag Legs",
+  "category": "leg",
+  "sprite": "assets/legs/Stag_Legs.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/06/Stag_Legs.gif",
+  "levelReq": "350",
+  "vocation": "Knights",
+  "armor": "10",
+  "bonus": "Sword Fighting +3, Axe Fighting +3, Club Fighting +3, Shielding +2",
+  "protection": "Physical +7%, Fire +7%",
+  "augments": "Berserk -> +10% critical extra damage",
+  "slots": "0",
+  "tier": "4",
+  "weight": "11.50",
+  "droppedBy": "Court Warlock."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "megalomania_s_essence",
+  "name": "Megalomania's Essence",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Megalomania's_Essence.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/8f/Megalomania%27s_Essence.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.10",
+  "droppedBy": "Goshnar's Megalomania."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "coral_brooch",
+  "name": "Coral Brooch",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Coral_Brooch.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4b/Coral_Brooch.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.80",
+  "droppedBy": "Adult Goanna, Broken Shaper, Mantosaurus, Mercurial Menace, Ripper Spectre, Swan Maiden, Two-Headed Turtle, Usurper Archer, Utua Stone Sting, Werelion."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "maliceforged_helmet",
+  "name": "Maliceforged Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Maliceforged_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/66/Maliceforged_Helmet.gif",
+  "levelReq": "300",
+  "vocation": "Knights",
+  "armor": "10",
+  "bonus": "Sword Fighting +2, Axe Fighting +2, Club Fighting +2",
+  "protection": "Physical +3%, Death +6%",
+  "augments": "Front Sweep -> +3% mana leech",
+  "slots": "2",
+  "tier": "4",
+  "weight": "26.00",
+  "droppedBy": "Arbaziloth."
+}

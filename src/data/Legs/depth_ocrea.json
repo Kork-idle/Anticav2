@@ -1,0 +1,17 @@
+{
+  "id": "depth_ocrea",
+  "name": "Depth Ocrea",
+  "category": "leg",
+  "sprite": "assets/legs/Depth_Ocrea.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/56/Depth_Ocrea.gif",
+  "levelReq": "130",
+  "vocation": "Sorcerers and Druids",
+  "armor": "8",
+  "bonus": "Nenhum",
+  "protection": "Mana Drain +15%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "48.00",
+  "droppedBy": "Tanjis."
+}

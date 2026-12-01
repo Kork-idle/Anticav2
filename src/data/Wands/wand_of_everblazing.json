@@ -1,0 +1,18 @@
+{
+  "id": "wand_of_everblazing",
+  "name": "Wand of Everblazing",
+  "category": "wand",
+  "sprite": "assets/wands/Wand_of_Everblazing.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/19/Wand_of_Everblazing.gif",
+  "levelReq": "65",
+  "vocation": "Sorcerer",
+  "damageType": "Fire",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "85",
+  "slots": "0",
+  "tier": "2",
+  "weight": "37.00",
+  "droppedBy": "Adventurer Group, Essence Of Malice, Lava Golem, Magma Crawler, Manticore, Mazoran, Ogre Rowdy, Priestess Of The Wild Sun, Rage Squid, The Source Of Corruption, Weeper, Gaffir.\nDurante Invasões:\nFuryosa."
+}

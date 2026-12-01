@@ -1,0 +1,15 @@
+{
+  "id": "spirit_guide",
+  "name": "Spirit Guide",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Spirit_Guide.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/42/Spirit_Guide.gif",
+  "levelReq": "180",
+  "vocation": "Sorcerers and Druids",
+  "defense": "28",
+  "bonus": "Magic Level +4",
+  "protection": "Energy +6%",
+  "slots": "1",
+  "weight": "18.00",
+  "droppedBy": "Faceless Bane."
+}

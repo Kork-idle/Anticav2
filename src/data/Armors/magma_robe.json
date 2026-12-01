@@ -1,0 +1,17 @@
+{
+  "id": "magma_robe",
+  "name": "Magma Robe",
+  "category": "armor",
+  "sprite": "assets/armors/Magma_Robe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/44/Magma_Robe.gif",
+  "levelReq": "200",
+  "vocation": "Monks",
+  "armor": "9",
+  "bonus": "Fist Fighting +4",
+  "protection": "Fire +8%, Ice -8%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "75.00",
+  "droppedBy": "Ninguém."
+}

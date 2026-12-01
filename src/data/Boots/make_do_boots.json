@@ -1,0 +1,17 @@
+{
+  "id": "make_do_boots",
+  "name": "Make-do Boots",
+  "category": "boot",
+  "sprite": "assets/boots/Make-do_Boots.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/43/Make-do_Boots.gif",
+  "levelReq": "150",
+  "vocation": "Druids",
+  "armor": "2",
+  "bonus": "Magic Level +1",
+  "protection": "Ice +6%",
+  "augments": "Nenhuma",
+  "slots": "1",
+  "tier": "4",
+  "weight": "14.50",
+  "droppedBy": "Ratmiral Blackwhiskers."
+}

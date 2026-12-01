@@ -1,0 +1,20 @@
+{
+  "id": "butcher_s_axe",
+  "name": "Butcher's Axe",
+  "category": "axe",
+  "sprite": "assets/axes/Butcher's_Axe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/b/bc/Butcher%27s_Axe.gif",
+  "levelReq": "45",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "41",
+  "elementalDamage": "Nenhum",
+  "defense": "24",
+  "defenseMod": "-2",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "63.00",
+  "droppedBy": "Bibby Bloodbath, Bloated Man-Maggot, Brachiodemon, Dark Torturer, Execowtioner, Ghulosh, Glooth Brigand, Hellgorak, Horadron, Ogre Brute, Retching Horror, Shaburak Prince, Warlord Ruzad."
+}

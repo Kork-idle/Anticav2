@@ -1,0 +1,17 @@
+{
+  "id": "magician_s_robe",
+  "name": "Magician's Robe",
+  "category": "armor",
+  "sprite": "assets/armors/Magician's_Robe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/38/Magician%27s_Robe.gif",
+  "levelReq": "0",
+  "vocation": "Sorcerers and Druids",
+  "armor": "6",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "25.00",
+  "droppedBy": "The Corruptor, Corrupted Skeleton"
+}

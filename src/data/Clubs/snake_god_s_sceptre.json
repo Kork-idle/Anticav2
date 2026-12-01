@@ -1,0 +1,20 @@
+{
+  "id": "snake_god_s_sceptre",
+  "name": "Snake God's Sceptre",
+  "category": "club",
+  "sprite": "assets/clubs/Snake_God's_Sceptre.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4d/Snake_God%27s_Sceptre.gif",
+  "levelReq": "82",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "48",
+  "elementalDamage": "Nenhum",
+  "defense": "29",
+  "defenseMod": "+3",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "3",
+  "weight": "120.00",
+  "droppedBy": "Hatebreeder, Soul of Dragonking Zyrtarch."
+}

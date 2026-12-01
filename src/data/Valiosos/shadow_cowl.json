@@ -1,0 +1,11 @@
+{
+  "id": "shadow_cowl",
+  "name": "Shadow Cowl",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Shadow_Cowl.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/ae/Shadow_Cowl.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "3.70",
+  "droppedBy": "King Zelos."
+}

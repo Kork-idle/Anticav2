@@ -1,0 +1,11 @@
+{
+  "id": "diabolic_skull",
+  "name": "Diabolic Skull",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Diabolic_Skull.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/72/Diabolic_Skull.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.10",
+  "droppedBy": "Brachiodemon, The Brainstealer, Rotrender."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "jungle_flail",
+  "name": "Jungle Flail",
+  "category": "club",
+  "sprite": "assets/clubs/Jungle_Flail.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/d/d6/Jungle_Flail.gif",
+  "levelReq": "150",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "52",
+  "elementalDamage": "Nenhum",
+  "defense": "31",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "4",
+  "weight": "89.00",
+  "droppedBy": "Ratmiral Blackwhiskers."
+}

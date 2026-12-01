@@ -1,0 +1,15 @@
+{
+  "id": "rainbow_shield",
+  "name": "Rainbow Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Rainbow_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/38/Rainbow_Shield.gif",
+  "levelReq": "100",
+  "vocation": "Knights",
+  "slots": "0",
+  "defense": "39",
+  "skillBonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "69.00",
+  "droppedBy": "Ninguém."
+}

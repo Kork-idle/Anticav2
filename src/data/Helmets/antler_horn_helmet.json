@@ -1,0 +1,17 @@
+{
+  "id": "antler_horn_helmet",
+  "name": "Antler-Horn Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Antler-Horn_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/78/Antler-Horn_Helmet.gif",
+  "levelReq": "250",
+  "vocation": "Knights",
+  "armor": "9",
+  "bonus": "Sword Fighting +1, Axe Fighting +1, Club Fighting +1",
+  "protection": "Physical +3%, Ice +7%",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "4",
+  "weight": "22.00",
+  "droppedBy": "The Monster."
+}

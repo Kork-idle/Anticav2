@@ -1,0 +1,18 @@
+{
+  "id": "muck_rod",
+  "name": "Muck Rod",
+  "category": "rod",
+  "sprite": "assets/rods/Muck_Rod.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/92/Muck_Rod.gif",
+  "levelReq": "65",
+  "vocation": "Druids",
+  "damageType": "Earth",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "85",
+  "slots": "0",
+  "tier": "2",
+  "weight": "37.00",
+  "droppedBy": "Adventurer Group, Faceless Bane, Gorzindel, Hideous Fungus, Humongous Fungus, Kusuma, Noxious Ripptor, Plagirath, Ravenous Hunger, Stalking Stalk, The Duke Of The Depths."
+}

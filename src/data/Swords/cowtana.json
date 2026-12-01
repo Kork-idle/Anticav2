@@ -1,0 +1,20 @@
+{
+  "id": "cowtana",
+  "name": "Cowtana",
+  "category": "sword",
+  "sprite": "assets/swords/Cowtana.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4a/Cowtana.gif",
+  "levelReq": "25",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "34",
+  "elementalDamage": "Nenhum",
+  "defense": "19",
+  "defenseMod": "+1",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "28.00",
+  "droppedBy": "Mooh'Tah Warrior."
+}

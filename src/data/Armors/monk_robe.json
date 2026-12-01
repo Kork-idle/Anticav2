@@ -1,0 +1,17 @@
+{
+  "id": "monk_robe",
+  "name": "Monk Robe",
+  "category": "armor",
+  "sprite": "assets/armors/Monk_Robe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/99/Monk_Robe.gif",
+  "levelReq": "0",
+  "vocation": "Monks",
+  "armor": "7",
+  "bonus": "Fist Fighting +1",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "70.00",
+  "droppedBy": "Tarantula."
+}

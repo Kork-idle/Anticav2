@@ -1,0 +1,11 @@
+{
+  "id": "rusted_armor",
+  "name": "Rusted Armor",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Rusted_Armor.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/eb/Rusted_Armor.gif",
+  "attributes": "Pode-se desenferrujar.",
+  "stackable": "",
+  "weight": "120.00",
+  "droppedBy": "Broken Shaper, Deepling Scout, Hellspawn, Leviathan, Massive Earth Elemental, Madareth, Massive Energy Elemental, Massive Fire Elemental, Mutated Bat, Professor Maxxen, Shrieking Cry-Stal, Soul of Dragonking Zyrtarch, Vampire Bride, War Golem, Werewolf, Worker Golem, Young Sea Serpent.\nDurante Invasões:\nGroam."
+}

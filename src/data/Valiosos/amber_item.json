@@ -1,0 +1,11 @@
+{
+  "id": "amber_item",
+  "name": "Amber (Item)",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Amber_(Item).gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/28/Amber_%28Item%29.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.00",
+  "droppedBy": "Ahau, Creepy Crawler, Crypt Construct, Crypt Fiend, Thaian, The Dread Maiden, The Fear Feaster, The Pale Worm, The Unwelcome."
+}

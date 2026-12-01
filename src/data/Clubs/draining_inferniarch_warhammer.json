@@ -1,0 +1,20 @@
+{
+  "id": "draining_inferniarch_warhammer",
+  "name": "Draining Inferniarch Warhammer",
+  "category": "club",
+  "sprite": "assets/clubs/Draining_Inferniarch_Warhammer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/96/Draining_Inferniarch_Warhammer.gif",
+  "levelReq": "300",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "8",
+  "elementalDamage": "48 Ice",
+  "defense": "33",
+  "defenseMod": "0",
+  "bonus": "Club Fighting +4",
+  "modifiers": "Nenhum",
+  "slots": "1",
+  "tier": "4",
+  "weight": "86.00",
+  "droppedBy": "Ninguém."
+}

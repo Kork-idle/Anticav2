@@ -1,0 +1,17 @@
+{
+  "id": "ethereal_coned_hat",
+  "name": "Ethereal Coned Hat",
+  "category": "helmet",
+  "sprite": "assets/helmets/Ethereal_Coned_Hat.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2d/Ethereal_Coned_Hat.gif",
+  "levelReq": "400",
+  "vocation": "Monks",
+  "armor": "7",
+  "bonus": "Fist Fighting +3, Magic Level +2",
+  "protection": "Physical +4%, Fire +8%",
+  "augments": "Nenhuma",
+  "slots": "2",
+  "tier": "4",
+  "weight": "12.00",
+  "droppedBy": "Magma Bubble."
+}

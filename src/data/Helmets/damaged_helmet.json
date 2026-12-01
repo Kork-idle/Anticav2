@@ -1,0 +1,17 @@
+{
+  "id": "damaged_helmet",
+  "name": "Damaged Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Damaged_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/34/Damaged_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "5",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "18.00",
+  "droppedBy": "Ninguém."
+}

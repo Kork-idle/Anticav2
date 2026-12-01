@@ -1,0 +1,17 @@
+{
+  "id": "crystal_ring",
+  "name": "Crystal Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Crystal_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a0/Crystal_Ring.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "0.90",
+  "droppedBy": "Banshee, Boar Man, Crystal Spider, Elder Mummy, Energy Elemental, Fury, High Voltage Elemental, Ice Horror, Iks Chuka, Kusuma, Mantosaurus, Midnight Asura, Mummy, Naga Archer, Nightstalker, Raging Mage, Stone Golem, The Diamond Blossom, True Midnight Asura, Vashresamun, Warlock.\nDurante Invasões:\nFerumbras, Furyosa, Ghazbaran, Grorlam, Morgaroth, Orshabaal."
+}

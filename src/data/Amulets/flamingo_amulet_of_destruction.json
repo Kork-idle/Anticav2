@@ -1,0 +1,17 @@
+{
+  "id": "flamingo_amulet_of_destruction",
+  "name": "Flamingo Amulet of Destruction",
+  "category": "amulet",
+  "sprite": "assets/amulets/Flamingo_Amulet_of_Destruction.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/15/Flamingo_Amulet_of_Destruction.gif",
+  "levelReq": "270",
+  "vocation": "Sorcerers",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "4.70",
+  "droppedBy": "Ninguém."
+}

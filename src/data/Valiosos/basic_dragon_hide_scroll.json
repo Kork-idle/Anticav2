@@ -1,0 +1,11 @@
+{
+  "id": "basic_dragon_hide_scroll",
+  "name": "Basic Dragon Hide Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Basic_Dragon_Hide_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f2/Basic_Dragon_Hide_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Basic de Dragon Hide (Proteção de Fogo).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Criaturas Echo Wardens."
+}

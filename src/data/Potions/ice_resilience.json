@@ -1,0 +1,11 @@
+{
+  "id": "ice_resilience",
+  "name": "Ice Resilience",
+  "category": "potion",
+  "sprite": "assets/potions/Ice_Resilience.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/63/Ice_Resilience.gif",
+  "attributes": "Aumenta a proteção em 8% por uma hora.",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Ninguém"
+}

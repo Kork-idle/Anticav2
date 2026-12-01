@@ -1,0 +1,20 @@
+{
+  "id": "umbral_master_mace",
+  "name": "Umbral Master Mace",
+  "category": "club",
+  "sprite": "assets/clubs/Umbral_Master_Mace.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c1/Umbral_Master_Mace.gif",
+  "levelReq": "250",
+  "vocation": "Knights",
+  "hands": "Uma",
+  "attack": "52",
+  "elementalDamage": "Nenhum",
+  "defense": "30",
+  "defenseMod": "+3",
+  "bonus": "Club Fighting +1",
+  "modifiers": "Nenhum",
+  "slots": "1",
+  "tier": "4",
+  "weight": "80.00",
+  "droppedBy": "Durante Invasões:\nGaz'Haragoth."
+}

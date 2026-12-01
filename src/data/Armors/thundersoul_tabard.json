@@ -1,0 +1,17 @@
+{
+  "id": "thundersoul_tabard",
+  "name": "Thundersoul Tabard",
+  "category": "armor",
+  "sprite": "assets/armors/Thundersoul_Tabard.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7c/Thundersoul_Tabard.gif",
+  "levelReq": "200",
+  "vocation": "Paladins",
+  "armor": "18",
+  "bonus": "Distance Fighting +4",
+  "protection": "Energy +8%, Earth -8%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "145.00",
+  "droppedBy": "Ninguém"
+}

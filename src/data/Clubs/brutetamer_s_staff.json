@@ -1,0 +1,20 @@
+{
+  "id": "brutetamer_s_staff",
+  "name": "Brutetamer's Staff",
+  "category": "club",
+  "sprite": "assets/clubs/Brutetamer's_Staff.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/21/Brutetamer%27s_Staff.gif",
+  "levelReq": "25",
+  "vocation": "Todas",
+  "hands": "Duas",
+  "attack": "35",
+  "elementalDamage": "Nenhum",
+  "defense": "15",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "38.00",
+  "droppedBy": "Barbarian Brutetamer"
+}

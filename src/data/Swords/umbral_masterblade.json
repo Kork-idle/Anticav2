@@ -1,0 +1,20 @@
+{
+  "id": "umbral_masterblade",
+  "name": "Umbral Masterblade",
+  "category": "sword",
+  "sprite": "assets/swords/Umbral_Masterblade.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7a/Umbral_Masterblade.gif",
+  "levelReq": "250",
+  "vocation": "Knights",
+  "hands": "Uma",
+  "attack": "52",
+  "elementalDamage": "Nenhum",
+  "defense": "31",
+  "defenseMod": "+3",
+  "bonus": "Sword Fighting +1",
+  "modifiers": "Nenhum",
+  "slots": "1",
+  "tier": "4",
+  "weight": "55.00",
+  "droppedBy": "Durante Invasões:\nGaz'Haragoth."
+}

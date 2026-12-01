@@ -1,0 +1,11 @@
+{
+  "id": "basic_epiphany_scroll",
+  "name": "Basic Epiphany Scroll",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Basic_Epiphany_Scroll.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/81/Basic_Epiphany_Scroll.gif",
+  "attributes": "Encanta um equipamento com o Imbuement Basic de Epiphany (Skillboost de Nível Mágico).",
+  "stackable": "",
+  "weight": "2.50",
+  "droppedBy": "Criaturas Echo Wardens."
+}

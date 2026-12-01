@@ -1,0 +1,11 @@
+{
+  "id": "wind_up_key",
+  "name": "Wind-Up Key",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Wind-Up_Key.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/7b/Wind-Up_Key.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "2.00",
+  "droppedBy": "Retros Treasure."
+}

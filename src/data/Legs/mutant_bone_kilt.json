@@ -1,0 +1,17 @@
+{
+  "id": "mutant_bone_kilt",
+  "name": "Mutant Bone Kilt",
+  "category": "leg",
+  "sprite": "assets/legs/Mutant_Bone_Kilt.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/01/Mutant_Bone_Kilt.gif",
+  "levelReq": "300",
+  "vocation": "Druids",
+  "armor": "8",
+  "bonus": "Magic Level +2",
+  "protection": "Physical +3%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "4",
+  "weight": "35.00",
+  "droppedBy": "The Monster."
+}

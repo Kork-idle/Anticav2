@@ -1,0 +1,11 @@
+{
+  "id": "compass",
+  "name": "Compass",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Compass.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/1c/Compass.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.80",
+  "droppedBy": "Pirate Marauder, Pirate Cutthroat, Pirate Buccaneer, Pirate Corsair."
+}

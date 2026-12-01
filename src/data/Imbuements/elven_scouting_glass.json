@@ -1,0 +1,11 @@
+{
+  "id": "elven_scouting_glass",
+  "name": "Elven Scouting Glass",
+  "category": "imbuement",
+  "sprite": "assets/imbuements/Elven_Scouting_Glass.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cf/Elven_Scouting_Glass.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.80",
+  "droppedBy": "Elf Scout."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "collar_of_orange_plasma",
+  "name": "Collar of Orange Plasma",
+  "category": "amulet",
+  "sprite": "assets/amulets/Collar_of_Orange_Plasma.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e7/Collar_of_Orange_Plasma.gif",
+  "levelReq": "150",
+  "vocation": "Monks",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "30",
+  "attributes": "Nenhum.",
+  "bonus": "Fist Fighting +4, Magic Level +2",
+  "protection": "Nenhuma.",
+  "weight": "5.00",
+  "droppedBy": "Brain Squid, Breach Brood, Burster, Dread Intruder, Dreadful Disruptor, Foam Stalker, Lizard Chosen, Monk's Apparition, Reality Reaver, Sparkion, Terrorsleep, The Rootkraken, Tropical Desolator, Usurper Knight."
+}

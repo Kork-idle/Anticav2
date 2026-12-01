@@ -1,0 +1,16 @@
+{
+  "id": "fire_wall_rune",
+  "name": "Fire Wall Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Fire_Wall_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/9/95/Fire_Wall_Rune.gif",
+  "spellWords": "adevo mas grav flam",
+  "vocation": "Druids, Sorcerers.",
+  "premiumOnly": "",
+  "levelToMake": "33",
+  "levelToUse": "33",
+  "magicLevelToUse": "6",
+  "manaToMake": "780",
+  "soulPoints": "4",
+  "effect": "Cria uma barreira 1x5 de Fire Fields."
+}

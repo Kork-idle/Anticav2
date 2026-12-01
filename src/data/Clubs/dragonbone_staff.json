@@ -1,0 +1,20 @@
+{
+  "id": "dragonbone_staff",
+  "name": "Dragonbone Staff",
+  "category": "club",
+  "sprite": "assets/clubs/Dragonbone_Staff.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f0/Dragonbone_Staff.gif",
+  "levelReq": "30",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "35",
+  "elementalDamage": "Nenhum",
+  "defense": "18",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "2",
+  "tier": "2",
+  "weight": "18.00",
+  "droppedBy": "Blemished Spawn, Bramble Wyrmling, Dragon, Elder Wyrm, Eldritch Dragon Lord, Girtablilu Warrior, Hulking Carnisylvan, Juvenile Bashmu, Oozing Corpus, Soul of Dragonking Zyrtarch, Tremendous Tyrant, Undead Dragon, Wyrm, Zanakeph.\nDurante Invasões:\nGrand Mother Foulscale, Tyrn.\nDurante Eventos:\nHaunted Dragon, Zorvorax."
+}

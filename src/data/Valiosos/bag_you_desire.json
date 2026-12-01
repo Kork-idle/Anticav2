@@ -1,0 +1,11 @@
+{
+  "id": "bag_you_desire",
+  "name": "Bag You Desire",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Bag_You_Desire.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/fc/Bag_You_Desire.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.50",
+  "droppedBy": "Bony Sea Devil, Brachiodemon, Branchy Crawler, Capricious Phantom, Cloak Of Terror, Courage Leech, Distorted Phantom, Druid's Apparition, Goshnar's Cruelty, Goshnar's Spite, Goshnar's Malice, Goshnar's Hatred, Goshnar's Greed, Goshnar's Megalomania, Infernal Demon, Infernal Phantom, Knight's Apparition, Many Faces, Mould Phantom, Paladin's Apparition, Rotten Golem, Sorcerer's Apparition, Turbulent Elemental, Vibrant Phantom."
+}

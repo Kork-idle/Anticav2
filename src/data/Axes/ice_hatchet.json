@@ -1,0 +1,20 @@
+{
+  "id": "ice_hatchet",
+  "name": "Ice Hatchet",
+  "category": "axe",
+  "sprite": "assets/axes/Ice_Hatchet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/29/Ice_Hatchet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "4",
+  "elementalDamage": "11 Ice",
+  "defense": "8",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "35.00",
+  "droppedBy": "Durante Eventos:\nThe Percht Queen."
+}

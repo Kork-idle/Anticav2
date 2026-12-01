@@ -1,0 +1,17 @@
+{
+  "id": "coat",
+  "name": "Coat",
+  "category": "armor",
+  "sprite": "assets/armors/Coat.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/c2/Coat.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "1",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "27.00",
+  "droppedBy": "Ekatrix, Frost Troll, Witch.\nDurante Invasões:\nYaga the Crone."
+}

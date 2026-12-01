@@ -1,0 +1,15 @@
+{
+  "id": "falcon_shield",
+  "name": "Falcon Shield",
+  "category": "shield",
+  "sprite": "assets/shields/Falcon_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/29/Falcon_Shield.gif",
+  "levelReq": "300",
+  "vocation": "Knights and Paladins",
+  "slots": "1",
+  "defense": "51",
+  "skillBonus": "Nenhum.",
+  "protection": "Physical +6%, Fire +10%",
+  "weight": "57.00",
+  "droppedBy": "Grand Chaplain Gaunder, Grand Master Oberon."
+}

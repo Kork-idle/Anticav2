@@ -1,0 +1,15 @@
+{
+  "id": "umbral_spellbook",
+  "name": "Umbral Spellbook",
+  "category": "spellbook",
+  "sprite": "assets/spellbooks/Umbral_Spellbook.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/e/e3/Umbral_Spellbook.gif",
+  "levelReq": "150",
+  "vocation": "Sorcerers and Druids",
+  "defense": "26",
+  "bonus": "Magic Level +2",
+  "protection": "Earth +3%, Energy +3%, Fire +3%, Ice +3%",
+  "slots": "1",
+  "weight": "35.00",
+  "droppedBy": "Lady Tenebris.\nDurante Invasões:\nGaz'Haragoth."
+}

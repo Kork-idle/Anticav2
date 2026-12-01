@@ -1,0 +1,17 @@
+{
+  "id": "ferumbras_amulet",
+  "name": "Ferumbras' Amulet",
+  "category": "amulet",
+  "sprite": "assets/amulets/Ferumbras'_Amulet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2f/Ferumbras%27_Amulet.gif",
+  "levelReq": "100",
+  "vocation": "Todas",
+  "armor": "3",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "5.00",
+  "droppedBy": "Ferumbras Mortal Shell."
+}

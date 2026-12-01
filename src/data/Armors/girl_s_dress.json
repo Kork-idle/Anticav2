@@ -1,0 +1,17 @@
+{
+  "id": "girl_s_dress",
+  "name": "Girl's Dress",
+  "category": "armor",
+  "sprite": "assets/armors/Girl's_Dress.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/26/Girl%27s_Dress.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "0",
+  "weight": "13.00",
+  "droppedBy": "Ninguém"
+}

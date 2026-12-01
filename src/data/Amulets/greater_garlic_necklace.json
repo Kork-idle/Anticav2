@@ -1,0 +1,17 @@
+{
+  "id": "greater_garlic_necklace",
+  "name": "Greater Garlic Necklace",
+  "category": "amulet",
+  "sprite": "assets/amulets/Greater_Garlic_Necklace.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/68/Greater_Garlic_Necklace.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "500",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Life Drain +50%",
+  "weight": "6.30",
+  "droppedBy": "Norcferatu Heartless, Norcferatu Nightweaver, Vladrukh"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "the_vampire_count_s_medal",
+  "name": "The Vampire Count's Medal",
+  "category": "valioso",
+  "sprite": "assets/valiosos/The_Vampire_Count's_Medal.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/70/The_Vampire_Count%27s_Medal.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.10",
+  "droppedBy": "Durante Invasões:\nThe Pale Count."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "slightly_rusted_shield",
+  "name": "Slightly Rusted Shield",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Slightly_Rusted_Shield.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/22/Slightly_Rusted_Shield.gif",
+  "attributes": "Pode-se desenferrujar.",
+  "stackable": "",
+  "weight": "65.00",
+  "droppedBy": "Lokathmor, The Baron from Below, The Count Of The Core, The Duke Of The Depths."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "practise_magic_missile_rune",
+  "name": "Practise Magic Missile Rune",
+  "category": "rune",
+  "sprite": "assets/runes/Practise_Magic_Missile_Rune.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2b/Practise_Magic_Missile_Rune.gif",
+  "spellWords": "adori dis min vis",
+  "vocation": "Knights, Paladins, Sorcerers, Druids, Monks.",
+  "premiumOnly": "",
+  "levelToMake": "1",
+  "levelToUse": "1",
+  "magicLevelToUse": "0",
+  "manaToMake": "5",
+  "soulPoints": "0",
+  "effect": "Dano de energia em um alvo."
+}

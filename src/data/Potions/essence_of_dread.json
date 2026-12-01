@@ -1,0 +1,11 @@
+{
+  "id": "essence_of_dread",
+  "name": "Essence of Dread",
+  "category": "potion",
+  "sprite": "assets/potions/Essence_of_Dread.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/1/19/Essence_of_Dread.gif",
+  "attributes": "Pode ser trocada (aqui).",
+  "stackable": "",
+  "weight": "0.30",
+  "droppedBy": "Ninguém."
+}

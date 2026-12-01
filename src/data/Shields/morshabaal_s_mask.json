@@ -1,0 +1,15 @@
+{
+  "id": "morshabaal_s_mask",
+  "name": "Morshabaal's Mask",
+  "category": "shield",
+  "sprite": "assets/shields/Morshabaal's_Mask.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a0/Morshabaal%27s_Mask.gif",
+  "levelReq": "150",
+  "vocation": "Todas",
+  "slots": "0",
+  "defense": "0",
+  "skillBonus": "Fire Magic Level +1, Ice Magic Level +1, Earth Magic Level +1, Energy Magic Level +1",
+  "protection": "Nenhuma.",
+  "weight": "41.00",
+  "droppedBy": "Ninguém.\nDurante Invasões:\nMorshabaal."
+}

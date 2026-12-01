@@ -1,0 +1,17 @@
+{
+  "id": "royal_scale_robe",
+  "name": "Royal Scale Robe",
+  "category": "armor",
+  "sprite": "assets/armors/Royal_Scale_Robe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/7/79/Royal_Scale_Robe.gif",
+  "levelReq": "100",
+  "vocation": "Sorcerers and Druids",
+  "armor": "12",
+  "bonus": "Magic Level +2",
+  "protection": "Fire +5%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "3",
+  "weight": "45.00",
+  "droppedBy": "Ninguém."
+}

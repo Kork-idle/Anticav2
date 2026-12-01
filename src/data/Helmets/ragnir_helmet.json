@@ -1,0 +1,17 @@
+{
+  "id": "ragnir_helmet",
+  "name": "Ragnir Helmet",
+  "category": "helmet",
+  "sprite": "assets/helmets/Ragnir_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4d/Ragnir_Helmet.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "armor": "6",
+  "bonus": "Nenhum",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "31.00",
+  "droppedBy": "Barbarian Skullhunter."
+}

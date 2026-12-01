@@ -1,0 +1,20 @@
+{
+  "id": "crude_umbral_hammer",
+  "name": "Crude Umbral Hammer",
+  "category": "club",
+  "sprite": "assets/clubs/Crude_Umbral_Hammer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/c/cd/Crude_Umbral_Hammer.gif",
+  "levelReq": "75",
+  "vocation": "Knights",
+  "hands": "Duas",
+  "attack": "51",
+  "elementalDamage": "Nenhum",
+  "defense": "27",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "2",
+  "weight": "170.00",
+  "droppedBy": "The Last Lore Keeper.\nDurante Invasões:\nGaz'Haragoth."
+}

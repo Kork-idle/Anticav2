@@ -1,0 +1,18 @@
+{
+  "id": "sorcerer_and_druid_staff",
+  "name": "Sorcerer and Druid Staff",
+  "category": "wand",
+  "sprite": "assets/wands/Sorcerer_and_Druid_Staff.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/f/f0/Sorcerer_and_Druid_Staff.gif",
+  "levelReq": "0",
+  "vocation": "",
+  "damageType": "Energy",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "25",
+  "slots": "0",
+  "tier": "0",
+  "weight": "19.00",
+  "droppedBy": "Ninguém."
+}

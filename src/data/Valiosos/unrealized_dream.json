@@ -1,0 +1,11 @@
+{
+  "id": "unrealized_dream",
+  "name": "Unrealized Dream",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Unrealized_Dream.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/2/2a/Unrealized_Dream.gif",
+  "attributes": "Pode-se dar \"Use\".",
+  "stackable": "",
+  "weight": "33.00",
+  "droppedBy": "Horadron, Prince Drazzak, Reflection Of Mawhawk, Terofar, Zavarash.\nDurante Invasões:\nGaz'Haragoth, Mawhawk, Omrafir."
+}

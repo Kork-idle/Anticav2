@@ -1,0 +1,11 @@
+{
+  "id": "goblet_of_gloom",
+  "name": "Goblet of Gloom",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Goblet_of_Gloom.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/84/Goblet_of_Gloom.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "1.90",
+  "droppedBy": "Bony Sea Devil."
+}

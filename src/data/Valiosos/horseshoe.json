@@ -1,0 +1,11 @@
+{
+  "id": "horseshoe",
+  "name": "Horseshoe",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Horseshoe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/06/Horseshoe.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "10.00",
+  "droppedBy": "Durante Eventos:\nThe Percht Queen."
+}

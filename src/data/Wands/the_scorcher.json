@@ -1,0 +1,18 @@
+{
+  "id": "the_scorcher",
+  "name": "The Scorcher",
+  "category": "wand",
+  "sprite": "assets/wands/The_Scorcher.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/8/80/The_Scorcher.gif",
+  "levelReq": "0",
+  "vocation": "Sorcerers",
+  "damageType": "Fire",
+  "bonus": "Nenhum",
+  "protection": "Nenhum",
+  "modifiers": "Nenhum",
+  "averageDamage": "4",
+  "slots": "0",
+  "tier": "0",
+  "weight": "15.00",
+  "droppedBy": "Ninguém."
+}

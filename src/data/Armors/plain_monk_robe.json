@@ -1,0 +1,17 @@
+{
+  "id": "plain_monk_robe",
+  "name": "Plain Monk Robe",
+  "category": "armor",
+  "sprite": "assets/armors/Plain_Monk_Robe.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/6/6e/Plain_Monk_Robe.gif",
+  "levelReq": "0",
+  "vocation": "Monks",
+  "armor": "6",
+  "bonus": "Fist Fighting +1",
+  "protection": "Nenhuma",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "1",
+  "weight": "65.00",
+  "droppedBy": "Desconhecido."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "cobra_crown",
+  "name": "Cobra Crown",
+  "category": "helmet",
+  "sprite": "assets/helmets/Cobra_Crown.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/a/a2/Cobra_Crown.gif",
+  "levelReq": "0",
+  "vocation": "Sorcerers and Druids",
+  "armor": "3",
+  "bonus": "Magic Level +2",
+  "protection": "Earth +5%, Fire -5%",
+  "augments": "Nenhuma",
+  "slots": "0",
+  "tier": "2",
+  "weight": "8.50",
+  "droppedBy": "Draken Elite, Hatebreeder, King Zelos, Ravenous Hunger."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "iron_hammer",
+  "name": "Iron Hammer",
+  "category": "club",
+  "sprite": "assets/clubs/Iron_Hammer.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/5/50/Iron_Hammer.gif",
+  "levelReq": "0",
+  "vocation": "Todas",
+  "hands": "Uma",
+  "attack": "18",
+  "elementalDamage": "Nenhum",
+  "defense": "10",
+  "defenseMod": "0",
+  "bonus": "Nenhum",
+  "modifiers": "Nenhum",
+  "slots": "0",
+  "tier": "1",
+  "weight": "66.00",
+  "droppedBy": "Ninguém."
+}

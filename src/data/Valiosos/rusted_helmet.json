@@ -1,0 +1,11 @@
+{
+  "id": "rusted_helmet",
+  "name": "Rusted Helmet",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Rusted_Helmet.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/4/4d/Rusted_Helmet.gif",
+  "attributes": "Pode-se desenferrujar.",
+  "stackable": "",
+  "weight": "52.00",
+  "droppedBy": "Ogre Brute, Shaper Matriarch."
+}

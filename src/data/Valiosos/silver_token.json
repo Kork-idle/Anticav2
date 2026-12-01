@@ -1,0 +1,11 @@
+{
+  "id": "silver_token",
+  "name": "Silver Token",
+  "category": "valioso",
+  "sprite": "assets/valiosos/Silver_Token.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/3/3b/Silver_Token.gif",
+  "attributes": "Nenhum.",
+  "stackable": "",
+  "weight": "0.01",
+  "droppedBy": "Alptramun, Ancient Spawn of Morgathla, Black Vixen, Count Vlarkorth, Bloodback, Darkfang, Drume, Duke Krule, Earl Osam, Essence Of Malice, Ferumbras Mortal Shell, Ghulosh, Gorzindel, Izcandar the Banished, King Zelos, Kroazur, Lady Tenebris, Lloyd, Lokathmor, Lord Azaram, Malofur Mangrinder, Maxxenius, Mazoran, Melting Frozen Horror, Plagirath, Plagueroot, Ragiaz, Ravenous Hunger, Razzagorn, Scarlett Etzel, Shadowpelt, Sharpclaw, Shulgrax, Sir Baeloc, Soul of Dragonking Zyrtarch, Tarbaz, The Baron from Below, The Count Of The Core, The Duke Of The Depths, The Enraged Thorn Knight, The False God, The Last Lore Keeper, The Nightmare Beast, The Sandking, The Scourge of Oblivion, The Source Of Corruption, The Time Guardian, The Unarmored Voidborn, Urmahlullu the Weakened, World Devourer, Zamulosh."
+}

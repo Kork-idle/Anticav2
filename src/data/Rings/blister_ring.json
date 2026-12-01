@@ -1,0 +1,17 @@
+{
+  "id": "blister_ring",
+  "name": "Blister Ring",
+  "category": "ring",
+  "sprite": "assets/rings/Blister_Ring.gif",
+  "spriteUrl": "https://www.tibiawiki.com.br/images/0/0c/Blister_Ring.gif",
+  "levelReq": "220",
+  "vocation": "Todas",
+  "armor": "0",
+  "charges": "-",
+  "durationMin": "-",
+  "attributes": "Nenhum.",
+  "bonus": "Nenhum.",
+  "protection": "Nenhuma.",
+  "weight": "0.90",
+  "droppedBy": "Bragrumol, Mozradek, Urmahlullu the Weakened, Xogixath."
+}
